@@ -1,0 +1,153 @@
+[2025-05-15T15:51:08.161+0000] {processor.py:186} INFO - Started process (PID=131) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:51:08.169+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:51:08.180+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:08.179+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:51:09.678+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event', 'read_dataset_event_from_classic' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:51:09.741+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:09.739+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:51:09.842+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:09.841+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:51:09.865+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:09.864+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:51:09.916+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.769 seconds
+[2025-05-15T15:51:40.788+0000] {processor.py:186} INFO - Started process (PID=206) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:51:40.791+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:51:40.797+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:40.796+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:51:42.236+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event_from_classic', 'read_dataset_event' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:51:42.312+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:42.311+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:51:42.392+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:42.391+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:51:42.410+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:42.409+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:51:42.472+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.699 seconds
+[2025-05-15T15:52:12.776+0000] {processor.py:186} INFO - Started process (PID=278) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:52:12.779+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:52:12.784+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:12.784+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:52:14.166+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event_from_classic', 'read_dataset_event' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:52:14.215+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:14.215+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:52:14.279+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:14.278+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:52:14.303+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:14.302+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:52:14.367+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.608 seconds
+[2025-05-15T15:52:45.033+0000] {processor.py:186} INFO - Started process (PID=349) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:52:45.036+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:52:45.042+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:45.041+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:52:46.287+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event', 'read_dataset_event_from_classic' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:52:46.340+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:46.339+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:52:46.403+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:46.402+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:52:46.419+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:46.418+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:52:46.501+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.489 seconds
+[2025-05-15T15:53:16.941+0000] {processor.py:186} INFO - Started process (PID=420) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:53:16.946+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:53:16.958+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:16.956+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:53:18.291+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event_from_classic', 'read_dataset_event' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:53:18.341+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:18.341+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:53:18.405+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:18.404+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:53:18.419+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:18.418+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:53:18.467+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.551 seconds
+[2025-05-15T15:53:48.893+0000] {processor.py:186} INFO - Started process (PID=491) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:53:48.896+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:53:48.902+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:48.901+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:53:50.205+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event', 'read_dataset_event_from_classic' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:53:50.246+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:50.245+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:53:50.291+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:50.290+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:53:50.303+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:50.302+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:53:50.332+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.450 seconds
+[2025-05-15T15:54:21.231+0000] {processor.py:186} INFO - Started process (PID=568) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:54:21.234+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:54:21.240+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:21.239+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:54:22.227+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event_from_classic', 'read_dataset_event' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:54:22.273+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:22.272+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:54:22.319+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:22.319+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:54:22.333+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:22.332+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:54:22.415+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.197 seconds
+[2025-05-15T15:54:52.911+0000] {processor.py:186} INFO - Started process (PID=639) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:54:52.915+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:54:52.923+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:52.922+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:54:53.980+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event', 'read_dataset_event_from_classic' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:54:54.021+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:54.021+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:54:54.064+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:54.063+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:54:54.073+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:54.072+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:54:54.125+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.231 seconds
+[2025-05-15T15:55:24.754+0000] {processor.py:186} INFO - Started process (PID=710) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:55:24.756+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:55:24.762+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:24.761+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:55:25.910+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event_from_classic', 'read_dataset_event' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:55:25.955+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:25.954+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:55:26.007+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:26.006+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:55:26.018+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:26.017+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:55:26.054+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.313 seconds
+[2025-05-15T15:55:56.713+0000] {processor.py:186} INFO - Started process (PID=781) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:55:56.715+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:55:56.721+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:56.720+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:55:58.047+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event', 'read_dataset_event_from_classic' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:55:58.094+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:58.092+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:55:58.177+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:58.177+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:55:58.187+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:58.187+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:55:58.220+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.519 seconds
+[2025-05-15T15:56:28.771+0000] {processor.py:186} INFO - Started process (PID=852) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:56:28.774+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:56:28.779+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:28.779+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:56:29.997+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event', 'read_dataset_event_from_classic' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:56:30.065+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:30.064+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:56:30.117+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:30.117+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:56:30.130+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:30.130+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:56:30.170+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.410 seconds
+[2025-05-15T15:57:00.484+0000] {processor.py:186} INFO - Started process (PID=923) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:57:00.488+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:57:00.493+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:00.493+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:57:01.604+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event_from_classic', 'read_dataset_event' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:57:01.644+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:01.643+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:57:01.696+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:01.695+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:57:01.716+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:01.715+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:57:01.754+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.281 seconds
+[2025-05-15T15:57:32.034+0000] {processor.py:186} INFO - Started process (PID=996) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:57:32.036+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:57:32.040+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:32.039+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:57:33.429+0000] {processor.py:925} INFO - DAG(s) 'read_dataset_event', 'read_dataset_event_from_classic' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:57:33.485+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:33.484+0000] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-05-15T15:57:33.550+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:33.549+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:57:33.563+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:33.562+0000] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:57:33.610+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py took 1.586 seconds
+[2025-05-15T15:58:04.048+0000] {processor.py:186} INFO - Started process (PID=1070) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:58:04.063+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2025-05-15T15:58:04.085+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:58:04.083+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2025-05-15T15:58:12.244+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:58:12.240+0000] {process_utils.py:266} INFO - Waiting up to 5 seconds for processes to exit...
+[2025-05-15T15:58:12.255+0000] {logging_mixin.py:190} WARNING - Exception ignored in: <function WeakKeyDictionary.__init__.<locals>.remove at 0x7f3980e01260>
+[2025-05-15T15:58:12.257+0000] {logging_mixin.py:190} WARNING - Traceback (most recent call last):
+[2025-05-15T15:58:12.259+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/weakref.py", line 369, in remove
+[2025-05-15T15:58:12.262+0000] {logging_mixin.py:190} WARNING -     def remove(k, selfref=ref(self)):
+[2025-05-15T15:58:12.264+0000] {logging_mixin.py:190} WARNING -   File "/home/airflow/.local/lib/python3.12/site-packages/airflow/dag_processing/manager.py", line 466, in _exit_gracefully
+[2025-05-15T15:58:12.267+0000] {logging_mixin.py:190} WARNING -     self.log.debug("Current Stacktrace is: %s", "\n".join(map(str, inspect.stack())))
+[2025-05-15T15:58:12.269+0000] {logging_mixin.py:190} WARNING -                                                                    ^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.269+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1781, in stack
+[2025-05-15T15:58:12.275+0000] {logging_mixin.py:190} WARNING -     return getouterframes(sys._getframe(1), context)
+[2025-05-15T15:58:12.276+0000] {logging_mixin.py:190} WARNING -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.277+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1756, in getouterframes
+[2025-05-15T15:58:12.279+0000] {logging_mixin.py:190} WARNING -     traceback_info = getframeinfo(frame, context)
+[2025-05-15T15:58:12.280+0000] {logging_mixin.py:190} WARNING -                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.282+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1718, in getframeinfo
+[2025-05-15T15:58:12.284+0000] {logging_mixin.py:190} WARNING -     lines, lnum = findsource(frame)
+[2025-05-15T15:58:12.285+0000] {logging_mixin.py:190} WARNING -                   ^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.286+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1090, in findsource
+[2025-05-15T15:58:12.290+0000] {logging_mixin.py:190} WARNING -     module = getmodule(object, file)
+[2025-05-15T15:58:12.297+0000] {logging_mixin.py:190} WARNING -              ^^^^^^^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.298+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1016, in getmodule
+[2025-05-15T15:58:12.300+0000] {logging_mixin.py:190} WARNING -     os.path.realpath(f)] = module.__name__
+[2025-05-15T15:58:12.305+0000] {logging_mixin.py:190} WARNING -     ^^^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.307+0000] {logging_mixin.py:190} WARNING -   File "<frozen posixpath>", line 427, in realpath
+[2025-05-15T15:58:12.308+0000] {logging_mixin.py:190} WARNING -   File "<frozen posixpath>", line 462, in _joinrealpath
+[2025-05-15T15:58:12.309+0000] {logging_mixin.py:190} WARNING -   File "/home/airflow/.local/lib/python3.12/site-packages/airflow/dag_processing/manager.py", line 466, in _exit_gracefully
+[2025-05-15T15:58:12.311+0000] {logging_mixin.py:190} WARNING -     self.log.debug("Current Stacktrace is: %s", "\n".join(map(str, inspect.stack())))
+[2025-05-15T15:58:12.311+0000] {logging_mixin.py:190} WARNING -                                                                    ^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.312+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1781, in stack
+[2025-05-15T15:58:12.319+0000] {logging_mixin.py:190} WARNING -     return getouterframes(sys._getframe(1), context)
+[2025-05-15T15:58:12.323+0000] {logging_mixin.py:190} WARNING -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.325+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1756, in getouterframes
+[2025-05-15T15:58:12.327+0000] {logging_mixin.py:190} WARNING -     traceback_info = getframeinfo(frame, context)
+[2025-05-15T15:58:12.328+0000] {logging_mixin.py:190} WARNING -                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.329+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1718, in getframeinfo
+[2025-05-15T15:58:12.331+0000] {logging_mixin.py:190} WARNING -     lines, lnum = findsource(frame)
+[2025-05-15T15:58:12.331+0000] {logging_mixin.py:190} WARNING -                   ^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.332+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1090, in findsource
+[2025-05-15T15:58:12.333+0000] {logging_mixin.py:190} WARNING -     module = getmodule(object, file)
+[2025-05-15T15:58:12.334+0000] {logging_mixin.py:190} WARNING -              ^^^^^^^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.335+0000] {logging_mixin.py:190} WARNING -   File "/usr/local/lib/python3.12/inspect.py", line 1007, in getmodule
+[2025-05-15T15:58:12.336+0000] {logging_mixin.py:190} WARNING -     if ismodule(module) and hasattr(module, '__file__'):
+[2025-05-15T15:58:12.340+0000] {logging_mixin.py:190} WARNING -                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2025-05-15T15:58:12.345+0000] {logging_mixin.py:190} WARNING -   File "/home/airflow/.local/lib/python3.12/site-packages/airflow/dag_processing/manager.py", line 470, in _exit_gracefully
+[2025-05-15T15:58:12.346+0000] {logging_mixin.py:190} WARNING -     sys.exit(os.EX_OK)
+[2025-05-15T15:58:12.347+0000] {logging_mixin.py:190} WARNING - SystemExit: 0

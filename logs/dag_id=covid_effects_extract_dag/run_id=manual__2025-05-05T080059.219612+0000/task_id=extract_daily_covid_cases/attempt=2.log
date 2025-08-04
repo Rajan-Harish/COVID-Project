@@ -1,0 +1,140 @@
+[2025-05-05T08:10:14.684+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-05-05T08:10:14.720+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: covid_effects_extract_dag.extract_daily_covid_cases manual__2025-05-05T08:00:59.219612+00:00 [queued]>
+[2025-05-05T08:10:14.742+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: covid_effects_extract_dag.extract_daily_covid_cases manual__2025-05-05T08:00:59.219612+00:00 [queued]>
+[2025-05-05T08:10:14.744+0000] {taskinstance.py:2867} INFO - Starting attempt 2 of 2
+[2025-05-05T08:10:14.773+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): extract_daily_covid_cases> on 2025-05-05 08:00:59.219612+00:00
+[2025-05-05T08:10:14.798+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=947) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-05-05T08:10:14.801+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'covid_effects_extract_dag', 'extract_daily_covid_cases', 'manual__2025-05-05T08:00:59.219612+00:00', '--job-id', '317', '--raw', '--subdir', 'DAGS_FOLDER/CovidExtract.py', '--cfg-path', '/tmp/tmpv492u_e7']
+[2025-05-05T08:10:14.803+0000] {standard_task_runner.py:72} INFO - Started process 949 to run task
+[2025-05-05T08:10:14.804+0000] {standard_task_runner.py:105} INFO - Job 317: Subtask extract_daily_covid_cases
+[2025-05-05T08:10:14.904+0000] {task_command.py:467} INFO - Running <TaskInstance: covid_effects_extract_dag.extract_daily_covid_cases manual__2025-05-05T08:00:59.219612+00:00 [running]> on host 551645a7b72e
+[2025-05-05T08:10:15.132+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='covid_effects_extract_dag' AIRFLOW_CTX_TASK_ID='extract_daily_covid_cases' AIRFLOW_CTX_EXECUTION_DATE='2025-05-05T08:00:59.219612+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-05-05T08:00:59.219612+00:00'
+[2025-05-05T08:10:15.137+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-05-05T08:10:15.140+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-05-05T08:10:15.141+0000] {logging_mixin.py:190} INFO - Current task name:extract_daily_covid_cases state:running start_date:2025-05-05 08:10:14.721538+00:00
+[2025-05-05T08:10:15.143+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_extract_dag and current dag run status:running
+[2025-05-05T08:10:15.144+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-05-05T08:10:15.555+0000] {CovidExtract.py:25} INFO - Reading Excel file: /opt/***/data/COVID19_India_Large_Dataset_Uncleaned.xlsx (Sheet: Daily COVID Cases)...
+[2025-05-05T08:13:50.440+0000] {CovidExtract.py:44} INFO - Required columns: ['patient_id', 'state', 'date', 'confirmed_cases', 'recovered_cases', 'death_cases', 'etl_loaded_date', 'file_name']
+[2025-05-05T08:13:50.452+0000] {CovidExtract.py:45} INFO - First 5 extracted rows for Daily COVID Cases: [('P000001', 'Haryana', '01/14/2020', 0, 6294, 0, '2025-05-05 08:12:44', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('P000002_TA', 'Jharkhand', '2021-10-26', 6775, 6044, 991, '2025-05-05 08:12:44', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('USR_P000003_001', 'Nagaland', '2020-03-17', 0, 0, 945, '2025-05-05 08:12:44', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('P000004', 'Mumbai', '2020-06-28', 3789, 0, 856, '2025-05-05 08:12:44', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('P000005_001', 'Kolkata', '07-10-2021', 605, 2804, 0, '2025-05-05 08:12:44', 'COVID19_India_Large_Dataset_Uncleaned.xlsx')]
+[2025-05-05T08:13:50.454+0000] {CovidExtract.py:52} INFO - Generated Query for daily_covid_cases_EXT: 
+            INSERT INTO daily_covid_cases_EXT (patient_id, state, date, confirmed_cases, recovered_cases, death_cases, etl_loaded_date, file_name)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+        
+[2025-05-05T08:13:50.456+0000] {CovidExtract.py:54} INFO - Connecting to PostgreSQL for table: daily_covid_cases_EXT...
+[2025-05-05T08:13:50.648+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-05-05T08:13:50.708+0000] {CovidExtract.py:67} ERROR - Error in extract_and_load for Daily COVID Cases: relation "daily_covid_cases_ext" does not exist
+LINE 2:             INSERT INTO daily_covid_cases_EXT (patient_id, s...
+                                ^
+Traceback (most recent call last):
+  File "/opt/airflow/dags/CovidExtract.py", line 60, in extract_and_load
+    cursor.executemany(insert_query, data)
+psycopg2.errors.UndefinedTable: relation "daily_covid_cases_ext" does not exist
+LINE 2:             INSERT INTO daily_covid_cases_EXT (patient_id, s...
+                                ^
+
+[2025-05-05T08:13:50.745+0000] {taskinstance.py:3313} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 763, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/CovidExtract.py", line 60, in extract_and_load
+    cursor.executemany(insert_query, data)
+psycopg2.errors.UndefinedTable: relation "daily_covid_cases_ext" does not exist
+LINE 2:             INSERT INTO daily_covid_cases_EXT (patient_id, s...
+                                ^
+
+[2025-05-05T08:13:50.809+0000] {logging_mixin.py:190} INFO - Task instance in failure state
+[2025-05-05T08:13:50.811+0000] {logging_mixin.py:190} INFO - Task start:2025-05-05 08:10:14.721538+00:00 end:2025-05-05 08:13:50.799395+00:00 duration:216.077857
+[2025-05-05T08:13:50.813+0000] {logging_mixin.py:190} INFO - Task:<Task(PythonOperator): extract_daily_covid_cases> dag:<DAG: covid_effects_extract_dag> dagrun:<DagRun covid_effects_extract_dag @ 2025-05-05 08:00:59.219612+00:00: manual__2025-05-05T08:00:59.219612+00:00, state:running, queued_at: 2025-05-05 08:00:59.385495+00:00. externally triggered: True>
+[2025-05-05T08:13:50.813+0000] {logging_mixin.py:190} INFO - Failure caused by relation "daily_covid_cases_ext" does not exist
+LINE 2:             INSERT INTO daily_covid_cases_EXT (patient_id, s...
+                                ^
+[2025-05-05T08:13:50.814+0000] {taskinstance.py:1226} INFO - Marking task as FAILED. dag_id=covid_effects_extract_dag, task_id=extract_daily_covid_cases, run_id=manual__2025-05-05T08:00:59.219612+00:00, execution_date=20250505T080059, start_date=20250505T081014, end_date=20250505T081350
+[2025-05-05T08:13:50.952+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-05-05T08:13:50.959+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 317 for task extract_daily_covid_cases (relation "daily_covid_cases_ext" does not exist
+LINE 2:             INSERT INTO daily_covid_cases_EXT (patient_id, s...
+                                ^
+; 949)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3006, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 763, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/CovidExtract.py", line 60, in extract_and_load
+    cursor.executemany(insert_query, data)
+psycopg2.errors.UndefinedTable: relation "daily_covid_cases_ext" does not exist
+LINE 2:             INSERT INTO daily_covid_cases_EXT (patient_id, s...
+                                ^
+
+[2025-05-05T08:13:51.163+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2025-05-05T08:13:51.384+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

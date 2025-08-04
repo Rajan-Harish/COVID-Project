@@ -1,0 +1,30 @@
+[2025-04-07T07:19:19.543+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-04-07T07:19:19.589+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: reference_test_dag.reference_tests manual__2025-04-07T07:18:56.216796+00:00 [queued]>
+[2025-04-07T07:19:19.610+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: reference_test_dag.reference_tests manual__2025-04-07T07:18:56.216796+00:00 [queued]>
+[2025-04-07T07:19:19.612+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2025-04-07T07:19:19.642+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): reference_tests> on 2025-04-07 07:18:56.216796+00:00
+[2025-04-07T07:19:19.674+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=786) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-04-07T07:19:19.677+0000] {standard_task_runner.py:72} INFO - Started process 795 to run task
+[2025-04-07T07:19:19.679+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'reference_test_dag', 'reference_tests', 'manual__2025-04-07T07:18:56.216796+00:00', '--job-id', '259', '--raw', '--subdir', 'DAGS_FOLDER/reftest.py', '--cfg-path', '/tmp/tmpjvyrdesy']
+[2025-04-07T07:19:19.682+0000] {standard_task_runner.py:105} INFO - Job 259: Subtask reference_tests
+[2025-04-07T07:19:19.838+0000] {task_command.py:467} INFO - Running <TaskInstance: reference_test_dag.reference_tests manual__2025-04-07T07:18:56.216796+00:00 [running]> on host 551645a7b72e
+[2025-04-07T07:19:20.086+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='reference_test_dag' AIRFLOW_CTX_TASK_ID='reference_tests' AIRFLOW_CTX_EXECUTION_DATE='2025-04-07T07:18:56.216796+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-04-07T07:18:56.216796+00:00'
+[2025-04-07T07:19:20.090+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-04-07T07:19:20.091+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-04-07T07:19:20.092+0000] {logging_mixin.py:190} INFO - Current task name:reference_tests state:running start_date:2025-04-07 07:19:19.591044+00:00
+[2025-04-07T07:19:20.093+0000] {logging_mixin.py:190} INFO - Dag name:reference_test_dag and current dag run status:running
+[2025-04-07T07:19:20.095+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-04-07T07:19:20.119+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-04-07T07:19:25.643+0000] {reftest.py:46} INFO - ✅ Successfully loaded aggregated data into reference_test table.
+[2025-04-07T07:19:25.646+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-04-07T07:19:25.674+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-04-07T07:19:25.680+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=reference_test_dag, task_id=reference_tests, run_id=manual__2025-04-07T07:18:56.216796+00:00, execution_date=20250407T071856, start_date=20250407T071919, end_date=20250407T071925
+[2025-04-07T07:19:25.782+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-04-07T07:19:25.786+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-04-07T07:19:25.788+0000] {logging_mixin.py:190} INFO - Dag name:reference_test_dag queued_at:2025-04-07 07:18:56.717561+00:00
+[2025-04-07T07:19:25.790+0000] {logging_mixin.py:190} INFO - Task hostname:551645a7b72e operator:PythonOperator
+[2025-04-07T07:19:25.841+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-04-07T07:19:25.918+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-04-07T07:19:25.922+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

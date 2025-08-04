@@ -1,0 +1,180 @@
+[2025-03-20T07:02:49.324+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-20T07:02:49.348+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: covid_effects_transform_dag.transform_testing_lab_data manual__2025-03-20T06:54:47.027402+00:00 [queued]>
+[2025-03-20T07:02:49.375+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: covid_effects_transform_dag.transform_testing_lab_data manual__2025-03-20T06:54:47.027402+00:00 [queued]>
+[2025-03-20T07:02:49.376+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2025-03-20T07:02:49.391+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): transform_testing_lab_data> on 2025-03-20 06:54:47.027402+00:00
+[2025-03-20T07:02:49.406+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=564) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-03-20T07:02:49.408+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'covid_effects_transform_dag', 'transform_testing_lab_data', 'manual__2025-03-20T06:54:47.027402+00:00', '--job-id', '219', '--raw', '--subdir', 'DAGS_FOLDER/covidtransform.py', '--cfg-path', '/tmp/tmp069p6rqy']
+[2025-03-20T07:02:49.409+0000] {standard_task_runner.py:72} INFO - Started process 566 to run task
+[2025-03-20T07:02:49.410+0000] {standard_task_runner.py:105} INFO - Job 219: Subtask transform_testing_lab_data
+[2025-03-20T07:02:49.497+0000] {task_command.py:467} INFO - Running <TaskInstance: covid_effects_transform_dag.transform_testing_lab_data manual__2025-03-20T06:54:47.027402+00:00 [running]> on host 551645a7b72e
+[2025-03-20T07:02:49.602+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='covid_effects_transform_dag' AIRFLOW_CTX_TASK_ID='transform_testing_lab_data' AIRFLOW_CTX_EXECUTION_DATE='2025-03-20T06:54:47.027402+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-03-20T06:54:47.027402+00:00'
+[2025-03-20T07:02:49.606+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-03-20T07:02:49.607+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-03-20T07:02:49.607+0000] {logging_mixin.py:190} INFO - Current task name:transform_testing_lab_data state:running start_date:2025-03-20 07:02:49.349579+00:00
+[2025-03-20T07:02:49.608+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_transform_dag and current dag run status:running
+[2025-03-20T07:02:49.609+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-20T07:02:49.620+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-03-20T07:02:52.741+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:52.970+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:53.125+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:53.503+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:53.862+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:54.027+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:54.235+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:54.525+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:54.857+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:55.188+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:55.527+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:55.761+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:56.040+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:56.374+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:56.609+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:56.863+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:57.152+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:57.329+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:57.446+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:57.634+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:57.733+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:58.015+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:58.260+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:58.392+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:58.545+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:58.699+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:58.809+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:59.059+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:59.283+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:59.412+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:59.584+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:59.729+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:59.854+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:02:59.974+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:00.100+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:00.322+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:00.451+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:00.557+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:00.868+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:01.100+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:01.193+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:01.322+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:01.478+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:01.686+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:01.839+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:01.990+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:02.225+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:02.430+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:02.656+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:02.849+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:03.032+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:03.215+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:03.346+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:03.494+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:03.744+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:03.951+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:04.210+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:04.440+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:04.722+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:05.023+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:05.348+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:05.606+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:05.887+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:06.152+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:06.439+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:06.776+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:07.093+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:07.386+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:07.643+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:07.921+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:08.164+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:08.466+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:08.782+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:09.258+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:09.676+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:09.983+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:10.360+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:10.931+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:11.258+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:11.696+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:12.267+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:12.735+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:13.063+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:13.465+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:13.690+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:13.906+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:14.115+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:14.401+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:14.765+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:15.064+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:15.511+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:15.815+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:16.078+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:16.352+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:16.592+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:16.937+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:17.220+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:17.478+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:17.739+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:18.011+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:18.285+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:18.611+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:18.993+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:19.270+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:19.528+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:19.791+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:20.024+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:20.282+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:20.604+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:20.779+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:20.974+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:21.225+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:24.647+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:24.878+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:25.138+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:25.312+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:25.598+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:25.941+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:26.265+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:26.523+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:26.698+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:26.919+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:27.106+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:27.345+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:27.575+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:27.800+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:28.078+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:28.344+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:28.603+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:28.835+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:29.079+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:29.365+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:29.562+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:29.695+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:29.835+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:30.010+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:30.272+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:30.539+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:30.744+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:31.045+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:31.351+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:31.640+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:31.776+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:31.950+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:32.152+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:32.383+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:32.537+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:32.850+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:33.081+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:33.301+0000] {sql.py:639} INFO - Loaded 1000 rows into testing_lab_data_sfm so far
+[2025-03-20T07:03:33.302+0000] {sql.py:652} INFO - Done loading. Loaded a total of 150000 rows into testing_lab_data_sfm
+[2025-03-20T07:03:34.530+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-03-20T07:03:34.546+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-20T07:03:34.547+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=covid_effects_transform_dag, task_id=transform_testing_lab_data, run_id=manual__2025-03-20T06:54:47.027402+00:00, execution_date=20250320T065447, start_date=20250320T070249, end_date=20250320T070334
+[2025-03-20T07:03:34.589+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-03-20T07:03:34.589+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-03-20T07:03:34.590+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_transform_dag queued_at:2025-03-20 06:54:47.156213+00:00
+[2025-03-20T07:03:34.591+0000] {logging_mixin.py:190} INFO - Task hostname:551645a7b72e operator:PythonOperator
+[2025-03-20T07:03:34.627+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-20T07:03:34.716+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-03-20T07:03:34.718+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

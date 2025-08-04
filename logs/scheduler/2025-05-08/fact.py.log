@@ -1,0 +1,1316 @@
+[2025-05-08T09:23:30.149+0000] {processor.py:186} INFO - Started process (PID=73) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:23:30.156+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:23:30.188+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:23:30.183+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:23:30.287+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:23:30.450+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:23:30.450+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:23:30.502+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:23:30.502+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:23:30.553+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.470 seconds
+[2025-05-08T09:24:00.836+0000] {processor.py:186} INFO - Started process (PID=144) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:24:00.839+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:24:00.847+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:24:00.845+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:24:00.897+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:24:00.965+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:24:00.964+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:24:01.012+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:24:01.012+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:24:01.090+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.273 seconds
+[2025-05-08T09:24:31.760+0000] {processor.py:186} INFO - Started process (PID=215) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:24:31.762+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:24:31.768+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:24:31.767+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:24:31.811+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:24:31.858+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:24:31.857+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:24:31.898+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:24:31.898+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:24:31.961+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.212 seconds
+[2025-05-08T09:25:05.372+0000] {processor.py:186} INFO - Started process (PID=283) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:25:05.374+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:25:05.381+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:25:05.380+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:25:05.410+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:25:05.456+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:25:05.455+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:25:05.482+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:25:05.482+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:25:05.529+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.169 seconds
+[2025-05-08T09:25:36.150+0000] {processor.py:186} INFO - Started process (PID=348) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:25:36.153+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:25:36.158+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:25:36.157+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:25:36.217+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:25:36.276+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:25:36.275+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:25:36.319+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:25:36.318+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:25:36.371+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.235 seconds
+[2025-05-08T09:26:06.900+0000] {processor.py:186} INFO - Started process (PID=419) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:26:06.907+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:26:06.913+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:26:06.913+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:26:06.985+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:26:07.033+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:26:07.032+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:26:07.071+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:26:07.070+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:26:07.134+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.249 seconds
+[2025-05-08T09:26:38.119+0000] {processor.py:186} INFO - Started process (PID=481) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:26:38.121+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:26:38.126+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:26:38.126+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:26:38.157+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:26:38.203+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:26:38.202+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:26:38.233+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:26:38.233+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:26:38.276+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.168 seconds
+[2025-05-08T09:27:09.552+0000] {processor.py:186} INFO - Started process (PID=551) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:27:09.554+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:27:09.560+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:27:09.559+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:27:09.590+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:27:09.628+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:27:09.628+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:27:09.655+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:27:09.655+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:27:09.694+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.154 seconds
+[2025-05-08T09:27:40.586+0000] {processor.py:186} INFO - Started process (PID=619) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:27:40.588+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:27:40.593+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:27:40.592+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:27:40.619+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:27:40.650+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:27:40.649+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:27:40.673+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:27:40.673+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:27:40.711+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.133 seconds
+[2025-05-08T09:28:11.653+0000] {processor.py:186} INFO - Started process (PID=682) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:28:11.655+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:28:11.665+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:28:11.665+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:28:11.716+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:28:11.761+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:28:11.760+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:28:11.789+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:28:11.788+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:28:11.826+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.193 seconds
+[2025-05-08T09:28:42.545+0000] {processor.py:186} INFO - Started process (PID=749) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:28:42.548+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:28:42.554+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:28:42.553+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:28:42.583+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:28:42.611+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:28:42.610+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:28:42.638+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:28:42.638+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:28:42.675+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.141 seconds
+[2025-05-08T09:29:14.906+0000] {processor.py:186} INFO - Started process (PID=816) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:29:14.909+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:29:14.914+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:29:14.913+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:29:14.948+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:29:14.990+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:29:14.989+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:29:15.040+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:29:15.039+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:29:15.106+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.214 seconds
+[2025-05-08T09:29:45.308+0000] {processor.py:186} INFO - Started process (PID=877) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:29:45.311+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:29:45.316+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:29:45.315+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:29:45.348+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:29:45.390+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:29:45.389+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:29:45.423+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:29:45.423+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:29:45.465+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.168 seconds
+[2025-05-08T09:30:16.094+0000] {processor.py:186} INFO - Started process (PID=948) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:30:16.096+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:30:16.102+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:30:16.101+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:30:16.139+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:30:16.206+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:30:16.205+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:30:16.263+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:30:16.262+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:30:16.312+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.233 seconds
+[2025-05-08T09:30:46.559+0000] {processor.py:186} INFO - Started process (PID=1020) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:30:46.562+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:30:46.573+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:30:46.571+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:30:46.646+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:30:46.699+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:30:46.698+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:30:46.730+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:30:46.730+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:30:46.772+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.231 seconds
+[2025-05-08T09:31:17.744+0000] {processor.py:186} INFO - Started process (PID=1091) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:31:17.746+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:31:17.751+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:31:17.751+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:31:17.795+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:31:17.840+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:31:17.840+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:31:17.866+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:31:17.865+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:31:17.924+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.190 seconds
+[2025-05-08T09:31:49.748+0000] {processor.py:186} INFO - Started process (PID=1162) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:31:49.751+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:31:49.759+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:31:49.757+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:31:49.796+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:31:49.850+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:31:49.849+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:31:49.889+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:31:49.889+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:31:49.941+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.211 seconds
+[2025-05-08T09:32:22.823+0000] {processor.py:186} INFO - Started process (PID=1233) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:32:22.826+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:32:22.833+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:32:22.832+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:32:22.893+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:32:22.966+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:32:22.965+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:32:22.995+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:32:22.994+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:32:23.026+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.232 seconds
+[2025-05-08T09:32:55.466+0000] {processor.py:186} INFO - Started process (PID=1304) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:32:55.469+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:32:55.475+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:32:55.474+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:32:55.504+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:32:55.542+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:32:55.542+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:32:55.567+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:32:55.567+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:32:55.606+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.151 seconds
+[2025-05-08T09:33:27.783+0000] {processor.py:186} INFO - Started process (PID=1375) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:33:27.786+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:33:27.795+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:33:27.794+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:33:27.837+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:33:27.887+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:33:27.887+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:33:27.913+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:33:27.913+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:33:27.945+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.182 seconds
+[2025-05-08T09:34:01.250+0000] {processor.py:186} INFO - Started process (PID=1446) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:34:01.260+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:34:01.291+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:34:01.287+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:34:01.423+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:34:01.512+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:34:01.511+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:34:01.570+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:34:01.570+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:34:01.627+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.439 seconds
+[2025-05-08T09:34:33.329+0000] {processor.py:186} INFO - Started process (PID=1517) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:34:33.332+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:34:33.338+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:34:33.337+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:34:33.413+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:34:33.457+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:34:33.457+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:34:33.487+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:34:33.487+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:34:33.558+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.240 seconds
+[2025-05-08T09:35:06.380+0000] {processor.py:186} INFO - Started process (PID=1588) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:35:06.383+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:35:06.392+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:35:06.391+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:35:06.444+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:35:06.515+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:35:06.514+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:35:06.551+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:35:06.551+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:35:06.590+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.228 seconds
+[2025-05-08T09:35:38.482+0000] {processor.py:186} INFO - Started process (PID=1659) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:35:38.484+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:35:38.488+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:35:38.488+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:35:38.521+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:35:38.553+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:35:38.552+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:35:38.580+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:35:38.580+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:35:38.614+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.143 seconds
+[2025-05-08T09:36:11.582+0000] {processor.py:186} INFO - Started process (PID=1730) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:36:11.584+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:36:11.589+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:36:11.589+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:36:11.623+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:36:11.662+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:36:11.662+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:36:11.692+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:36:11.691+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:36:11.744+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.173 seconds
+[2025-05-08T09:36:45.100+0000] {processor.py:186} INFO - Started process (PID=1801) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:36:45.103+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:36:45.108+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:36:45.107+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:36:45.135+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:36:45.171+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:36:45.169+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:36:45.209+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:36:45.207+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:36:45.263+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.173 seconds
+[2025-05-08T09:37:17.854+0000] {processor.py:186} INFO - Started process (PID=1872) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:37:17.855+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:37:17.861+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:37:17.859+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:37:17.887+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:37:17.926+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:37:17.925+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:37:17.950+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:37:17.950+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:37:17.989+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.147 seconds
+[2025-05-08T09:37:50.944+0000] {processor.py:186} INFO - Started process (PID=1943) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:37:50.947+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:37:50.954+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:37:50.953+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:37:51.007+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:37:51.074+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:37:51.074+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:37:51.111+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:37:51.111+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:37:51.147+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.221 seconds
+[2025-05-08T09:38:24.708+0000] {processor.py:186} INFO - Started process (PID=2014) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:38:24.710+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:38:24.715+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:38:24.715+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:38:24.750+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:38:24.808+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:38:24.807+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:38:24.842+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:38:24.842+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:38:24.876+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.177 seconds
+[2025-05-08T09:38:58.415+0000] {processor.py:186} INFO - Started process (PID=2085) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:38:58.419+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:38:58.428+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:38:58.427+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:38:58.483+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:38:58.550+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:38:58.549+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:38:58.611+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:38:58.610+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:38:58.649+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.256 seconds
+[2025-05-08T09:39:31.239+0000] {processor.py:186} INFO - Started process (PID=2156) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:39:31.242+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:39:31.246+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:39:31.245+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:39:31.276+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:39:31.317+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:39:31.316+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:39:31.354+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:39:31.354+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:39:31.398+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.171 seconds
+[2025-05-08T09:40:04.988+0000] {processor.py:186} INFO - Started process (PID=2227) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:40:04.989+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:40:04.994+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:40:04.994+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:40:05.019+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:40:05.049+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:40:05.048+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:40:05.075+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:40:05.074+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:40:05.108+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.134 seconds
+[2025-05-08T09:40:38.087+0000] {processor.py:186} INFO - Started process (PID=2298) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:40:38.090+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:40:38.096+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:40:38.095+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:40:38.121+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:40:38.161+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:40:38.161+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:40:38.201+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:40:38.196+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:40:38.243+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.167 seconds
+[2025-05-08T09:41:11.108+0000] {processor.py:186} INFO - Started process (PID=2369) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:41:11.115+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:41:11.132+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:41:11.129+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:41:11.228+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:41:11.302+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:41:11.301+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:41:11.333+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:41:11.332+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:41:11.365+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.286 seconds
+[2025-05-08T09:41:45.203+0000] {processor.py:186} INFO - Started process (PID=2441) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:41:45.207+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:41:45.218+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:41:45.218+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:41:45.263+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:41:45.324+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:41:45.324+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:41:45.357+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:41:45.356+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:41:45.392+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.209 seconds
+[2025-05-08T09:42:18.241+0000] {processor.py:186} INFO - Started process (PID=2512) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:42:18.243+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:42:18.248+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:42:18.247+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:42:18.279+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:42:18.312+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:42:18.312+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:42:18.347+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:42:18.347+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:42:18.380+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.155 seconds
+[2025-05-08T09:42:51.136+0000] {processor.py:186} INFO - Started process (PID=2583) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:42:51.140+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:42:51.146+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:42:51.145+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:42:51.183+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:42:51.225+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:42:51.224+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:42:51.257+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:42:51.257+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:42:51.303+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.179 seconds
+[2025-05-08T09:43:24.650+0000] {processor.py:186} INFO - Started process (PID=2654) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:43:24.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:43:24.660+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:43:24.659+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:43:24.694+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:43:24.731+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:43:24.730+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:43:24.757+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:43:24.757+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:43:24.792+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.155 seconds
+[2025-05-08T09:43:57.815+0000] {processor.py:186} INFO - Started process (PID=2726) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:43:57.818+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:43:57.828+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:43:57.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:43:57.899+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:43:57.938+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:43:57.937+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:43:57.961+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:43:57.961+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:43:57.996+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.202 seconds
+[2025-05-08T09:44:31.407+0000] {processor.py:186} INFO - Started process (PID=2797) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:44:31.411+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:44:31.434+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:44:31.432+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:44:31.483+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:44:31.570+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:44:31.569+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:44:31.613+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:44:31.612+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:44:31.646+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.278 seconds
+[2025-05-08T09:45:04.645+0000] {processor.py:186} INFO - Started process (PID=2868) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:45:04.648+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:45:04.654+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:45:04.653+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:45:04.685+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:45:04.731+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:45:04.730+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:45:04.771+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:45:04.770+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:45:04.813+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.180 seconds
+[2025-05-08T09:45:38.390+0000] {processor.py:186} INFO - Started process (PID=2939) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:45:38.392+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:45:38.399+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:45:38.399+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:45:38.443+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:45:38.480+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:45:38.479+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:45:38.520+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:45:38.519+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:45:38.559+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.182 seconds
+[2025-05-08T09:46:11.401+0000] {processor.py:186} INFO - Started process (PID=3010) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:46:11.403+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:46:11.409+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:46:11.408+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:46:11.440+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:46:11.496+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:46:11.495+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:46:11.520+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:46:11.519+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:46:11.551+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.163 seconds
+[2025-05-08T09:46:44.680+0000] {processor.py:186} INFO - Started process (PID=3081) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:46:44.682+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:46:44.687+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:46:44.686+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:46:44.726+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:46:44.768+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:46:44.767+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:46:44.795+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:46:44.794+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:46:44.835+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.170 seconds
+[2025-05-08T09:47:18.310+0000] {processor.py:186} INFO - Started process (PID=3152) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:47:18.312+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:47:18.318+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:47:18.317+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:47:18.354+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:47:18.392+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:47:18.392+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:47:18.416+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:47:18.416+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:47:18.454+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.160 seconds
+[2025-05-08T09:47:51.576+0000] {processor.py:186} INFO - Started process (PID=3223) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:47:51.578+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:47:51.586+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:47:51.585+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:47:51.619+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:47:51.657+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:47:51.656+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:47:51.690+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:47:51.690+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:47:51.734+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.177 seconds
+[2025-05-08T09:48:24.984+0000] {processor.py:186} INFO - Started process (PID=3294) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:48:24.986+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:48:24.991+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:48:24.991+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:48:25.024+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:48:25.062+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:48:25.061+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:48:25.092+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:48:25.091+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:48:25.133+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.159 seconds
+[2025-05-08T09:48:58.055+0000] {processor.py:186} INFO - Started process (PID=3365) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:48:58.057+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:48:58.062+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:48:58.061+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:48:58.092+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:48:58.129+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:48:58.128+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:48:58.175+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:48:58.173+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:48:58.221+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.180 seconds
+[2025-05-08T09:49:31.513+0000] {processor.py:186} INFO - Started process (PID=3436) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:49:31.515+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:49:31.520+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:49:31.519+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:49:31.556+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:49:31.598+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:49:31.598+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:49:31.625+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:49:31.625+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:49:31.657+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.153 seconds
+[2025-05-08T09:50:04.534+0000] {processor.py:186} INFO - Started process (PID=3507) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:50:04.538+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:50:04.543+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:50:04.542+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:50:04.570+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:50:04.622+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:50:04.621+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:50:04.673+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:50:04.673+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:50:04.724+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.208 seconds
+[2025-05-08T09:50:38.264+0000] {processor.py:186} INFO - Started process (PID=3578) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:50:38.268+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:50:38.279+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:50:38.277+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:50:38.341+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:50:38.412+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:50:38.412+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:50:38.445+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:50:38.445+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:50:38.491+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.248 seconds
+[2025-05-08T09:51:11.848+0000] {processor.py:186} INFO - Started process (PID=3649) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:51:11.854+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:51:11.865+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:51:11.862+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:51:11.935+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:51:12.002+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:51:12.001+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:51:12.036+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:51:12.035+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:51:12.373+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.552 seconds
+[2025-05-08T09:51:44.881+0000] {processor.py:186} INFO - Started process (PID=3720) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:51:44.885+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:51:44.899+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:51:44.897+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:51:44.938+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:51:44.980+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:51:44.979+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:51:45.017+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:51:45.016+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:51:45.373+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.527 seconds
+[2025-05-08T09:52:17.833+0000] {processor.py:186} INFO - Started process (PID=3791) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:52:17.836+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:52:17.842+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:52:17.841+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:52:17.887+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:52:17.923+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:52:17.923+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:52:17.967+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:52:17.966+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:52:18.368+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.551 seconds
+[2025-05-08T09:52:51.363+0000] {processor.py:186} INFO - Started process (PID=3862) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:52:51.369+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:52:51.378+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:52:51.377+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:52:51.430+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:52:51.474+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:52:51.473+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:52:51.530+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:52:51.529+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:52:51.609+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.261 seconds
+[2025-05-08T09:53:24.796+0000] {processor.py:186} INFO - Started process (PID=3933) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:53:24.799+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:53:24.811+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:53:24.809+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:53:24.871+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:53:24.946+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:53:24.946+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:53:24.973+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:53:24.973+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:53:25.009+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.231 seconds
+[2025-05-08T09:53:55.540+0000] {processor.py:186} INFO - Started process (PID=4004) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:53:55.544+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:53:55.553+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:53:55.552+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:53:55.611+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:53:55.658+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:53:55.658+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:53:55.695+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:53:55.694+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:53:55.740+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.224 seconds
+[2025-05-08T09:54:25.893+0000] {processor.py:186} INFO - Started process (PID=4075) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:54:25.896+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:54:25.901+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:54:25.900+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:54:25.929+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:54:25.968+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:54:25.968+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:54:25.996+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:54:25.996+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:54:26.035+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.157 seconds
+[2025-05-08T09:54:56.523+0000] {processor.py:186} INFO - Started process (PID=4146) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:54:56.526+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:54:56.532+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:54:56.531+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:54:56.582+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:54:56.622+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:54:56.622+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:54:56.686+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:54:56.685+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:54:56.788+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.279 seconds
+[2025-05-08T09:55:27.446+0000] {processor.py:186} INFO - Started process (PID=4217) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:55:27.447+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:55:27.452+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:55:27.451+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:55:27.483+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:55:27.532+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:55:27.531+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:55:27.588+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:55:27.587+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:55:27.645+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.210 seconds
+[2025-05-08T09:55:58.478+0000] {processor.py:186} INFO - Started process (PID=4288) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:55:58.480+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:55:58.485+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:55:58.484+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:55:58.530+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:55:58.598+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:55:58.597+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:55:58.633+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:55:58.633+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:55:58.683+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.220 seconds
+[2025-05-08T09:56:29.167+0000] {processor.py:186} INFO - Started process (PID=4359) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:56:29.169+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:56:29.175+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:56:29.174+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:56:29.201+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:56:29.238+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:56:29.238+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:56:29.264+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:56:29.263+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:56:29.311+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.154 seconds
+[2025-05-08T09:57:02.426+0000] {processor.py:186} INFO - Started process (PID=4430) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:57:02.428+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:57:02.434+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:57:02.433+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:57:02.473+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:57:02.515+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:57:02.515+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:57:02.537+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:57:02.536+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:57:02.576+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.159 seconds
+[2025-05-08T09:57:33.772+0000] {processor.py:186} INFO - Started process (PID=4502) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:57:33.774+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:57:33.778+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:57:33.778+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:57:33.806+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:57:33.841+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:57:33.841+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:57:33.873+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:57:33.873+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:57:33.946+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.187 seconds
+[2025-05-08T09:58:04.524+0000] {processor.py:186} INFO - Started process (PID=4562) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:58:04.529+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:58:04.538+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:58:04.536+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:58:04.578+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:58:04.625+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:58:04.624+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:58:04.657+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:58:04.656+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:58:04.704+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.203 seconds
+[2025-05-08T09:58:35.112+0000] {processor.py:186} INFO - Started process (PID=4633) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:58:35.114+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:58:35.119+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:58:35.119+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:58:35.150+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:58:35.184+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:58:35.184+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:58:35.214+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:58:35.214+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:58:35.265+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.162 seconds
+[2025-05-08T09:59:06.155+0000] {processor.py:186} INFO - Started process (PID=4703) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:59:06.158+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:59:06.162+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:59:06.162+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:59:06.199+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:59:06.240+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:59:06.240+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:59:06.271+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:59:06.271+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:59:06.317+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.173 seconds
+[2025-05-08T09:59:37.916+0000] {processor.py:186} INFO - Started process (PID=4769) to work on /opt/airflow/dags/fact.py
+[2025-05-08T09:59:37.918+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T09:59:37.923+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:59:37.922+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T09:59:37.959+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T09:59:37.997+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:59:37.996+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T09:59:38.022+0000] {logging_mixin.py:190} INFO - [2025-05-08T09:59:38.021+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T09:59:38.062+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.157 seconds
+[2025-05-08T10:00:08.659+0000] {processor.py:186} INFO - Started process (PID=4823) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:00:08.662+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:00:08.670+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:00:08.669+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:00:08.705+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:00:08.739+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:00:08.738+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:00:08.764+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:00:08.763+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:00:08.801+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.157 seconds
+[2025-05-08T10:00:41.265+0000] {processor.py:186} INFO - Started process (PID=4893) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:00:41.268+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:00:41.273+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:00:41.272+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:00:41.301+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:00:41.343+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:00:41.343+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:00:41.376+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:00:41.376+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:00:41.421+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.169 seconds
+[2025-05-08T10:01:16.047+0000] {processor.py:186} INFO - Started process (PID=4964) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:01:16.062+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:01:16.075+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:01:16.075+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:01:16.185+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:01:16.239+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:01:16.238+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:01:16.308+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:01:16.307+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:01:16.434+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.404 seconds
+[2025-05-08T10:01:49.068+0000] {processor.py:186} INFO - Started process (PID=5030) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:01:49.071+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:01:49.076+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:01:49.075+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:01:49.106+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:01:49.170+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:01:49.169+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:01:49.199+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:01:49.198+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:01:49.245+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.188 seconds
+[2025-05-08T10:02:20.174+0000] {processor.py:186} INFO - Started process (PID=5097) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:02:20.176+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:02:20.181+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:02:20.180+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:02:20.218+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:02:20.261+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:02:20.261+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:02:20.298+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:02:20.297+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:02:20.335+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.174 seconds
+[2025-05-08T10:02:52.036+0000] {processor.py:186} INFO - Started process (PID=5159) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:02:52.039+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:02:52.044+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:02:52.044+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:02:52.085+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:02:52.132+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:02:52.131+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:02:52.164+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:02:52.164+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:02:52.208+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.184 seconds
+[2025-05-08T10:03:25.076+0000] {processor.py:186} INFO - Started process (PID=5230) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:03:25.078+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:03:25.085+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:03:25.084+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:03:25.146+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:03:25.194+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:03:25.193+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:03:25.233+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:03:25.232+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:03:25.271+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.211 seconds
+[2025-05-08T10:03:58.353+0000] {processor.py:186} INFO - Started process (PID=5301) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:03:58.356+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:03:58.362+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:03:58.361+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:03:58.399+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:03:58.446+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:03:58.445+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:03:58.474+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:03:58.474+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:03:58.516+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.173 seconds
+[2025-05-08T10:04:31.644+0000] {processor.py:186} INFO - Started process (PID=5372) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:04:31.647+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:04:31.653+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:04:31.651+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:04:31.698+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:04:31.742+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:04:31.741+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:04:31.794+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:04:31.793+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:04:31.874+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.295 seconds
+[2025-05-08T10:05:04.805+0000] {processor.py:186} INFO - Started process (PID=5443) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:05:04.808+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:05:04.813+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:05:04.812+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:05:04.852+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:05:04.893+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:05:04.892+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:05:04.923+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:05:04.923+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:05:04.997+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.206 seconds
+[2025-05-08T10:05:38.159+0000] {processor.py:186} INFO - Started process (PID=5514) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:05:38.162+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:05:38.170+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:05:38.169+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:05:38.207+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:05:38.255+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:05:38.255+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:05:38.289+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:05:38.288+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:05:38.398+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.255 seconds
+[2025-05-08T10:06:12.050+0000] {processor.py:186} INFO - Started process (PID=5585) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:06:12.054+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:06:12.064+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:06:12.063+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:06:12.128+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:06:12.182+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:06:12.181+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:06:12.212+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:06:12.211+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:06:12.247+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.219 seconds
+[2025-05-08T10:06:44.908+0000] {processor.py:186} INFO - Started process (PID=5656) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:06:44.913+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:06:44.923+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:06:44.921+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:06:44.988+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:06:45.022+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:06:45.021+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:06:45.052+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:06:45.051+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:06:45.088+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.206 seconds
+[2025-05-08T10:07:18.274+0000] {processor.py:186} INFO - Started process (PID=5727) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:07:18.277+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:07:18.285+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:07:18.284+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:07:18.331+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:07:18.371+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:07:18.371+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:07:18.401+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:07:18.400+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:07:18.437+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.181 seconds
+[2025-05-08T10:07:51.854+0000] {processor.py:186} INFO - Started process (PID=5798) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:07:51.856+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:07:51.865+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:07:51.864+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:07:51.906+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:07:51.950+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:07:51.950+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:07:51.991+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:07:51.991+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:07:52.031+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.212 seconds
+[2025-05-08T10:08:24.917+0000] {processor.py:186} INFO - Started process (PID=5869) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:08:24.921+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:08:24.928+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:08:24.927+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:08:24.965+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:08:24.998+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:08:24.997+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:08:25.025+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:08:25.024+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:08:25.056+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.151 seconds
+[2025-05-08T10:08:58.928+0000] {processor.py:186} INFO - Started process (PID=5940) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:08:58.934+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:08:58.949+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:08:58.947+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:08:59.006+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:08:59.067+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:08:59.066+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:08:59.112+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:08:59.111+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:08:59.151+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.248 seconds
+[2025-05-08T10:09:31.910+0000] {processor.py:186} INFO - Started process (PID=6011) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:09:31.914+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:09:31.920+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:09:31.919+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:09:31.955+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:09:31.997+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:09:31.996+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:09:32.022+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:09:32.021+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:09:32.061+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.164 seconds
+[2025-05-08T10:10:04.908+0000] {processor.py:186} INFO - Started process (PID=6082) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:10:04.913+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:10:04.925+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:10:04.924+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:10:04.956+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:10:04.995+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:10:04.995+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:10:05.025+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:10:05.024+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:10:05.071+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.183 seconds
+[2025-05-08T10:10:38.302+0000] {processor.py:186} INFO - Started process (PID=6152) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:10:38.304+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:10:38.308+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:10:38.307+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:10:38.337+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:10:38.369+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:10:38.369+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:10:38.393+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:10:38.393+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:10:38.426+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.139 seconds
+[2025-05-08T10:11:11.996+0000] {processor.py:186} INFO - Started process (PID=6224) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:11:11.999+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:11:12.010+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:11:12.008+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:11:12.059+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:11:12.110+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:11:12.110+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:11:12.134+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:11:12.134+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:11:12.171+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.195 seconds
+[2025-05-08T10:11:45.202+0000] {processor.py:186} INFO - Started process (PID=6295) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:11:45.204+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:11:45.211+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:11:45.209+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:11:45.249+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:11:45.297+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:11:45.296+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:11:45.330+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:11:45.330+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:11:45.375+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.189 seconds
+[2025-05-08T10:12:18.418+0000] {processor.py:186} INFO - Started process (PID=6366) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:12:18.422+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:12:18.436+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:12:18.435+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:12:18.507+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:12:18.555+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:12:18.554+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:12:18.585+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:12:18.584+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:12:18.626+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.231 seconds
+[2025-05-08T10:12:51.993+0000] {processor.py:186} INFO - Started process (PID=6437) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:12:51.997+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:12:52.001+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:12:52.001+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:12:52.032+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:12:52.062+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:12:52.062+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:12:52.084+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:12:52.084+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:12:52.111+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.133 seconds
+[2025-05-08T10:13:25.576+0000] {processor.py:186} INFO - Started process (PID=6508) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:13:25.602+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:13:25.688+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:13:25.680+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:13:25.998+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:13:26.874+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:13:26.865+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:13:27.131+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:13:27.130+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:13:27.272+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 1.985 seconds
+[2025-05-08T10:13:58.771+0000] {processor.py:186} INFO - Started process (PID=6579) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:13:58.775+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:13:58.786+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:13:58.784+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:13:58.817+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:13:58.853+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:13:58.853+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:13:58.879+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:13:58.879+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:13:58.918+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.168 seconds
+[2025-05-08T10:14:31.869+0000] {processor.py:186} INFO - Started process (PID=6650) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:14:31.873+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:14:31.884+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:14:31.883+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:14:31.941+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:14:32.000+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:14:32.000+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:14:32.054+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:14:32.053+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:14:32.112+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.264 seconds
+[2025-05-08T10:15:05.651+0000] {processor.py:186} INFO - Started process (PID=6721) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:15:05.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:15:05.659+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:15:05.658+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:15:05.707+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:15:05.750+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:15:05.749+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:15:05.785+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:15:05.784+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:15:05.827+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.190 seconds
+[2025-05-08T10:15:39.076+0000] {processor.py:186} INFO - Started process (PID=6792) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:15:39.078+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:15:39.083+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:15:39.082+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:15:39.113+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:15:39.148+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:15:39.147+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:15:39.171+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:15:39.171+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:15:39.234+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.175 seconds
+[2025-05-08T10:16:11.707+0000] {processor.py:186} INFO - Started process (PID=6863) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:16:11.709+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:16:11.714+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:16:11.713+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:16:11.738+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:16:11.772+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:16:11.772+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:16:11.797+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:16:11.797+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:16:11.828+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.131 seconds
+[2025-05-08T10:16:45.071+0000] {processor.py:186} INFO - Started process (PID=6934) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:16:45.073+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:16:45.082+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:16:45.078+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:16:45.114+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:16:45.149+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:16:45.149+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:16:45.173+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:16:45.172+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:16:45.206+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.151 seconds
+[2025-05-08T10:17:18.575+0000] {processor.py:186} INFO - Started process (PID=7005) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:17:18.580+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:17:18.596+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:17:18.593+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:17:18.649+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:17:18.703+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:17:18.702+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:17:18.729+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:17:18.729+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:17:18.769+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.235 seconds
+[2025-05-08T10:17:52.120+0000] {processor.py:186} INFO - Started process (PID=7076) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:17:52.125+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:17:52.138+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:17:52.137+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:17:52.226+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:17:52.259+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:17:52.259+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:17:52.293+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:17:52.293+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:17:52.332+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.239 seconds
+[2025-05-08T10:18:25.197+0000] {processor.py:186} INFO - Started process (PID=7148) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:18:25.199+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:18:25.206+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:18:25.205+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:18:25.238+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:18:25.289+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:18:25.288+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:18:25.348+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:18:25.346+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:18:25.432+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.246 seconds
+[2025-05-08T10:18:59.352+0000] {processor.py:186} INFO - Started process (PID=7219) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:18:59.357+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:18:59.368+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:18:59.365+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:18:59.431+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:18:59.500+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:18:59.499+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:18:59.523+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:18:59.523+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:18:59.556+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.227 seconds
+[2025-05-08T10:19:32.462+0000] {processor.py:186} INFO - Started process (PID=7290) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:19:32.465+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:19:32.471+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:19:32.470+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:19:32.515+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:19:32.551+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:19:32.550+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:19:32.575+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:19:32.574+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:19:32.604+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.155 seconds
+[2025-05-08T10:20:05.147+0000] {processor.py:186} INFO - Started process (PID=7361) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:20:05.149+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:20:05.155+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:20:05.154+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:20:05.185+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:20:05.226+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:20:05.225+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:20:05.251+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:20:05.250+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:20:05.296+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.163 seconds
+[2025-05-08T10:20:39.307+0000] {processor.py:186} INFO - Started process (PID=7432) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:20:39.309+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:20:39.315+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:20:39.314+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:20:39.342+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:20:39.375+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:20:39.375+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:20:39.402+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:20:39.401+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:20:39.438+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.143 seconds
+[2025-05-08T10:21:11.877+0000] {processor.py:186} INFO - Started process (PID=7503) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:21:11.890+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:21:11.900+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:21:11.898+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:21:11.945+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:21:11.992+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:21:11.991+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:21:12.019+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:21:12.018+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:21:12.057+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.219 seconds
+[2025-05-08T10:21:45.211+0000] {processor.py:186} INFO - Started process (PID=7574) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:21:45.214+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:21:45.224+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:21:45.222+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:21:45.267+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:21:45.315+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:21:45.314+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:21:45.347+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:21:45.346+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:21:45.382+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.233 seconds
+[2025-05-08T10:22:18.799+0000] {processor.py:186} INFO - Started process (PID=7645) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:22:18.811+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:22:18.823+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:22:18.822+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:22:18.895+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:22:18.941+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:22:18.941+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:22:18.968+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:22:18.968+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:22:19.006+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.233 seconds
+[2025-05-08T10:22:51.811+0000] {processor.py:186} INFO - Started process (PID=7715) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:22:51.813+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:22:51.818+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:22:51.817+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:22:51.843+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:22:51.878+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:22:51.877+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:22:51.902+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:22:51.901+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:22:51.934+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.134 seconds
+[2025-05-08T10:23:25.289+0000] {processor.py:186} INFO - Started process (PID=7786) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:23:25.293+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:23:25.299+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:23:25.298+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:23:25.348+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:23:25.408+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:23:25.407+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:23:25.440+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:23:25.440+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:23:25.499+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.223 seconds
+[2025-05-08T10:23:58.612+0000] {processor.py:186} INFO - Started process (PID=7857) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:23:58.614+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:23:58.620+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:23:58.620+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:23:58.667+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:23:58.707+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:23:58.706+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:23:58.734+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:23:58.733+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:23:58.767+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.171 seconds
+[2025-05-08T10:24:32.143+0000] {processor.py:186} INFO - Started process (PID=7928) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:24:32.147+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:24:32.155+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:24:32.154+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:24:32.216+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:24:32.280+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:24:32.279+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:24:32.318+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:24:32.318+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:24:32.353+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.229 seconds
+[2025-05-08T10:25:05.863+0000] {processor.py:186} INFO - Started process (PID=7998) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:25:05.866+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:25:05.872+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:25:05.872+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:25:05.906+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:25:05.948+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:25:05.947+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:25:05.993+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:25:05.993+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:25:06.034+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.182 seconds
+[2025-05-08T10:25:38.566+0000] {processor.py:186} INFO - Started process (PID=8069) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:25:38.569+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:25:38.576+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:25:38.574+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:25:38.613+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:25:38.668+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:25:38.667+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:25:38.709+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:25:38.709+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:25:38.758+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.207 seconds
+[2025-05-08T10:26:11.966+0000] {processor.py:186} INFO - Started process (PID=8140) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:26:11.970+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:26:11.980+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:26:11.979+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:26:12.068+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:26:12.154+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:26:12.154+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:26:12.186+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:26:12.185+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:26:12.225+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.281 seconds
+[2025-05-08T10:26:45.858+0000] {processor.py:186} INFO - Started process (PID=8211) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:26:45.862+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:26:45.875+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:26:45.873+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:26:45.942+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:26:46.001+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:26:46.000+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:26:46.032+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:26:46.032+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:26:46.072+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.231 seconds
+[2025-05-08T10:27:18.914+0000] {processor.py:186} INFO - Started process (PID=8282) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:27:18.917+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:27:18.923+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:27:18.923+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:27:18.960+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:27:19.000+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:27:18.999+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:27:19.024+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:27:19.024+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:27:19.054+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.152 seconds
+[2025-05-08T10:27:52.434+0000] {processor.py:186} INFO - Started process (PID=8353) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:27:52.439+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:27:52.452+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:27:52.451+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:27:52.503+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:27:52.576+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:27:52.575+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:27:52.611+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:27:52.611+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:27:52.650+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.243 seconds
+[2025-05-08T10:28:25.184+0000] {processor.py:186} INFO - Started process (PID=8424) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:28:25.186+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:28:25.193+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:28:25.192+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:28:25.212+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:28:25.245+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:28:25.244+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:28:25.276+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:28:25.275+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:28:25.328+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.157 seconds
+[2025-05-08T10:28:58.800+0000] {processor.py:186} INFO - Started process (PID=8495) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:28:58.801+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:28:58.805+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:28:58.805+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:28:58.835+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:28:58.871+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:28:58.870+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:28:58.897+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:28:58.896+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:28:58.939+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.149 seconds
+[2025-05-08T10:29:32.390+0000] {processor.py:186} INFO - Started process (PID=8565) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:29:32.394+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:29:32.401+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:29:32.400+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:29:32.443+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:29:32.484+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:29:32.484+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:29:32.512+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:29:32.511+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:29:32.556+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.182 seconds
+[2025-05-08T10:30:05.714+0000] {processor.py:186} INFO - Started process (PID=8636) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:30:05.717+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:30:05.721+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:30:05.721+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:30:05.746+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:30:05.790+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:30:05.789+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:30:05.819+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:30:05.819+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:30:05.855+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.159 seconds
+[2025-05-08T10:30:39.047+0000] {processor.py:186} INFO - Started process (PID=8707) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:30:39.050+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:30:39.058+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:30:39.057+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:30:39.110+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:30:39.178+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:30:39.177+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:30:39.220+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:30:39.219+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:30:39.258+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.234 seconds
+[2025-05-08T10:31:12.184+0000] {processor.py:186} INFO - Started process (PID=8778) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:31:12.188+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:31:12.196+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:31:12.195+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:31:12.259+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:31:12.308+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:31:12.307+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:31:12.349+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:31:12.348+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:31:12.399+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.231 seconds
+[2025-05-08T10:31:49.552+0000] {processor.py:186} INFO - Started process (PID=8849) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:31:49.554+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:31:49.567+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:31:49.561+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:31:49.620+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:31:49.664+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:31:49.663+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:31:49.696+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:31:49.695+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:31:49.742+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.206 seconds
+[2025-05-08T10:32:20.313+0000] {processor.py:186} INFO - Started process (PID=8921) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:32:20.321+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:32:20.384+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:32:20.383+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:32:20.548+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:32:20.604+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:32:20.601+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:32:20.724+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:32:20.724+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:32:20.846+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.550 seconds
+[2025-05-08T10:32:52.494+0000] {processor.py:186} INFO - Started process (PID=8991) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:32:52.496+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:32:52.501+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:32:52.500+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:32:52.530+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:32:52.565+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:32:52.564+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:32:52.593+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:32:52.592+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:32:52.629+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.146 seconds
+[2025-05-08T10:33:26.351+0000] {processor.py:186} INFO - Started process (PID=9062) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:33:26.353+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:33:26.359+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:33:26.359+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:33:26.426+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:33:26.485+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:33:26.484+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:33:26.555+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:33:26.554+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:33:26.647+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.315 seconds
+[2025-05-08T10:33:59.610+0000] {processor.py:186} INFO - Started process (PID=9133) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:33:59.613+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:33:59.621+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:33:59.620+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:33:59.669+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:33:59.708+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:33:59.707+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:33:59.738+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:33:59.738+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:33:59.780+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.185 seconds
+[2025-05-08T10:34:32.486+0000] {processor.py:186} INFO - Started process (PID=9204) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:34:32.488+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:34:32.495+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:34:32.494+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:34:32.554+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:34:32.601+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:34:32.600+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:34:32.634+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:34:32.634+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:34:32.680+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.208 seconds
+[2025-05-08T10:35:05.785+0000] {processor.py:186} INFO - Started process (PID=9275) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:35:05.789+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:35:05.797+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:35:05.796+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:35:05.841+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:35:05.878+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:35:05.877+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:35:05.909+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:35:05.908+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:35:06.013+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.261 seconds
+[2025-05-08T10:35:39.423+0000] {processor.py:186} INFO - Started process (PID=9346) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:35:39.428+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:35:39.436+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:35:39.435+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:35:39.485+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:35:39.540+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:35:39.539+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:35:39.871+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:35:39.871+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:35:39.993+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.594 seconds
+[2025-05-08T10:36:13.700+0000] {processor.py:186} INFO - Started process (PID=9416) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:36:13.706+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:36:13.714+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:36:13.713+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:36:13.759+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:36:13.805+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:36:13.805+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:36:13.865+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:36:13.864+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:36:14.258+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.574 seconds
+[2025-05-08T10:37:02.343+0000] {processor.py:186} INFO - Started process (PID=9487) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:37:02.346+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:37:02.358+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:37:02.357+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:37:02.470+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:37:02.555+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:37:02.554+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:37:02.604+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:37:02.604+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:37:04.021+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 1.699 seconds
+[2025-05-08T10:37:34.900+0000] {processor.py:186} INFO - Started process (PID=9558) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:37:34.902+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:37:34.906+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:37:34.905+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:37:34.937+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:37:34.969+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:37:34.969+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:37:35.003+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:37:35.003+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:37:35.047+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.158 seconds
+[2025-05-08T10:38:05.252+0000] {processor.py:186} INFO - Started process (PID=9628) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:38:05.257+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:38:05.264+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:38:05.262+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:38:05.296+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:38:05.339+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:38:05.338+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:38:05.370+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:38:05.369+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:38:05.411+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.170 seconds
+[2025-05-08T10:38:36.056+0000] {processor.py:186} INFO - Started process (PID=9699) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:38:36.061+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:38:36.069+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:38:36.068+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:38:36.116+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:38:36.156+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:38:36.156+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:38:36.180+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:38:36.180+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:38:36.215+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.177 seconds
+[2025-05-08T10:39:06.861+0000] {processor.py:186} INFO - Started process (PID=9770) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:39:06.874+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:39:06.879+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:39:06.879+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:39:06.964+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:39:07.001+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:39:07.000+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:39:07.032+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:39:07.031+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:39:07.073+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.233 seconds
+[2025-05-08T10:39:37.525+0000] {processor.py:186} INFO - Started process (PID=9841) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:39:37.528+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:39:37.533+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:39:37.532+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:39:37.573+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:39:37.622+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:39:37.622+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:39:37.654+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:39:37.653+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:39:37.734+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.222 seconds
+[2025-05-08T10:40:09.620+0000] {processor.py:186} INFO - Started process (PID=9902) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:40:09.622+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:40:09.630+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:40:09.629+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:40:09.676+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:40:09.714+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:40:09.713+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:40:09.746+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:40:09.745+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:40:09.789+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.181 seconds
+[2025-05-08T10:40:40.159+0000] {processor.py:186} INFO - Started process (PID=9952) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:40:40.162+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:40:40.166+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:40:40.166+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:40:40.207+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:40:40.242+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:40:40.242+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:40:40.267+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:40:40.266+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:40:40.302+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.157 seconds
+[2025-05-08T10:41:13.258+0000] {processor.py:186} INFO - Started process (PID=10023) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:41:13.260+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:41:13.267+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:41:13.266+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:41:13.305+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:41:13.343+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:41:13.342+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:41:13.378+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:41:13.377+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:41:13.419+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.178 seconds
+[2025-05-08T10:41:47.329+0000] {processor.py:186} INFO - Started process (PID=10094) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:41:47.330+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:41:47.335+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:41:47.335+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:41:47.363+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:41:47.399+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:41:47.398+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:41:47.427+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:41:47.426+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:41:47.463+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.143 seconds
+[2025-05-08T10:42:20.070+0000] {processor.py:186} INFO - Started process (PID=10165) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:42:20.073+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:42:20.079+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:42:20.078+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:42:20.131+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:42:20.166+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:42:20.166+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:42:20.196+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:42:20.196+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:42:20.238+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.181 seconds
+[2025-05-08T10:46:13.709+0000] {processor.py:186} INFO - Started process (PID=75) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:46:13.713+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:46:13.719+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:46:13.719+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:46:13.798+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:46:13.939+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:46:13.938+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:46:14.090+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:46:14.090+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:46:14.203+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.526 seconds
+[2025-05-08T10:46:47.478+0000] {processor.py:186} INFO - Started process (PID=147) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:46:47.482+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:46:47.490+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:46:47.489+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:46:47.534+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:46:47.579+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:46:47.579+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:46:47.621+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:46:47.620+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:46:47.693+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.239 seconds
+[2025-05-08T10:47:20.761+0000] {processor.py:186} INFO - Started process (PID=218) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:47:20.778+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:47:20.784+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:47:20.784+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:47:21.017+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:47:21.063+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:47:21.063+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:47:21.095+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:47:21.094+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:47:21.133+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.393 seconds
+[2025-05-08T10:47:53.399+0000] {processor.py:186} INFO - Started process (PID=289) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:47:53.498+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:47:53.532+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:47:53.531+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:47:53.629+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:47:53.730+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:47:53.729+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:47:53.794+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:47:53.794+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:47:53.861+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.476 seconds
+[2025-05-08T10:48:28.466+0000] {processor.py:186} INFO - Started process (PID=360) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:48:28.482+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:48:28.491+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:48:28.490+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:48:28.563+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:48:28.647+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:48:28.646+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:48:28.713+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:48:28.713+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:48:28.798+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.376 seconds
+[2025-05-08T10:49:00.716+0000] {processor.py:186} INFO - Started process (PID=431) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:49:00.730+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:49:00.737+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:49:00.736+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:49:00.778+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:49:00.835+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:49:00.834+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:49:00.863+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:49:00.862+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:49:00.892+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.204 seconds
+[2025-05-08T10:49:33.440+0000] {processor.py:186} INFO - Started process (PID=503) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:49:33.443+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:49:33.447+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:49:33.447+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:49:33.481+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:49:33.516+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:49:33.516+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:49:33.548+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:49:33.547+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:49:33.578+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.149 seconds
+[2025-05-08T10:50:06.927+0000] {processor.py:186} INFO - Started process (PID=574) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:50:06.929+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:50:06.936+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:50:06.935+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:50:06.993+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:50:07.038+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:50:07.037+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:50:07.070+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:50:07.069+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:50:07.108+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.194 seconds
+[2025-05-08T10:50:48.898+0000] {processor.py:186} INFO - Started process (PID=644) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:50:48.904+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:50:48.910+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:50:48.909+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:50:48.974+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:50:49.013+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:50:49.013+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:50:49.045+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:50:49.045+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:50:49.116+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.234 seconds
+[2025-05-08T10:51:19.477+0000] {processor.py:186} INFO - Started process (PID=715) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:51:19.479+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:51:19.485+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:51:19.484+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:51:19.515+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:51:19.560+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:51:19.560+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:51:19.593+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:51:19.592+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:51:19.628+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.165 seconds
+[2025-05-08T10:51:50.351+0000] {processor.py:186} INFO - Started process (PID=776) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:51:50.354+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:51:50.360+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:51:50.359+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:51:50.391+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:51:50.426+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:51:50.426+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:51:50.454+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:51:50.454+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:51:50.492+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.151 seconds
+[2025-05-08T10:52:21.103+0000] {processor.py:186} INFO - Started process (PID=827) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:52:21.106+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:52:21.113+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:52:21.112+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:52:21.165+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:52:21.207+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:52:21.207+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:52:21.231+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:52:21.230+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:52:21.267+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.175 seconds
+[2025-05-08T10:52:53.792+0000] {processor.py:186} INFO - Started process (PID=898) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:52:53.794+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:52:53.798+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:52:53.797+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:52:53.825+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:52:53.879+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:52:53.878+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:52:53.918+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:52:53.918+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:52:53.957+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.179 seconds
+[2025-05-08T10:53:27.872+0000] {processor.py:186} INFO - Started process (PID=969) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:53:27.875+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:53:27.881+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:53:27.880+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:53:27.931+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:53:27.987+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:53:27.986+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:53:28.030+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:53:28.029+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:53:28.083+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.230 seconds
+[2025-05-08T10:54:00.835+0000] {processor.py:186} INFO - Started process (PID=1041) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:54:00.838+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:54:00.842+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:54:00.842+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:54:00.870+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:54:00.906+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:54:00.905+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:54:00.937+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:54:00.936+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:54:00.973+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.150 seconds
+[2025-05-08T10:54:33.819+0000] {processor.py:186} INFO - Started process (PID=1112) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:54:33.821+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:54:33.827+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:54:33.826+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:54:33.871+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:54:33.917+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:54:33.916+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:54:33.947+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:54:33.947+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:54:33.986+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.190 seconds
+[2025-05-08T10:55:07.019+0000] {processor.py:186} INFO - Started process (PID=1183) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:55:07.021+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:55:07.026+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:55:07.025+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:55:07.051+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:55:07.088+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:55:07.087+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:55:07.113+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:55:07.112+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:55:07.155+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.145 seconds
+[2025-05-08T10:55:41.002+0000] {processor.py:186} INFO - Started process (PID=1253) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:55:41.004+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:55:41.009+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:55:41.008+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:55:41.039+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:55:41.074+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:55:41.074+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:55:41.106+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:55:41.105+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:55:41.143+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.154 seconds
+[2025-05-08T10:56:22.775+0000] {processor.py:186} INFO - Started process (PID=1319) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:56:22.778+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:56:22.782+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:56:22.782+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:56:22.819+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:56:22.867+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:56:22.867+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:56:22.897+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:56:22.897+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:56:22.953+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.190 seconds
+[2025-05-08T10:56:55.377+0000] {processor.py:186} INFO - Started process (PID=1381) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:56:55.380+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:56:55.393+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:56:55.392+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:56:55.460+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:56:55.540+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:56:55.539+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:56:55.628+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:56:55.627+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:56:55.795+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.434 seconds
+[2025-05-08T10:57:25.981+0000] {processor.py:186} INFO - Started process (PID=1443) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:57:25.984+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:57:25.990+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:57:25.989+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:57:26.030+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:57:26.073+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:57:26.072+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:57:26.107+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:57:26.106+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:57:26.146+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.175 seconds
+[2025-05-08T10:57:57.021+0000] {processor.py:186} INFO - Started process (PID=1514) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:57:57.026+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:57:57.036+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:57:57.035+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:57:57.082+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:57:57.119+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:57:57.118+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:57:57.152+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:57:57.152+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:57:57.197+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.195 seconds
+[2025-05-08T10:58:28.414+0000] {processor.py:186} INFO - Started process (PID=1581) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:58:28.421+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:58:28.433+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:58:28.432+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:58:28.477+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:58:28.522+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:58:28.521+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:58:28.552+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:58:28.551+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:58:28.636+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.248 seconds
+[2025-05-08T10:59:01.997+0000] {processor.py:186} INFO - Started process (PID=1652) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:59:02.008+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:59:02.054+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:59:02.050+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:59:02.319+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:59:03.311+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:59:03.305+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:59:03.758+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:59:03.758+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:59:03.928+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 1.978 seconds
+[2025-05-08T10:59:35.223+0000] {processor.py:186} INFO - Started process (PID=1722) to work on /opt/airflow/dags/fact.py
+[2025-05-08T10:59:35.226+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T10:59:35.236+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:59:35.235+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T10:59:35.300+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T10:59:35.355+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:59:35.354+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T10:59:35.378+0000] {logging_mixin.py:190} INFO - [2025-05-08T10:59:35.377+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T10:59:35.417+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.214 seconds
+[2025-05-08T11:00:08.972+0000] {processor.py:186} INFO - Started process (PID=1792) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:00:08.977+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:00:08.986+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:00:08.984+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:00:09.034+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:00:09.074+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:00:09.073+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:00:09.104+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:00:09.103+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:00:09.144+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.190 seconds
+[2025-05-08T11:00:42.112+0000] {processor.py:186} INFO - Started process (PID=1863) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:00:42.115+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:00:42.119+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:00:42.119+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:00:42.151+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:00:42.293+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:00:42.293+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:00:42.337+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:00:42.336+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:00:42.383+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.287 seconds
+[2025-05-08T11:01:15.341+0000] {processor.py:186} INFO - Started process (PID=1934) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:01:15.343+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:01:15.349+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:01:15.349+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:01:15.392+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:01:15.437+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:01:15.436+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:01:15.466+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:01:15.466+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:01:15.515+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.188 seconds
+[2025-05-08T11:01:48.743+0000] {processor.py:186} INFO - Started process (PID=2005) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:01:48.745+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:01:48.750+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:01:48.749+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:01:48.783+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:01:48.820+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:01:48.819+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:01:48.847+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:01:48.846+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:01:48.881+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.147 seconds
+[2025-05-08T11:02:22.063+0000] {processor.py:186} INFO - Started process (PID=2076) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:02:22.069+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:02:22.078+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:02:22.076+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:02:22.175+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:02:22.226+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:02:22.226+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:02:22.250+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:02:22.249+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:02:22.284+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.244 seconds
+[2025-05-08T11:02:55.572+0000] {processor.py:186} INFO - Started process (PID=2147) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:02:55.576+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:02:55.586+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:02:55.585+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:02:55.640+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:02:55.704+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:02:55.703+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:02:55.739+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:02:55.738+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:02:55.788+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.237 seconds
+[2025-05-08T11:03:28.880+0000] {processor.py:186} INFO - Started process (PID=2218) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:03:28.883+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:03:28.889+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:03:28.888+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:03:28.933+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:03:28.973+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:03:28.973+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:03:29.003+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:03:29.003+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:03:29.049+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.182 seconds
+[2025-05-08T11:04:02.248+0000] {processor.py:186} INFO - Started process (PID=2289) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:04:02.252+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:04:02.259+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:04:02.258+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:04:02.324+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:04:02.393+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:04:02.392+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:04:02.432+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:04:02.431+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:04:02.485+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.257 seconds
+[2025-05-08T11:04:35.390+0000] {processor.py:186} INFO - Started process (PID=2361) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:04:35.396+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:04:35.405+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:04:35.404+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:04:35.457+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:04:35.494+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:04:35.494+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:04:35.521+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:04:35.521+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:04:35.566+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.202 seconds
+[2025-05-08T11:05:09.104+0000] {processor.py:186} INFO - Started process (PID=2432) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:05:09.106+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:05:09.111+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:05:09.110+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:05:09.161+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:05:09.202+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:05:09.202+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:05:09.230+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:05:09.229+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:05:09.263+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.170 seconds
+[2025-05-08T11:05:42.252+0000] {processor.py:186} INFO - Started process (PID=2503) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:05:42.259+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:05:42.272+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:05:42.270+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:05:42.339+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:05:42.387+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:05:42.386+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:05:42.417+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:05:42.416+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:05:42.450+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.226 seconds
+[2025-05-08T11:06:15.556+0000] {processor.py:186} INFO - Started process (PID=2574) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:06:15.558+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:06:15.561+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:06:15.561+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:06:15.593+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:06:15.631+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:06:15.631+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:06:15.657+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:06:15.657+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:06:15.693+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.147 seconds
+[2025-05-08T11:06:48.886+0000] {processor.py:186} INFO - Started process (PID=2646) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:06:48.894+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:06:48.917+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:06:48.915+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:06:48.987+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:06:49.080+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:06:49.080+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:06:49.127+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:06:49.126+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:06:49.168+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.306 seconds
+[2025-05-08T11:07:22.135+0000] {processor.py:186} INFO - Started process (PID=2717) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:07:22.137+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:07:22.148+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:07:22.147+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:07:22.195+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:07:22.236+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:07:22.236+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:07:22.272+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:07:22.272+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:07:22.318+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.201 seconds
+[2025-05-08T11:07:55.453+0000] {processor.py:186} INFO - Started process (PID=2788) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:07:55.456+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:07:55.461+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:07:55.460+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:07:55.495+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:07:55.533+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:07:55.533+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:07:55.566+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:07:55.565+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:07:55.604+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.164 seconds
+[2025-05-08T11:08:28.933+0000] {processor.py:186} INFO - Started process (PID=2859) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:08:28.946+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:08:28.962+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:08:28.960+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:08:29.010+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:08:29.057+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:08:29.056+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:08:29.097+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:08:29.096+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:08:29.141+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.246 seconds
+[2025-05-08T11:09:02.589+0000] {processor.py:186} INFO - Started process (PID=2930) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:09:02.592+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:09:02.596+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:09:02.596+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:09:02.629+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:09:02.671+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:09:02.670+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:09:02.707+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:09:02.706+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:09:02.742+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.162 seconds
+[2025-05-08T11:09:36.224+0000] {processor.py:186} INFO - Started process (PID=3001) to work on /opt/airflow/dags/fact.py
+[2025-05-08T11:09:36.233+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fact.py for tasks to queue
+[2025-05-08T11:09:36.239+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:09:36.238+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fact.py
+[2025-05-08T11:09:36.284+0000] {processor.py:925} INFO - DAG(s) 'fact_covid_details_dag' retrieved from /opt/airflow/dags/fact.py
+[2025-05-08T11:09:36.322+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:09:36.321+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-08T11:09:36.352+0000] {logging_mixin.py:190} INFO - [2025-05-08T11:09:36.352+0000] {dag.py:4180} INFO - Setting next_dagrun for fact_covid_details_dag to None, run_after=None
+[2025-05-08T11:09:36.396+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fact.py took 0.192 seconds

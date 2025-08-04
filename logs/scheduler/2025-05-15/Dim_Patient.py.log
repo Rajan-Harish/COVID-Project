@@ -1,0 +1,105 @@
+[2025-05-15T15:50:52.073+0000] {processor.py:186} INFO - Started process (PID=73) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:50:52.078+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:50:52.099+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:50:52.097+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:50:52.177+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:50:52.510+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:50:52.510+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:50:52.619+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:50:52.618+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:50:52.687+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.657 seconds
+[2025-05-15T15:51:22.984+0000] {processor.py:186} INFO - Started process (PID=144) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:51:22.986+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:51:22.990+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:22.990+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:51:23.017+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:51:23.058+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:23.057+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:51:23.108+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:23.108+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:51:23.157+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.186 seconds
+[2025-05-15T15:51:53.800+0000] {processor.py:186} INFO - Started process (PID=215) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:51:53.805+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:51:53.815+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:53.814+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:51:53.848+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:51:53.964+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:53.963+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:51:53.993+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:53.992+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:51:54.038+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.264 seconds
+[2025-05-15T15:52:24.401+0000] {processor.py:186} INFO - Started process (PID=286) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:52:24.405+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:52:24.412+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:24.411+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:52:24.461+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:52:24.502+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:24.502+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:52:24.527+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:24.527+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:52:24.571+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.191 seconds
+[2025-05-15T15:52:55.248+0000] {processor.py:186} INFO - Started process (PID=357) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:52:55.253+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:52:55.262+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:55.261+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:52:55.324+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:52:55.380+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:55.379+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:52:55.416+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:55.415+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:52:55.473+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.252 seconds
+[2025-05-15T15:53:25.995+0000] {processor.py:186} INFO - Started process (PID=428) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:53:25.999+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:53:26.006+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:26.005+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:53:26.046+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:53:26.092+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:26.091+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:53:26.138+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:26.138+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:53:26.265+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.284 seconds
+[2025-05-15T15:53:57.029+0000] {processor.py:186} INFO - Started process (PID=499) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:53:57.033+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:53:57.046+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:57.045+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:53:57.099+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:53:57.159+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:57.158+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:53:57.194+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:57.193+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:53:57.233+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.244 seconds
+[2025-05-15T15:54:27.591+0000] {processor.py:186} INFO - Started process (PID=570) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:54:27.594+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:54:27.600+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:27.599+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:54:27.635+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:54:27.683+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:27.682+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:54:27.714+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:27.713+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:54:27.780+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.203 seconds
+[2025-05-15T15:54:58.197+0000] {processor.py:186} INFO - Started process (PID=641) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:54:58.199+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:54:58.205+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:58.204+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:54:58.246+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:54:58.287+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:58.286+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:54:58.318+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:58.317+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:54:58.363+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.182 seconds
+[2025-05-15T15:55:29.244+0000] {processor.py:186} INFO - Started process (PID=712) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:55:29.246+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:55:29.250+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:29.250+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:55:29.284+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:55:29.328+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:29.328+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:55:29.360+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:29.360+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:55:29.401+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.171 seconds
+[2025-05-15T15:55:59.942+0000] {processor.py:186} INFO - Started process (PID=783) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:55:59.945+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:55:59.951+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:59.950+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:55:59.981+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:56:00.071+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:00.070+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:56:00.119+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:00.118+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:56:00.169+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.246 seconds
+[2025-05-15T15:56:30.317+0000] {processor.py:186} INFO - Started process (PID=854) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:56:30.320+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:56:30.326+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:30.325+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:56:30.358+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:56:30.396+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:30.395+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:56:30.425+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:30.425+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:56:30.477+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.169 seconds
+[2025-05-15T15:57:01.159+0000] {processor.py:186} INFO - Started process (PID=925) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:57:01.164+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:57:01.171+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:01.170+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:57:01.206+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:57:01.248+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:01.248+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:57:01.277+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:01.277+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:57:01.321+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.174 seconds
+[2025-05-15T15:57:31.733+0000] {processor.py:186} INFO - Started process (PID=995) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:57:31.737+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:57:31.744+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:31.743+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:57:31.808+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:57:31.880+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:31.879+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:57:31.933+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:31.932+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:57:31.971+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.257 seconds
+[2025-05-15T15:58:02.274+0000] {processor.py:186} INFO - Started process (PID=1066) to work on /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:58:02.277+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Patient.py for tasks to queue
+[2025-05-15T15:58:02.281+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:58:02.280+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:58:02.342+0000] {processor.py:925} INFO - DAG(s) 'dim_pat_dag' retrieved from /opt/airflow/dags/Dim_Patient.py
+[2025-05-15T15:58:02.387+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:58:02.386+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:58:02.423+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:58:02.422+0000] {dag.py:4180} INFO - Setting next_dagrun for dim_pat_dag to None, run_after=None
+[2025-05-15T15:58:02.467+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Patient.py took 0.206 seconds

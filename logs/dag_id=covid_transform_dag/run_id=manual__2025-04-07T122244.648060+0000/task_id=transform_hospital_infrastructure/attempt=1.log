@@ -1,0 +1,103 @@
+[2025-04-07T12:38:45.253+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-04-07T12:38:45.306+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: covid_transform_dag.transform_hospital_infrastructure manual__2025-04-07T12:22:44.648060+00:00 [queued]>
+[2025-04-07T12:38:45.329+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: covid_transform_dag.transform_hospital_infrastructure manual__2025-04-07T12:22:44.648060+00:00 [queued]>
+[2025-04-07T12:38:45.331+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2025-04-07T12:38:45.361+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): transform_hospital_infrastructure> on 2025-04-07 12:22:44.648060+00:00
+[2025-04-07T12:38:45.384+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=276) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-04-07T12:38:45.387+0000] {standard_task_runner.py:72} INFO - Started process 278 to run task
+[2025-04-07T12:38:45.388+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'covid_transform_dag', 'transform_hospital_infrastructure', 'manual__2025-04-07T12:22:44.648060+00:00', '--job-id', '289', '--raw', '--subdir', 'DAGS_FOLDER/CovidTransform.py', '--cfg-path', '/tmp/tmpopbuuktz']
+[2025-04-07T12:38:45.391+0000] {standard_task_runner.py:105} INFO - Job 289: Subtask transform_hospital_infrastructure
+[2025-04-07T12:38:45.489+0000] {task_command.py:467} INFO - Running <TaskInstance: covid_transform_dag.transform_hospital_infrastructure manual__2025-04-07T12:22:44.648060+00:00 [running]> on host 551645a7b72e
+[2025-04-07T12:38:45.685+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='covid_transform_dag' AIRFLOW_CTX_TASK_ID='transform_hospital_infrastructure' AIRFLOW_CTX_EXECUTION_DATE='2025-04-07T12:22:44.648060+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-04-07T12:22:44.648060+00:00'
+[2025-04-07T12:38:45.689+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-04-07T12:38:45.690+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-04-07T12:38:45.691+0000] {logging_mixin.py:190} INFO - Current task name:transform_hospital_infrastructure state:running start_date:2025-04-07 12:38:45.308015+00:00
+[2025-04-07T12:38:45.692+0000] {logging_mixin.py:190} INFO - Dag name:covid_transform_dag and current dag run status:running
+[2025-04-07T12:38:45.694+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-04-07T12:38:45.720+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-04-07T12:38:45.782+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/providers/common/sql/hooks/sql.py:287: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return psql.read_sql(sql, con=conn, params=parameters, **kwargs)
+
+[2025-04-07T12:38:48.190+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:48.662+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:49.110+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:49.566+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:50.094+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:50.503+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:51.007+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:51.352+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:51.688+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:52.325+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:52.789+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:53.173+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:53.795+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:54.275+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:54.981+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:55.304+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:55.709+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:56.176+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:56.717+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:57.047+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:57.356+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:57.658+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:56.261+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:56.840+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:57.396+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:58.124+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:58.720+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:59.122+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:38:59.656+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:00.110+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:00.426+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:01.340+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:01.775+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:02.088+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:02.418+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:02.838+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:03.169+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:03.875+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:04.614+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:05.150+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:05.486+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:05.924+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:06.395+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:06.769+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:07.311+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:07.552+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:08.095+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:08.561+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:08.927+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:09.345+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:09.995+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:10.405+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:10.744+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:11.098+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:11.504+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:12.138+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:12.515+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:12.884+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:13.266+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:13.791+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:14.201+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:14.678+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:15.228+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:15.848+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:16.237+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:16.677+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:17.170+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:17.586+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:18.068+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:18.581+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-04-07T12:39:18.583+0000] {sql.py:652} INFO - Done loading. Loaded a total of 70000 rows into hospital_infrastructure_sfm
+[2025-04-07T12:39:18.696+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-04-07T12:39:18.721+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-04-07T12:39:18.723+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=covid_transform_dag, task_id=transform_hospital_infrastructure, run_id=manual__2025-04-07T12:22:44.648060+00:00, execution_date=20250407T122244, start_date=20250407T123845, end_date=20250407T123918
+[2025-04-07T12:39:18.780+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-04-07T12:39:18.781+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-04-07T12:39:18.782+0000] {logging_mixin.py:190} INFO - Dag name:covid_transform_dag queued_at:2025-04-07 12:22:44.906817+00:00
+[2025-04-07T12:39:18.783+0000] {logging_mixin.py:190} INFO - Task hostname:551645a7b72e operator:PythonOperator
+[2025-04-07T12:39:18.825+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-04-07T12:39:18.942+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-04-07T12:39:18.948+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

@@ -1,0 +1,79 @@
+[2025-04-08T07:01:23.670+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-04-08T07:01:23.683+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: fact_covid_details_dag.load_fact_table_task manual__2025-04-08T07:01:18.000144+00:00 [queued]>
+[2025-04-08T07:01:23.690+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: fact_covid_details_dag.load_fact_table_task manual__2025-04-08T07:01:18.000144+00:00 [queued]>
+[2025-04-08T07:01:23.691+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-04-08T07:01:23.703+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): load_fact_table_task> on 2025-04-08 07:01:18.000144+00:00
+[2025-04-08T07:01:23.711+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=505) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-04-08T07:01:23.712+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'fact_covid_details_dag', 'load_fact_table_task', 'manual__2025-04-08T07:01:18.000144+00:00', '--job-id', '305', '--raw', '--subdir', 'DAGS_FOLDER/fact.py', '--cfg-path', '/tmp/tmpgkiglox7']
+[2025-04-08T07:01:23.713+0000] {standard_task_runner.py:72} INFO - Started process 507 to run task
+[2025-04-08T07:01:23.713+0000] {standard_task_runner.py:105} INFO - Job 305: Subtask load_fact_table_task
+[2025-04-08T07:01:23.759+0000] {task_command.py:467} INFO - Running <TaskInstance: fact_covid_details_dag.load_fact_table_task manual__2025-04-08T07:01:18.000144+00:00 [running]> on host 551645a7b72e
+[2025-04-08T07:01:23.825+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='fact_covid_details_dag' AIRFLOW_CTX_TASK_ID='load_fact_table_task' AIRFLOW_CTX_EXECUTION_DATE='2025-04-08T07:01:18.000144+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-04-08T07:01:18.000144+00:00'
+[2025-04-08T07:01:23.826+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-04-08T07:01:23.827+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-04-08T07:01:23.828+0000] {logging_mixin.py:190} INFO - Current task name:load_fact_table_task state:running start_date:2025-04-08 07:01:23.684813+00:00
+[2025-04-08T07:01:23.829+0000] {logging_mixin.py:190} INFO - Dag name:fact_covid_details_dag and current dag run status:running
+[2025-04-08T07:01:23.829+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-04-08T07:01:23.839+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-04-08T07:01:23.845+0000] {sql.py:511} INFO - Running statement: 
+        INSERT INTO fact_covid_details (
+            patient_sk,
+            state_sk,
+            date_sk,
+            pre_vaccine_date_sk,
+            post_vaccine_date_sk,
+            daily_covid_cases_date_sk,
+            health_issue,
+            severity_level,
+            reported_side_effects,
+            vaccine_type,
+            dose_number,
+            etl_loaded_date,
+            etl_load_number
+        )
+        SELECT
+            dp.patient_sk,
+            ds.state_sk,
+            dd.date_sk,
+            d_pre.date_sk,
+            d_post.date_sk,
+            d_case.date_sk,
+            s1.health_issue,
+            s1.severity_level,
+            s3.reported_side_effects,
+            s3.vaccine_type,
+            s3.dose_number,
+            NOW() AS etl_loaded_date,
+            1 AS etl_load_number
+        FROM
+            post_vaccination_data_sfm s1
+        JOIN
+            daily_covid_cases_sfm s2 ON s1.patient_id = s2.patient_id
+        JOIN
+            vaccination_data_sfm s3 ON s1.patient_id = s3.patient_id
+        JOIN
+            dim_patient dp ON s1.patient_id = dp.patient_id
+        JOIN
+            dim_state ds ON s1.state = ds.state
+        LEFT JOIN
+            date_dimension dd ON s3.date_of_vaccination = dd.date
+        LEFT JOIN
+            date_dimension d_pre ON s3.date_of_vaccination = d_pre.date
+        LEFT JOIN
+            date_dimension d_post ON s1.date = d_post.date
+        LEFT JOIN
+            date_dimension d_case ON s2.date = d_case.date;
+        , parameters: None
+[2025-04-08T07:01:41.596+0000] {sql.py:520} INFO - Rows affected: 280413
+[2025-04-08T07:01:41.635+0000] {logging_mixin.py:190} INFO - Data inserted into fact_covid_vaccine using PostgresHook
+[2025-04-08T07:01:41.641+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-04-08T07:01:41.731+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-04-08T07:01:41.737+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=fact_covid_details_dag, task_id=load_fact_table_task, run_id=manual__2025-04-08T07:01:18.000144+00:00, execution_date=20250408T070118, start_date=20250408T070123, end_date=20250408T070141
+[2025-04-08T07:01:41.812+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-04-08T07:01:41.813+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-04-08T07:01:41.814+0000] {logging_mixin.py:190} INFO - Dag name:fact_covid_details_dag queued_at:2025-04-08 07:01:18.102218+00:00
+[2025-04-08T07:01:41.815+0000] {logging_mixin.py:190} INFO - Task hostname:551645a7b72e operator:PythonOperator
+[2025-04-08T07:01:41.883+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-04-08T07:01:41.923+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

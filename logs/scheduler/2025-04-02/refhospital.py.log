@@ -1,0 +1,441 @@
+[2025-04-02T13:38:59.261+0000] {processor.py:186} INFO - Started process (PID=80) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:38:59.263+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:38:59.268+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:38:59.267+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:38:59.303+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:38:59.448+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:38:59.447+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:38:59.535+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:38:59.534+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:38:59.622+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.370 seconds
+[2025-04-02T13:39:30.349+0000] {processor.py:186} INFO - Started process (PID=153) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:39:30.351+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:39:30.356+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:39:30.355+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:39:30.386+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:39:30.423+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:39:30.423+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:39:30.479+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:39:30.479+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:39:30.533+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.194 seconds
+[2025-04-02T13:40:01.066+0000] {processor.py:186} INFO - Started process (PID=223) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:40:01.068+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:40:01.075+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:40:01.074+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:40:01.122+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:40:01.174+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:40:01.173+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:40:01.218+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:40:01.218+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:40:01.272+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.218 seconds
+[2025-04-02T13:40:31.552+0000] {processor.py:186} INFO - Started process (PID=293) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:40:31.554+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:40:31.562+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:40:31.561+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:40:31.591+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:40:31.622+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:40:31.622+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:40:31.650+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:40:31.649+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:40:31.686+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.153 seconds
+[2025-04-02T13:41:02.404+0000] {processor.py:186} INFO - Started process (PID=357) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:41:02.406+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:41:02.411+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:41:02.411+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:41:02.435+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:41:02.474+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:41:02.474+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:41:02.500+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:41:02.499+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:41:02.534+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.140 seconds
+[2025-04-02T13:41:33.040+0000] {processor.py:186} INFO - Started process (PID=427) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:41:33.042+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:41:33.047+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:41:33.046+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:41:33.076+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:41:33.115+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:41:33.114+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:41:33.145+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:41:33.145+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:41:33.185+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.155 seconds
+[2025-04-02T13:42:03.904+0000] {processor.py:186} INFO - Started process (PID=497) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:42:03.907+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:42:03.915+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:42:03.913+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:42:03.953+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:42:03.993+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:42:03.993+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:42:04.033+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:42:04.032+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:42:04.083+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.195 seconds
+[2025-04-02T13:42:34.642+0000] {processor.py:186} INFO - Started process (PID=567) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:42:34.644+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:42:34.650+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:42:34.649+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:42:34.713+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:42:34.754+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:42:34.754+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:42:34.787+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:42:34.786+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:42:34.846+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.218 seconds
+[2025-04-02T13:43:05.121+0000] {processor.py:186} INFO - Started process (PID=637) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:43:05.125+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:43:05.133+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:43:05.132+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:43:05.163+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:43:05.197+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:43:05.197+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:43:05.232+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:43:05.231+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:43:05.268+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.161 seconds
+[2025-04-02T13:43:35.765+0000] {processor.py:186} INFO - Started process (PID=708) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:43:35.767+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:43:35.771+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:43:35.771+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:43:35.802+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:43:35.841+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:43:35.840+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:43:35.865+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:43:35.865+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:43:35.907+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.154 seconds
+[2025-04-02T13:44:07.809+0000] {processor.py:186} INFO - Started process (PID=778) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:44:07.812+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:44:07.816+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:44:07.816+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:44:07.866+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:44:07.905+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:44:07.905+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:44:07.932+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:44:07.931+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:44:07.967+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.171 seconds
+[2025-04-02T13:44:38.535+0000] {processor.py:186} INFO - Started process (PID=846) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:44:38.537+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:44:38.541+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:44:38.540+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:44:38.579+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:44:38.623+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:44:38.622+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:44:38.655+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:44:38.655+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:44:38.699+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.173 seconds
+[2025-04-02T13:45:11.214+0000] {processor.py:186} INFO - Started process (PID=904) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:45:11.216+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:45:11.220+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:45:11.219+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:45:11.249+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:45:11.283+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:45:11.283+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:45:11.321+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:45:11.320+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:45:11.375+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.171 seconds
+[2025-04-02T13:47:54.724+0000] {processor.py:186} INFO - Started process (PID=67) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:47:54.726+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:47:54.730+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:47:54.729+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:47:54.758+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:47:54.872+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:47:54.870+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:47:54.990+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:47:54.990+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:47:55.055+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.342 seconds
+[2025-04-02T13:48:26.305+0000] {processor.py:186} INFO - Started process (PID=137) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:48:26.308+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:48:26.314+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:48:26.313+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:48:26.348+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:48:26.394+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:48:26.393+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:48:26.430+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:48:26.429+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:48:26.481+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.186 seconds
+[2025-04-02T13:48:56.840+0000] {processor.py:186} INFO - Started process (PID=207) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:48:56.842+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:48:56.848+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:48:56.847+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:48:56.875+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:48:56.920+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:48:56.919+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:48:56.952+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:48:56.951+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:48:56.991+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.164 seconds
+[2025-04-02T13:49:29.431+0000] {processor.py:186} INFO - Started process (PID=276) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:49:29.439+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:49:29.481+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:49:29.480+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:49:29.521+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:49:29.562+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:49:29.562+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:49:29.593+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:49:29.593+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:49:29.635+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.214 seconds
+[2025-04-02T13:50:00.588+0000] {processor.py:186} INFO - Started process (PID=347) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:50:00.592+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:50:00.598+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:50:00.597+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:50:00.631+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:50:00.669+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:50:00.669+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:50:00.700+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:50:00.700+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:50:00.740+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.169 seconds
+[2025-04-02T13:50:31.477+0000] {processor.py:186} INFO - Started process (PID=409) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:50:31.479+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:50:31.484+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:50:31.483+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:50:31.513+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:50:31.556+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:50:31.555+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:50:31.595+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:50:31.595+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:50:31.651+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.184 seconds
+[2025-04-02T13:51:07.076+0000] {processor.py:186} INFO - Started process (PID=479) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:51:07.078+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:51:07.082+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:51:07.081+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:51:07.110+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:51:07.150+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:51:07.150+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:51:07.177+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:51:07.177+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:51:07.212+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.145 seconds
+[2025-04-02T13:51:37.902+0000] {processor.py:186} INFO - Started process (PID=548) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:51:37.909+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:51:37.916+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:51:37.915+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:51:37.954+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:51:37.990+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:51:37.990+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:51:38.015+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:51:38.014+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:51:38.053+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.167 seconds
+[2025-04-02T13:52:08.877+0000] {processor.py:186} INFO - Started process (PID=606) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:52:08.878+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:52:08.882+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:52:08.882+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:52:08.911+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:52:08.949+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:52:08.948+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:52:08.983+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:52:08.982+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:52:09.033+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.169 seconds
+[2025-04-02T13:52:42.376+0000] {processor.py:186} INFO - Started process (PID=676) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:52:42.378+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:52:42.381+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:52:42.381+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:52:42.415+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:52:42.459+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:52:42.458+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:52:42.500+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:52:42.499+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:52:42.564+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.196 seconds
+[2025-04-02T13:53:15.200+0000] {processor.py:186} INFO - Started process (PID=747) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:53:15.204+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:53:15.212+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:53:15.211+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:53:15.263+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:53:15.323+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:53:15.322+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:53:15.365+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:53:15.364+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:53:15.441+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.273 seconds
+[2025-04-02T13:53:48.845+0000] {processor.py:186} INFO - Started process (PID=817) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:53:48.848+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:53:48.854+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:53:48.853+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:53:48.888+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:53:48.928+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:53:48.927+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:53:48.958+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:53:48.958+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:53:49.006+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.176 seconds
+[2025-04-02T13:54:22.249+0000] {processor.py:186} INFO - Started process (PID=887) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:54:22.252+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:54:22.258+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:54:22.257+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:54:22.289+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:54:22.321+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:54:22.320+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:54:22.360+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:54:22.359+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:54:22.410+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.175 seconds
+[2025-04-02T13:54:55.744+0000] {processor.py:186} INFO - Started process (PID=957) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:54:55.748+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:54:55.753+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:54:55.753+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:54:55.788+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:54:55.842+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:54:55.842+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:54:55.885+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:54:55.885+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:54:55.935+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.205 seconds
+[2025-04-02T13:55:29.024+0000] {processor.py:186} INFO - Started process (PID=1027) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:55:29.027+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:55:29.031+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:55:29.030+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:55:29.080+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:55:29.126+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:55:29.125+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:55:29.179+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:55:29.178+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:55:29.240+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.229 seconds
+[2025-04-02T13:56:02.705+0000] {processor.py:186} INFO - Started process (PID=1097) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:56:02.707+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:56:02.710+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:56:02.709+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:56:02.746+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:56:02.791+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:56:02.791+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:56:02.826+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:56:02.826+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:56:02.866+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.173 seconds
+[2025-04-02T13:56:35.725+0000] {processor.py:186} INFO - Started process (PID=1166) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:56:35.733+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:56:35.737+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:56:35.736+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:56:35.777+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:56:35.826+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:56:35.826+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:56:35.861+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:56:35.861+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:56:35.908+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.196 seconds
+[2025-04-02T13:57:08.809+0000] {processor.py:186} INFO - Started process (PID=1236) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:57:08.811+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:57:08.815+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:57:08.814+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:57:08.845+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:57:08.879+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:57:08.878+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:57:08.902+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:57:08.901+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:57:08.938+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.144 seconds
+[2025-04-02T13:57:41.914+0000] {processor.py:186} INFO - Started process (PID=1306) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:57:41.916+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:57:41.918+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:57:41.918+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:57:41.948+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:57:41.986+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:57:41.985+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:57:42.013+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:57:42.012+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:57:42.052+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.156 seconds
+[2025-04-02T13:58:16.950+0000] {processor.py:186} INFO - Started process (PID=1376) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:58:16.952+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:58:16.955+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:58:16.954+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:58:16.992+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:58:17.030+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:58:17.030+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:58:17.064+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:58:17.063+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:58:17.098+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.160 seconds
+[2025-04-02T13:58:49.097+0000] {processor.py:186} INFO - Started process (PID=1445) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:58:49.099+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:58:49.102+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:58:49.101+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:58:49.141+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:58:49.173+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:58:49.172+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:58:49.196+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:58:49.195+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:58:49.237+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.151 seconds
+[2025-04-02T13:59:22.393+0000] {processor.py:186} INFO - Started process (PID=1517) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:59:22.398+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:59:22.403+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:59:22.402+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:59:22.455+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:59:22.505+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:59:22.504+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:59:22.549+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:59:22.548+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:59:22.601+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.227 seconds
+[2025-04-02T13:59:56.390+0000] {processor.py:186} INFO - Started process (PID=1587) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T13:59:56.394+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T13:59:56.396+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:59:56.396+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:59:56.449+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T13:59:56.516+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:59:56.515+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T13:59:56.551+0000] {logging_mixin.py:190} INFO - [2025-04-02T13:59:56.550+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T13:59:56.600+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.226 seconds
+[2025-04-02T14:00:29.458+0000] {processor.py:186} INFO - Started process (PID=1657) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:00:29.460+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:00:29.463+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:00:29.462+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:00:29.498+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:00:29.558+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:00:29.557+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:00:29.592+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:00:29.591+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:00:29.633+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.186 seconds
+[2025-04-02T14:01:02.499+0000] {processor.py:186} INFO - Started process (PID=1726) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:01:02.501+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:01:02.503+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:01:02.503+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:01:02.533+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:01:02.571+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:01:02.570+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:01:02.598+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:01:02.598+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:01:02.636+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.148 seconds
+[2025-04-02T14:01:35.546+0000] {processor.py:186} INFO - Started process (PID=1795) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:01:35.548+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:01:35.550+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:01:35.549+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:01:35.580+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:01:35.625+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:01:35.625+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:01:35.657+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:01:35.656+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:01:35.719+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.184 seconds
+[2025-04-02T14:02:09.763+0000] {processor.py:186} INFO - Started process (PID=1864) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:02:09.765+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:02:09.768+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:02:09.767+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:02:09.819+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:02:09.874+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:02:09.874+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:02:09.905+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:02:09.904+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:02:09.947+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.196 seconds
+[2025-04-02T14:02:42.306+0000] {processor.py:186} INFO - Started process (PID=1933) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:02:42.308+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:02:42.310+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:02:42.309+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:02:42.338+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:02:42.371+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:02:42.371+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:02:42.400+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:02:42.399+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:02:42.448+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.150 seconds
+[2025-04-02T14:03:15.314+0000] {processor.py:186} INFO - Started process (PID=2002) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:03:15.315+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:03:15.317+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:03:15.317+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:03:15.342+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:03:15.376+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:03:15.376+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:03:15.424+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:03:15.424+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:03:15.489+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.185 seconds
+[2025-04-02T14:03:48.777+0000] {processor.py:186} INFO - Started process (PID=2072) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:03:48.780+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:03:48.783+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:03:48.782+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:03:48.813+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:03:48.861+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:03:48.860+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:03:48.888+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:03:48.888+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:03:48.934+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.168 seconds
+[2025-04-02T14:04:22.103+0000] {processor.py:186} INFO - Started process (PID=2142) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:04:22.104+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:04:22.107+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:04:22.106+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:04:22.129+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:04:22.164+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:04:22.163+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:04:22.192+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:04:22.192+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:04:22.230+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.138 seconds
+[2025-04-02T14:04:55.635+0000] {processor.py:186} INFO - Started process (PID=2212) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:04:55.638+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:04:55.642+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:04:55.641+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:04:55.704+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:04:55.781+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:04:55.780+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:04:55.836+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:04:55.836+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:04:55.885+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.262 seconds
+[2025-04-02T14:05:29.584+0000] {processor.py:186} INFO - Started process (PID=2282) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:05:29.586+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:05:29.588+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:05:29.588+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:05:29.618+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:05:29.652+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:05:29.651+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:05:29.677+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:05:29.676+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:05:29.710+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.135 seconds
+[2025-04-02T14:06:02.079+0000] {processor.py:186} INFO - Started process (PID=2352) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:06:02.081+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:06:02.084+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:06:02.083+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:06:02.112+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:06:02.158+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:06:02.157+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:06:02.208+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:06:02.207+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:06:02.255+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.186 seconds
+[2025-04-02T14:06:35.965+0000] {processor.py:186} INFO - Started process (PID=2423) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:06:35.967+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:06:35.969+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:06:35.968+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:06:35.995+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:06:36.032+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:06:36.031+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:06:36.059+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:06:36.059+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:06:36.100+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.146 seconds
+[2025-04-02T14:07:09.307+0000] {processor.py:186} INFO - Started process (PID=2493) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:07:09.309+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:07:09.313+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:07:09.312+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:07:09.348+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:07:09.393+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:07:09.392+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:07:09.424+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:07:09.423+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:07:09.459+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.169 seconds
+[2025-04-02T14:07:42.470+0000] {processor.py:186} INFO - Started process (PID=2563) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:07:42.471+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:07:42.473+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:07:42.473+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:07:42.505+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:07:42.543+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:07:42.543+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:07:42.572+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:07:42.571+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:07:42.613+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.153 seconds
+[2025-04-02T14:08:15.671+0000] {processor.py:186} INFO - Started process (PID=2633) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:08:15.674+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:08:15.676+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:08:15.676+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:08:15.722+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:08:15.793+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:08:15.792+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:08:15.844+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:08:15.842+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:08:15.928+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.269 seconds
+[2025-04-02T14:08:49.515+0000] {processor.py:186} INFO - Started process (PID=2703) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:08:49.517+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:08:49.520+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:08:49.519+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:08:49.562+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:08:49.650+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:08:49.650+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:08:49.716+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:08:49.716+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:08:49.779+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.278 seconds
+[2025-04-02T14:09:22.856+0000] {processor.py:186} INFO - Started process (PID=2773) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:09:22.858+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:09:22.860+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:09:22.860+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:09:22.885+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:09:22.920+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:09:22.919+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:09:22.972+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:09:22.972+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:09:23.019+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.172 seconds
+[2025-04-02T14:09:55.608+0000] {processor.py:186} INFO - Started process (PID=2843) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:09:55.611+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:09:55.614+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:09:55.613+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:09:55.640+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:09:55.677+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:09:55.676+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:09:55.704+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:09:55.703+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:09:55.738+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.140 seconds
+[2025-04-02T14:10:29.448+0000] {processor.py:186} INFO - Started process (PID=2913) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:10:29.450+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:10:29.453+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:10:29.452+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:10:29.485+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:10:29.523+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:10:29.522+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:10:29.550+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:10:29.549+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:10:29.931+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.493 seconds
+[2025-04-02T14:11:03.047+0000] {processor.py:186} INFO - Started process (PID=2983) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:11:03.050+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:11:03.053+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:11:03.052+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:11:03.079+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:11:03.121+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:11:03.121+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:11:03.155+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:11:03.154+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:11:03.498+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.463 seconds
+[2025-04-02T14:11:37.116+0000] {processor.py:186} INFO - Started process (PID=3053) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:11:37.121+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:11:37.126+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:11:37.125+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:11:37.189+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:11:37.266+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:11:37.266+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:11:37.744+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:11:37.743+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:11:37.804+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.707 seconds
+[2025-04-02T14:12:10.556+0000] {processor.py:186} INFO - Started process (PID=3123) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:12:10.561+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:12:10.565+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:12:10.564+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:12:10.677+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:12:10.719+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:12:10.718+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:12:11.162+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:12:11.161+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:12:11.220+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.688 seconds
+[2025-04-02T14:12:42.528+0000] {processor.py:186} INFO - Started process (PID=3193) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:12:42.530+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:12:42.532+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:12:42.531+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:12:42.571+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:12:42.621+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:12:42.620+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:12:42.679+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:12:42.679+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:12:42.716+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.199 seconds
+[2025-04-02T14:13:16.827+0000] {processor.py:186} INFO - Started process (PID=3263) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:13:16.829+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:13:16.834+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:13:16.832+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:13:16.870+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:13:16.919+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:13:16.918+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:13:16.956+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:13:16.955+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:13:17.017+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.207 seconds
+[2025-04-02T14:13:50.009+0000] {processor.py:186} INFO - Started process (PID=3333) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:13:50.012+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:13:50.016+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:13:50.015+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:13:50.054+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:13:50.106+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:13:50.105+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:13:50.150+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:13:50.150+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:13:50.204+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.217 seconds
+[2025-04-02T14:14:22.777+0000] {processor.py:186} INFO - Started process (PID=3403) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:14:22.779+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:14:22.783+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:14:22.781+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:14:22.830+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:14:22.886+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:14:22.885+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:14:22.948+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:14:22.947+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:14:23.020+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.257 seconds
+[2025-04-02T14:14:56.377+0000] {processor.py:186} INFO - Started process (PID=3473) to work on /opt/airflow/dags/refhospital.py
+[2025-04-02T14:14:56.379+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/refhospital.py for tasks to queue
+[2025-04-02T14:14:56.381+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:14:56.381+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:14:56.405+0000] {processor.py:925} INFO - DAG(s) 'ref_hospital_dag' retrieved from /opt/airflow/dags/refhospital.py
+[2025-04-02T14:14:56.437+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:14:56.437+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-02T14:14:56.461+0000] {logging_mixin.py:190} INFO - [2025-04-02T14:14:56.460+0000] {dag.py:4180} INFO - Setting next_dagrun for ref_hospital_dag to None, run_after=None
+[2025-04-02T14:14:56.492+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/refhospital.py took 0.127 seconds

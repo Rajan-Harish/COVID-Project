@@ -1,0 +1,38 @@
+[2025-03-11T08:34:04.012+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-11T08:34:04.056+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: covid_effects_extract_dag.extract_post-vaccination_data manual__2025-03-11T08:01:20.952005+00:00 [queued]>
+[2025-03-11T08:34:04.080+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: covid_effects_extract_dag.extract_post-vaccination_data manual__2025-03-11T08:01:20.952005+00:00 [queued]>
+[2025-03-11T08:34:04.083+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-03-11T08:34:04.126+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): extract_post-vaccination_data> on 2025-03-11 08:01:20.952005+00:00
+[2025-03-11T08:34:04.146+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=1589) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-03-11T08:34:04.151+0000] {standard_task_runner.py:72} INFO - Started process 1591 to run task
+[2025-03-11T08:34:04.152+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'covid_effects_extract_dag', 'extract_post-vaccination_data', 'manual__2025-03-11T08:01:20.952005+00:00', '--job-id', '119', '--raw', '--subdir', 'DAGS_FOLDER/covidextract.py', '--cfg-path', '/tmp/tmptrbfv0aa']
+[2025-03-11T08:34:04.155+0000] {standard_task_runner.py:105} INFO - Job 119: Subtask extract_post-vaccination_data
+[2025-03-11T08:34:04.247+0000] {task_command.py:467} INFO - Running <TaskInstance: covid_effects_extract_dag.extract_post-vaccination_data manual__2025-03-11T08:01:20.952005+00:00 [running]> on host 551645a7b72e
+[2025-03-11T08:34:04.418+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='covid_effects_extract_dag' AIRFLOW_CTX_TASK_ID='extract_post-vaccination_data' AIRFLOW_CTX_EXECUTION_DATE='2025-03-11T08:01:20.952005+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-03-11T08:01:20.952005+00:00'
+[2025-03-11T08:34:04.421+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-03-11T08:34:04.423+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-03-11T08:34:04.424+0000] {logging_mixin.py:190} INFO - Current task name:extract_post-vaccination_data state:running start_date:2025-03-11 08:34:04.061129+00:00
+[2025-03-11T08:34:04.425+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_extract_dag and current dag run status:running
+[2025-03-11T08:34:04.427+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-11T08:34:04.647+0000] {covidextract.py:25} INFO - Reading Excel file: /opt/***/data/COVID19_India_Large_Dataset_Uncleaned.xlsx (Sheet: Post-Vaccination Data)...
+[2025-03-11T08:35:52.241+0000] {covidextract.py:44} INFO - Required columns: ['patient_id', 'state', 'date', 'health_issue', 'severity_level', 'etl_loaded_date', 'file_name']
+[2025-03-11T08:35:52.246+0000] {covidextract.py:45} INFO - First 5 extracted rows for Post-Vaccination Data: [('ID_P000001', 'Pune', '30-05-2021', 'Mild Fever', 'High', '2025-03-11 08:35:31', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('USR_P000002', 'Pune', '08-02-2021', 'Severe* Fever', 'High', '2025-03-11 08:35:31', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('PAT_P000003_001', 'Jaipur', '2022-02-28 20:42:00', 'Fatigue', 'Medium', '2025-03-11 08:35:31', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('PAT_P000004', 'Kolkata', '2022-07-23 22:09:00', 'Mild Fever', 'High', '2025-03-11 08:35:31', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('P000005_TA', 'Ahmedabad', '28-05-2023', 'Nausea', '2', '2025-03-11 08:35:31', 'COVID19_India_Large_Dataset_Uncleaned.xlsx')]
+[2025-03-11T08:35:52.248+0000] {covidextract.py:52} INFO - Generated Query for post_vaccination_data_EXT: 
+            INSERT INTO post_vaccination_data_EXT (patient_id, state, date, health_issue, severity_level, etl_loaded_date, file_name)
+            VALUES (%s, %s, %s, %s, %s, %s, %s)
+        
+[2025-03-11T08:35:52.249+0000] {covidextract.py:54} INFO - Connecting to PostgreSQL for table: post_vaccination_data_EXT...
+[2025-03-11T08:35:52.287+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-03-11T08:36:59.359+0000] {covidextract.py:62} INFO - Successfully inserted 200050 rows into post_vaccination_data_EXT.
+[2025-03-11T08:36:59.495+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-03-11T08:36:59.558+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-11T08:36:59.561+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=covid_effects_extract_dag, task_id=extract_post-vaccination_data, run_id=manual__2025-03-11T08:01:20.952005+00:00, execution_date=20250311T080120, start_date=20250311T083404, end_date=20250311T083659
+[2025-03-11T08:36:59.640+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-03-11T08:36:59.642+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-03-11T08:36:59.643+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_extract_dag queued_at:2025-03-11 08:01:21.064581+00:00
+[2025-03-11T08:36:59.643+0000] {logging_mixin.py:190} INFO - Task hostname:551645a7b72e operator:PythonOperator
+[2025-03-11T08:36:59.787+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-11T08:37:00.066+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-03-11T08:37:00.070+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

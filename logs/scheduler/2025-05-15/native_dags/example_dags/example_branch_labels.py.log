@@ -1,0 +1,98 @@
+[2025-05-15T15:50:59.228+0000] {processor.py:186} INFO - Started process (PID=99) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:50:59.232+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:50:59.242+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:50:59.240+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:50:59.267+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:50:59.354+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:50:59.353+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:50:59.431+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:50:59.431+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:50:59.493+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.288 seconds
+[2025-05-15T15:51:29.899+0000] {processor.py:186} INFO - Started process (PID=170) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:51:29.902+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:51:29.907+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:29.906+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:51:29.924+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:51:29.965+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:29.964+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:51:30.049+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:30.049+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:51:30.091+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.205 seconds
+[2025-05-15T15:52:00.282+0000] {processor.py:186} INFO - Started process (PID=240) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:52:00.284+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:52:00.289+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:00.289+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:52:00.309+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:52:00.355+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:00.354+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:52:00.410+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:00.409+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:52:00.455+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.183 seconds
+[2025-05-15T15:52:30.708+0000] {processor.py:186} INFO - Started process (PID=310) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:52:30.710+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:52:30.715+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:30.714+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:52:30.734+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:52:30.780+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:30.779+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:52:30.827+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:30.827+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:52:30.877+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.180 seconds
+[2025-05-15T15:53:01.284+0000] {processor.py:186} INFO - Started process (PID=381) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:53:01.286+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:53:01.292+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:01.291+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:53:01.320+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:53:01.383+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:01.382+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:53:01.456+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:01.455+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:53:01.506+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.237 seconds
+[2025-05-15T15:53:32.166+0000] {processor.py:186} INFO - Started process (PID=452) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:53:32.169+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:53:32.176+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:32.175+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:53:32.209+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:53:32.282+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:32.281+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:53:32.365+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:32.364+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:53:32.435+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.287 seconds
+[2025-05-15T15:54:03.685+0000] {processor.py:186} INFO - Started process (PID=523) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:54:03.689+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:54:03.695+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:03.695+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:54:03.731+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:54:03.791+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:03.790+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:54:03.835+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:03.835+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:54:03.892+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.229 seconds
+[2025-05-15T15:54:34.639+0000] {processor.py:186} INFO - Started process (PID=594) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:54:34.643+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:54:34.651+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:34.650+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:54:34.679+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:54:34.747+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:34.745+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:54:34.806+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:34.805+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:54:34.881+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.260 seconds
+[2025-05-15T15:55:05.792+0000] {processor.py:186} INFO - Started process (PID=665) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:55:05.795+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:55:05.799+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:05.799+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:55:05.821+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:55:05.878+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:05.877+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:55:05.954+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:05.954+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:55:06.008+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.228 seconds
+[2025-05-15T15:55:36.870+0000] {processor.py:186} INFO - Started process (PID=736) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:55:36.874+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:55:36.880+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:36.879+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:55:36.909+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:55:36.963+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:36.962+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:55:37.038+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:37.036+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:55:37.089+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.232 seconds
+[2025-05-15T15:56:07.971+0000] {processor.py:186} INFO - Started process (PID=807) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:56:07.974+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:56:07.979+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:07.978+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:56:08.009+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:56:08.077+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:08.076+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:56:08.129+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:08.128+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:56:08.167+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.212 seconds
+[2025-05-15T15:56:38.287+0000] {processor.py:186} INFO - Started process (PID=878) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:56:38.289+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:56:38.294+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:38.294+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:56:38.316+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:56:38.365+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:38.364+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:56:38.426+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:38.425+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:56:38.473+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.198 seconds
+[2025-05-15T15:57:08.930+0000] {processor.py:186} INFO - Started process (PID=949) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:57:08.932+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:57:08.938+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:08.937+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:57:08.966+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:57:09.025+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:09.024+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:57:09.073+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:09.073+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:57:09.114+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.199 seconds
+[2025-05-15T15:57:39.381+0000] {processor.py:186} INFO - Started process (PID=1020) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:57:39.383+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-05-15T15:57:39.390+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:39.389+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:57:39.409+0000] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-05-15T15:57:39.449+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:39.449+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:57:39.498+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:39.497+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-05-14 00:00:00+00:00, run_after=2025-05-15 00:00:00+00:00
+[2025-05-15T15:57:39.532+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_labels.py took 0.163 seconds

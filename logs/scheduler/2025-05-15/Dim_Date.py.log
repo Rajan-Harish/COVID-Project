@@ -1,0 +1,101 @@
+[2025-05-15T15:50:53.974+0000] {processor.py:186} INFO - Started process (PID=79) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:50:53.977+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:50:53.981+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:50:53.981+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:50:54.015+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:50:54.117+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:50:54.117+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:50:54.214+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:50:54.213+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:50:54.293+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.328 seconds
+[2025-05-15T15:51:25.134+0000] {processor.py:186} INFO - Started process (PID=150) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:51:25.138+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:51:25.148+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:25.147+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:51:25.218+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:51:25.288+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:25.287+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:51:25.319+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:25.318+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:51:25.376+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.265 seconds
+[2025-05-15T15:51:55.825+0000] {processor.py:186} INFO - Started process (PID=221) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:51:55.827+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:51:55.835+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:55.834+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:51:55.873+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:51:55.921+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:55.921+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:51:55.958+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:51:55.957+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:51:56.004+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.194 seconds
+[2025-05-15T15:52:26.437+0000] {processor.py:186} INFO - Started process (PID=292) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:52:26.441+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:52:26.448+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:26.447+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:52:26.490+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:52:26.539+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:26.538+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:52:26.578+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:26.577+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:52:26.632+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.213 seconds
+[2025-05-15T15:52:57.673+0000] {processor.py:186} INFO - Started process (PID=363) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:52:57.677+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:52:57.683+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:57.682+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:52:57.727+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:52:57.783+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:57.781+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:52:57.823+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:52:57.823+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:52:57.868+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.212 seconds
+[2025-05-15T15:53:28.069+0000] {processor.py:186} INFO - Started process (PID=434) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:53:28.074+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:53:28.085+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:28.084+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:53:28.143+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:53:28.187+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:28.187+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:53:28.237+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:28.237+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:53:28.314+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.268 seconds
+[2025-05-15T15:53:59.732+0000] {processor.py:186} INFO - Started process (PID=505) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:53:59.736+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:53:59.752+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:59.751+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:53:59.872+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:53:59.939+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:59.938+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:53:59.993+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:53:59.993+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:54:00.058+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.346 seconds
+[2025-05-15T15:54:30.207+0000] {processor.py:186} INFO - Started process (PID=576) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:54:30.211+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:54:30.216+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:30.215+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:54:30.254+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:54:30.293+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:30.293+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:54:30.318+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:54:30.317+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:54:30.354+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.157 seconds
+[2025-05-15T15:55:00.552+0000] {processor.py:186} INFO - Started process (PID=647) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:55:00.554+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:55:00.559+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:00.559+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:55:00.591+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:55:00.635+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:00.634+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:55:00.679+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:00.678+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:55:00.759+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.217 seconds
+[2025-05-15T15:55:31.241+0000] {processor.py:186} INFO - Started process (PID=718) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:55:31.243+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:55:31.248+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:31.247+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:55:31.278+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:55:31.315+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:31.315+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:55:31.338+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:55:31.337+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:55:31.376+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.149 seconds
+[2025-05-15T15:56:01.916+0000] {processor.py:186} INFO - Started process (PID=789) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:56:01.919+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:56:01.925+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:01.924+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:56:01.973+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:56:02.022+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:02.022+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:56:02.056+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:02.056+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:56:02.112+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.211 seconds
+[2025-05-15T15:56:32.306+0000] {processor.py:186} INFO - Started process (PID=860) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:56:32.310+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:56:32.320+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:32.318+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:56:32.384+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:56:32.435+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:32.434+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:56:32.477+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:56:32.477+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:56:32.526+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.242 seconds
+[2025-05-15T15:57:02.744+0000] {processor.py:186} INFO - Started process (PID=931) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:57:02.747+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:57:02.753+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:02.753+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:57:02.805+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:57:02.845+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:02.845+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:57:02.873+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:02.873+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:57:02.921+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.195 seconds
+[2025-05-15T15:57:34.048+0000] {processor.py:186} INFO - Started process (PID=1002) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:57:34.051+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:57:34.057+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:34.057+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:57:34.123+0000] {processor.py:925} INFO - DAG(s) 'date_dimension_etl_variables' retrieved from /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:57:34.185+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:34.184+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-05-15T15:57:34.227+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:57:34.226+0000] {dag.py:4180} INFO - Setting next_dagrun for date_dimension_etl_variables to None, run_after=None
+[2025-05-15T15:57:34.295+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dim_Date.py took 0.264 seconds
+[2025-05-15T15:58:05.483+0000] {processor.py:186} INFO - Started process (PID=1073) to work on /opt/airflow/dags/Dim_Date.py
+[2025-05-15T15:58:05.492+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dim_Date.py for tasks to queue
+[2025-05-15T15:58:05.517+0000] {logging_mixin.py:190} INFO - [2025-05-15T15:58:05.514+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dim_Date.py

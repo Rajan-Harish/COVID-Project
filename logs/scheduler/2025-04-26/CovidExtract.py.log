@@ -1,0 +1,98 @@
+[2025-04-26T05:49:10.186+0000] {processor.py:186} INFO - Started process (PID=79) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:49:10.188+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:49:10.192+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:10.191+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:49:10.228+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:49:10.279+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:10.279+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:49:10.302+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:10.301+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:49:10.337+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.160 seconds
+[2025-04-26T05:49:40.687+0000] {processor.py:186} INFO - Started process (PID=150) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:49:40.691+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:49:40.696+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:40.695+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:49:40.748+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:49:40.804+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:40.804+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:49:40.845+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:40.845+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:49:40.891+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.214 seconds
+[2025-04-26T05:50:11.091+0000] {processor.py:186} INFO - Started process (PID=221) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:50:11.092+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:50:11.098+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:11.097+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:50:11.137+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:50:11.177+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:11.177+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:50:11.203+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:11.202+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:50:11.267+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.190 seconds
+[2025-04-26T05:50:42.909+0000] {processor.py:186} INFO - Started process (PID=293) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:50:42.913+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:50:42.922+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:42.921+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:50:42.992+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:50:43.055+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:43.054+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:50:43.100+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:43.099+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:50:43.148+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.263 seconds
+[2025-04-26T05:51:15.467+0000] {processor.py:186} INFO - Started process (PID=364) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:51:15.470+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:51:15.475+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:15.474+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:51:15.513+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:51:15.548+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:15.548+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:51:15.573+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:15.573+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:51:15.620+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.163 seconds
+[2025-04-26T05:51:49.752+0000] {processor.py:186} INFO - Started process (PID=436) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:51:49.754+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:51:49.759+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:49.758+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:51:49.797+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:51:49.833+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:49.832+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:51:49.857+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:49.857+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:51:49.905+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.166 seconds
+[2025-04-26T05:52:20.194+0000] {processor.py:186} INFO - Started process (PID=507) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:52:20.195+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:52:20.199+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:20.199+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:52:20.237+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:52:20.283+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:20.282+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:52:20.316+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:20.315+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:52:20.357+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.173 seconds
+[2025-04-26T05:52:53.423+0000] {processor.py:186} INFO - Started process (PID=578) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:52:53.425+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:52:53.430+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:53.429+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:52:53.468+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:52:53.511+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:53.510+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:52:53.536+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:53.536+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:52:53.572+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.160 seconds
+[2025-04-26T05:53:25.508+0000] {processor.py:186} INFO - Started process (PID=649) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:53:25.510+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:53:25.516+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:25.515+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:53:25.555+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:53:25.601+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:25.601+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:53:25.625+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:25.625+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:53:25.666+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.167 seconds
+[2025-04-26T05:53:59.446+0000] {processor.py:186} INFO - Started process (PID=720) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:53:59.449+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:53:59.454+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:59.453+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:53:59.504+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:53:59.546+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:59.546+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:53:59.578+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:59.577+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:53:59.624+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.190 seconds
+[2025-04-26T05:54:35.020+0000] {processor.py:186} INFO - Started process (PID=791) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:54:35.023+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:54:35.033+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:35.032+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:54:35.091+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:54:35.128+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:35.128+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:54:35.155+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:35.155+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:54:35.215+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.208 seconds
+[2025-04-26T05:55:06.049+0000] {processor.py:186} INFO - Started process (PID=862) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:55:06.052+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:55:06.058+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:06.058+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:55:06.132+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:55:06.199+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:06.198+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:55:06.231+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:06.231+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:55:06.278+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.248 seconds
+[2025-04-26T05:55:37.118+0000] {processor.py:186} INFO - Started process (PID=933) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:55:37.120+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:55:37.126+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:37.125+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:55:37.164+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:55:37.210+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:37.209+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:55:37.237+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:37.237+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:55:37.286+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.187 seconds
+[2025-04-26T05:56:08.307+0000] {processor.py:186} INFO - Started process (PID=1004) to work on /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:56:08.310+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/CovidExtract.py for tasks to queue
+[2025-04-26T05:56:08.317+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:08.316+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:56:08.366+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_extract_dag' retrieved from /opt/airflow/dags/CovidExtract.py
+[2025-04-26T05:56:08.402+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:08.402+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:56:08.425+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:08.425+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_extract_dag to None, run_after=None
+[2025-04-26T05:56:08.483+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/CovidExtract.py took 0.191 seconds

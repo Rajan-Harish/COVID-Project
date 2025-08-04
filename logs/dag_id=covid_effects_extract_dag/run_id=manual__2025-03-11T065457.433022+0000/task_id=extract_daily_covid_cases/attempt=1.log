@@ -1,0 +1,39 @@
+[2025-03-11T06:55:10.723+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-11T06:55:10.772+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: covid_effects_extract_dag.extract_daily_covid_cases manual__2025-03-11T06:54:57.433022+00:00 [queued]>
+[2025-03-11T06:55:10.791+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: covid_effects_extract_dag.extract_daily_covid_cases manual__2025-03-11T06:54:57.433022+00:00 [queued]>
+[2025-03-11T06:55:10.793+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-03-11T06:55:10.820+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): extract_daily_covid_cases> on 2025-03-11 06:54:57.433022+00:00
+[2025-03-11T06:55:10.844+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'covid_effects_extract_dag', 'extract_daily_covid_cases', 'manual__2025-03-11T06:54:57.433022+00:00', '--job-id', '109', '--raw', '--subdir', 'DAGS_FOLDER/covidextract.py', '--cfg-path', '/tmp/tmpc9ezo78t']
+[2025-03-11T06:55:10.848+0000] {standard_task_runner.py:105} INFO - Job 109: Subtask extract_daily_covid_cases
+[2025-03-11T06:55:10.848+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=485) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-03-11T06:55:10.851+0000] {standard_task_runner.py:72} INFO - Started process 487 to run task
+[2025-03-11T06:55:11.219+0000] {task_command.py:467} INFO - Running <TaskInstance: covid_effects_extract_dag.extract_daily_covid_cases manual__2025-03-11T06:54:57.433022+00:00 [running]> on host 551645a7b72e
+[2025-03-11T06:55:11.779+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='covid_effects_extract_dag' AIRFLOW_CTX_TASK_ID='extract_daily_covid_cases' AIRFLOW_CTX_EXECUTION_DATE='2025-03-11T06:54:57.433022+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-03-11T06:54:57.433022+00:00'
+[2025-03-11T06:55:11.824+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-03-11T06:55:11.825+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-03-11T06:55:11.827+0000] {logging_mixin.py:190} INFO - Current task name:extract_daily_covid_cases state:running start_date:2025-03-11 06:55:10.773537+00:00
+[2025-03-11T06:55:11.828+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_extract_dag and current dag run status:running
+[2025-03-11T06:55:11.832+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-11T06:55:13.965+0000] {covidextract.py:25} INFO - Reading Excel file: /opt/***/data/COVID19_India_Large_Dataset_Uncleaned.xlsx (Sheet: Daily COVID Cases)...
+[2025-03-11T06:58:50.370+0000] {covidextract.py:43} INFO - Required columns: ['patient_id', 'state', 'date', 'confirmed_cases', 'recovered_cases', 'death_cases']
+[2025-03-11T06:58:50.646+0000] {covidextract.py:44} INFO - First 5 extracted rows for Daily COVID Cases: [('P000001', 'Haryana', '01/14/2020', 0, 6294, 0), ('P000002_TA', 'Jharkhand', '2021-10-26', 6775, 6044, 991), ('USR_P000003_001', 'Nagaland', '2020-03-17', 0, 0, 945), ('P000004', 'Mumbai', '2020-06-28', 3789, 0, 856), ('P000005_001', 'Kolkata', '07-10-2021', 605, 2804, 0)]
+[2025-03-11T06:58:50.666+0000] {covidextract.py:51} INFO - Generated Query for daily_covid_cases_EXT: 
+            INSERT INTO daily_covid_cases_EXT (patient_id, state, date, confirmed_cases, recovered_cases, death_cases)
+            VALUES (%s, %s, %s, %s, %s, %s)
+        
+[2025-03-11T06:58:50.677+0000] {covidextract.py:53} INFO - Connecting to PostgreSQL for table: daily_covid_cases_EXT...
+[2025-03-11T06:58:51.381+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-03-11T07:02:32.816+0000] {covidextract.py:61} INFO - Successfully inserted 600050 rows into daily_covid_cases_EXT.
+[2025-03-11T07:02:34.206+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-03-11T07:02:34.714+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-11T07:02:34.728+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=covid_effects_extract_dag, task_id=extract_daily_covid_cases, run_id=manual__2025-03-11T06:54:57.433022+00:00, execution_date=20250311T065457, start_date=20250311T065510, end_date=20250311T070234
+[2025-03-11T07:02:35.136+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-03-11T07:02:35.142+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-03-11T07:02:35.144+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_extract_dag queued_at:2025-03-11 06:54:57.533827+00:00
+[2025-03-11T07:02:35.153+0000] {logging_mixin.py:190} INFO - Task hostname:551645a7b72e operator:PythonOperator
+[2025-03-11T07:02:35.534+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-11T07:02:35.761+0000] {standard_task_runner.py:217} INFO - Process not found (most likely exited), stop collecting metrics
+[2025-03-11T07:02:36.130+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-03-11T07:02:36.134+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

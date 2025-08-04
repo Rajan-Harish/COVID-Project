@@ -1,0 +1,98 @@
+[2025-04-26T05:49:16.085+0000] {processor.py:186} INFO - Started process (PID=104) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:49:16.088+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:49:16.094+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:16.094+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:49:16.136+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:49:16.197+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:16.197+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:49:16.250+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:16.249+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:49:16.296+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.222 seconds
+[2025-04-26T05:49:47.154+0000] {processor.py:186} INFO - Started process (PID=175) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:49:47.157+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:49:47.162+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:47.161+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:49:47.187+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:49:47.244+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:47.244+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:49:47.288+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:47.287+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:49:47.338+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.195 seconds
+[2025-04-26T05:50:20.279+0000] {processor.py:186} INFO - Started process (PID=246) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:50:20.282+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:50:20.286+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:20.286+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:50:20.314+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:50:20.390+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:20.390+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:50:20.458+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:20.456+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:50:20.512+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.246 seconds
+[2025-04-26T05:50:51.220+0000] {processor.py:186} INFO - Started process (PID=318) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:50:51.222+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:50:51.230+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:51.229+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:50:51.262+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:50:51.350+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:51.350+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:50:51.396+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:51.395+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:50:51.436+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.233 seconds
+[2025-04-26T05:51:21.781+0000] {processor.py:186} INFO - Started process (PID=388) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:51:21.783+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:51:21.790+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:21.789+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:51:21.826+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:51:21.887+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:21.886+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:51:21.936+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:21.935+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:51:21.977+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.209 seconds
+[2025-04-26T05:51:53.998+0000] {processor.py:186} INFO - Started process (PID=460) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:51:54.009+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:51:54.022+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:54.021+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:51:54.058+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:51:54.115+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:54.115+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:51:54.160+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:54.160+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:51:54.216+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.233 seconds
+[2025-04-26T05:52:25.672+0000] {processor.py:186} INFO - Started process (PID=531) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:52:25.674+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:52:25.678+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:25.677+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:52:25.699+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:52:25.743+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:25.743+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:52:25.791+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:25.791+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:52:25.839+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.188 seconds
+[2025-04-26T05:52:56.599+0000] {processor.py:186} INFO - Started process (PID=602) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:52:56.601+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:52:56.607+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:56.606+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:52:56.658+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:52:56.781+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:56.780+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:52:56.864+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:56.863+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:52:56.922+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.335 seconds
+[2025-04-26T05:53:29.616+0000] {processor.py:186} INFO - Started process (PID=673) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:53:29.618+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:53:29.623+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:29.623+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:53:29.660+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:53:29.710+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:29.709+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:53:29.751+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:29.751+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:53:29.808+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.201 seconds
+[2025-04-26T05:54:04.588+0000] {processor.py:186} INFO - Started process (PID=744) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:54:04.591+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:54:04.596+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:04.596+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:54:04.628+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:54:04.708+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:04.707+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:54:04.779+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:04.778+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:54:04.816+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.238 seconds
+[2025-04-26T05:54:39.760+0000] {processor.py:186} INFO - Started process (PID=816) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:54:39.762+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:54:39.768+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:39.767+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:54:39.802+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:54:39.889+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:39.888+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:54:39.944+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:39.944+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:54:40.021+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.276 seconds
+[2025-04-26T05:55:11.518+0000] {processor.py:186} INFO - Started process (PID=887) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:55:11.520+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:55:11.526+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:11.525+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:55:11.553+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:55:11.605+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:11.604+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:55:11.652+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:11.651+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:55:11.695+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.187 seconds
+[2025-04-26T05:55:42.718+0000] {processor.py:186} INFO - Started process (PID=957) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:55:42.732+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:55:42.757+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:42.756+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:55:42.784+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:55:42.863+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:42.862+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:55:42.902+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:42.901+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:55:42.935+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.236 seconds
+[2025-04-26T05:56:13.227+0000] {processor.py:186} INFO - Started process (PID=1028) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:56:13.234+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-04-26T05:56:13.239+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:13.238+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:56:13.265+0000] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-04-26T05:56:13.317+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:13.317+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:56:13.385+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:13.384+0000] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:56:13.486+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_bash_operator.py took 0.271 seconds

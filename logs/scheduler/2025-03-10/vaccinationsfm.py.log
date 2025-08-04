@@ -1,0 +1,1170 @@
+[2025-03-10T15:20:09.205+0000] {processor.py:186} INFO - Started process (PID=54) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:20:09.209+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:20:09.213+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.212+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:20:09.286+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:20:09.562+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.562+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:vaccination_data_transform_dag
+[2025-03-10T15:20:09.571+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.570+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:vaccination_data_transform_dag
+[2025-03-10T15:20:09.576+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.576+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:vaccination_data_transform_dag
+[2025-03-10T15:20:09.583+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.583+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:vaccination_data_transform_dag
+[2025-03-10T15:20:09.590+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.590+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:vaccination_data_transform_dag
+[2025-03-10T15:20:09.600+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.599+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:vaccination_data_transform_dag
+[2025-03-10T15:20:09.609+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.609+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:vaccination_data_transform_dag
+[2025-03-10T15:20:09.610+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.610+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:20:09.656+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.656+0000] {dag.py:3262} INFO - Creating ORM DAG for vaccination_data_transform_dag
+[2025-03-10T15:20:09.657+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:09.657+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:20:09.694+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.508 seconds
+[2025-03-10T15:20:39.795+0000] {processor.py:186} INFO - Started process (PID=132) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:20:39.796+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:20:39.799+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:39.799+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:20:39.828+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:20:39.852+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:39.851+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:20:39.868+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:20:39.868+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:20:39.890+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.102 seconds
+[2025-03-10T15:21:10.318+0000] {processor.py:186} INFO - Started process (PID=210) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:21:10.320+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:21:10.323+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:21:10.323+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:21:10.341+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:21:10.359+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:21:10.358+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:21:10.375+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:21:10.374+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:21:10.394+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.081 seconds
+[2025-03-10T15:21:41.064+0000] {processor.py:186} INFO - Started process (PID=288) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:21:41.066+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:21:41.069+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:21:41.068+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:21:41.085+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:21:41.108+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:21:41.107+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:21:41.125+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:21:41.125+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:21:41.149+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.091 seconds
+[2025-03-10T15:22:11.703+0000] {processor.py:186} INFO - Started process (PID=366) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:22:11.715+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:22:11.748+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:22:11.745+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:22:11.785+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:22:11.863+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:22:11.863+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:22:11.977+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:22:11.977+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:22:12.054+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.382 seconds
+[2025-03-10T15:22:42.369+0000] {processor.py:186} INFO - Started process (PID=443) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:22:42.371+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:22:42.376+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:22:42.376+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:22:42.404+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:22:42.426+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:22:42.426+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:22:42.444+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:22:42.444+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:22:42.466+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.110 seconds
+[2025-03-10T15:23:13.231+0000] {processor.py:186} INFO - Started process (PID=521) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:23:13.232+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:23:13.238+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:23:13.237+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:23:13.267+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:23:13.301+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:23:13.301+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:23:13.322+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:23:13.322+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:23:13.348+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.125 seconds
+[2025-03-10T15:23:43.911+0000] {processor.py:186} INFO - Started process (PID=605) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:23:43.913+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:23:43.916+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:23:43.915+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:23:43.931+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:23:43.948+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:23:43.947+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:23:43.964+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:23:43.963+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:23:43.989+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.087 seconds
+[2025-03-10T15:24:14.410+0000] {processor.py:186} INFO - Started process (PID=683) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:24:14.412+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:24:14.415+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:24:14.414+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:24:14.433+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:24:14.452+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:24:14.451+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:24:14.465+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:24:14.465+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:24:14.484+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.078 seconds
+[2025-03-10T15:24:44.925+0000] {processor.py:186} INFO - Started process (PID=761) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:24:44.927+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:24:44.933+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:24:44.932+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:24:44.964+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:24:44.988+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:24:44.987+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:24:45.003+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:24:45.003+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:24:45.022+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.107 seconds
+[2025-03-10T15:25:15.287+0000] {processor.py:186} INFO - Started process (PID=839) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:25:15.288+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:25:15.290+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:25:15.289+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:25:15.303+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:25:15.320+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:25:15.319+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:25:15.335+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:25:15.335+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:25:15.354+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.071 seconds
+[2025-03-10T15:25:45.897+0000] {processor.py:186} INFO - Started process (PID=917) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:25:45.898+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:25:45.901+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:25:45.900+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:25:45.917+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:25:45.934+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:25:45.934+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:25:45.947+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:25:45.947+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:25:45.968+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.079 seconds
+[2025-03-10T15:26:16.835+0000] {processor.py:186} INFO - Started process (PID=996) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:26:16.837+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:26:16.839+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:26:16.839+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:26:16.850+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:26:16.872+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:26:16.871+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:26:16.893+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:26:16.892+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:26:16.917+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.086 seconds
+[2025-03-10T15:26:47.009+0000] {processor.py:186} INFO - Started process (PID=1074) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:26:47.010+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:26:47.013+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:26:47.013+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:26:47.056+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:26:47.075+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:26:47.075+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:26:47.088+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:26:47.088+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:26:47.107+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.102 seconds
+[2025-03-10T15:27:17.157+0000] {processor.py:186} INFO - Started process (PID=1152) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:27:17.158+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:27:17.161+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:27:17.160+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:27:17.177+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:27:17.195+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:27:17.195+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:27:17.208+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:27:17.208+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:27:17.229+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.077 seconds
+[2025-03-10T15:27:48.187+0000] {processor.py:186} INFO - Started process (PID=1230) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:27:48.189+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:27:48.191+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:27:48.191+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:27:48.211+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:27:48.229+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:27:48.229+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:27:48.246+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:27:48.246+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:27:48.267+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.084 seconds
+[2025-03-10T15:28:18.374+0000] {processor.py:186} INFO - Started process (PID=1308) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:28:18.376+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:28:18.383+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:28:18.383+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:28:18.414+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:28:18.436+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:28:18.436+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:28:18.451+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:28:18.450+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:28:18.470+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.106 seconds
+[2025-03-10T15:28:48.789+0000] {processor.py:186} INFO - Started process (PID=1386) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:28:48.792+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:28:48.794+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:28:48.794+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:28:48.811+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:28:48.833+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:28:48.833+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:28:48.849+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:28:48.849+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:28:48.870+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.090 seconds
+[2025-03-10T15:29:19.041+0000] {processor.py:186} INFO - Started process (PID=1464) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:29:19.042+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:29:19.045+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:29:19.044+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:29:19.065+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:29:19.087+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:29:19.087+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:29:19.104+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:29:19.104+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:29:19.129+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.095 seconds
+[2025-03-10T15:29:49.191+0000] {processor.py:186} INFO - Started process (PID=1542) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:29:49.194+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:29:49.199+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:29:49.197+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:29:49.224+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:29:49.252+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:29:49.251+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:29:49.275+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:29:49.275+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:29:49.298+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.113 seconds
+[2025-03-10T15:30:19.530+0000] {processor.py:186} INFO - Started process (PID=1620) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:30:19.533+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:30:19.537+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:30:19.536+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:30:19.579+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:30:19.607+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:30:19.606+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:30:19.634+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:30:19.634+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:30:19.662+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.142 seconds
+[2025-03-10T15:30:49.764+0000] {processor.py:186} INFO - Started process (PID=1698) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:30:49.766+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:30:49.768+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:30:49.768+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:30:49.785+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:30:49.806+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:30:49.806+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:30:49.818+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:30:49.818+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:30:49.837+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.081 seconds
+[2025-03-10T15:31:20.359+0000] {processor.py:186} INFO - Started process (PID=1776) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:31:20.360+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:31:20.364+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:31:20.363+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:31:20.387+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:31:20.408+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:31:20.408+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:31:20.425+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:31:20.425+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:31:20.446+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.094 seconds
+[2025-03-10T15:31:51.049+0000] {processor.py:186} INFO - Started process (PID=1854) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:31:51.050+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:31:51.053+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:31:51.052+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:31:51.068+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:31:51.089+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:31:51.088+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:31:51.109+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:31:51.109+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:31:51.138+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.096 seconds
+[2025-03-10T15:32:21.196+0000] {processor.py:186} INFO - Started process (PID=1932) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:32:21.198+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:32:21.200+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:32:21.200+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:32:21.217+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:32:21.239+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:32:21.238+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:32:21.256+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:32:21.256+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:32:21.274+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.084 seconds
+[2025-03-10T15:32:52.009+0000] {processor.py:186} INFO - Started process (PID=2009) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:32:52.010+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:32:52.015+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:32:52.014+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:32:52.036+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:32:52.060+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:32:52.059+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:32:52.078+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:32:52.077+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:32:52.101+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.100 seconds
+[2025-03-10T15:33:23.147+0000] {processor.py:186} INFO - Started process (PID=2083) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:33:23.149+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:33:23.153+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:33:23.153+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:33:23.176+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:33:23.204+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:33:23.203+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:33:23.223+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:33:23.222+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:33:23.247+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.106 seconds
+[2025-03-10T15:33:54.922+0000] {processor.py:186} INFO - Started process (PID=2161) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:33:54.924+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:33:54.927+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:33:54.927+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:33:54.943+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:33:54.969+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:33:54.968+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:33:54.984+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:33:54.984+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:33:55.005+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.088 seconds
+[2025-03-10T15:34:25.321+0000] {processor.py:186} INFO - Started process (PID=2233) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:34:25.323+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:34:25.325+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:34:25.325+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:34:25.345+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:34:25.365+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:34:25.365+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:34:25.379+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:34:25.379+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:34:25.395+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.079 seconds
+[2025-03-10T15:34:56.998+0000] {processor.py:186} INFO - Started process (PID=2304) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:34:57.000+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:34:57.004+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:34:57.004+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:34:57.032+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:34:57.055+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:34:57.055+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:34:57.072+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:34:57.071+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:34:57.098+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.108 seconds
+[2025-03-10T15:35:27.184+0000] {processor.py:186} INFO - Started process (PID=2379) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:35:27.185+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:35:27.188+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:35:27.188+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:35:27.205+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:35:27.225+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:35:27.225+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:35:27.238+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:35:27.238+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:35:27.261+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.082 seconds
+[2025-03-10T15:35:58.067+0000] {processor.py:186} INFO - Started process (PID=2457) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:35:58.069+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:35:58.074+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:35:58.073+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:35:58.107+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:35:58.139+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:35:58.139+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:35:58.157+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:35:58.157+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:35:58.177+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.125 seconds
+[2025-03-10T15:36:29.030+0000] {processor.py:186} INFO - Started process (PID=2535) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:36:29.035+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:36:29.044+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:36:29.043+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:36:29.106+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:36:29.151+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:36:29.151+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:36:29.190+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:36:29.190+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:36:29.223+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.213 seconds
+[2025-03-10T15:36:59.773+0000] {processor.py:186} INFO - Started process (PID=2613) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:36:59.775+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:36:59.778+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:36:59.778+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:36:59.801+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:36:59.825+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:36:59.824+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:36:59.840+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:36:59.840+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:36:59.861+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.094 seconds
+[2025-03-10T15:37:30.018+0000] {processor.py:186} INFO - Started process (PID=2691) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:37:30.022+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:37:30.024+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:37:30.024+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:37:30.040+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:37:30.056+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:37:30.056+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:37:30.068+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:37:30.068+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:37:30.086+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.074 seconds
+[2025-03-10T15:38:00.598+0000] {processor.py:186} INFO - Started process (PID=2769) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:38:00.600+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:38:00.607+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:38:00.605+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:38:00.656+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:38:00.696+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:38:00.695+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:38:00.713+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:38:00.712+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:38:00.743+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.159 seconds
+[2025-03-10T15:38:31.128+0000] {processor.py:186} INFO - Started process (PID=2847) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:38:31.129+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:38:31.132+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:38:31.132+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:38:31.148+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:38:31.169+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:38:31.169+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:38:31.183+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:38:31.183+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:38:31.207+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.084 seconds
+[2025-03-10T15:39:01.879+0000] {processor.py:186} INFO - Started process (PID=2925) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:39:01.881+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:39:01.884+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:39:01.884+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:39:01.901+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:39:01.925+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:39:01.925+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:39:01.940+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:39:01.940+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:39:01.961+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.090 seconds
+[2025-03-10T15:39:32.427+0000] {processor.py:186} INFO - Started process (PID=3003) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:39:32.429+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:39:32.435+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:39:32.435+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:39:32.458+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:39:32.480+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:39:32.479+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:39:32.496+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:39:32.496+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:39:32.517+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.101 seconds
+[2025-03-10T15:40:02.590+0000] {processor.py:186} INFO - Started process (PID=3082) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:40:02.591+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:40:02.593+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:40:02.593+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:40:02.612+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:40:02.634+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:40:02.633+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:40:02.649+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:40:02.649+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:40:02.667+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.085 seconds
+[2025-03-10T15:40:33.015+0000] {processor.py:186} INFO - Started process (PID=3161) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:40:33.018+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:40:33.023+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:40:33.023+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:40:33.051+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:40:33.105+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:40:33.104+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:40:33.141+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:40:33.141+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:40:33.182+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.180 seconds
+[2025-03-10T15:41:03.741+0000] {processor.py:186} INFO - Started process (PID=3239) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:41:03.743+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:41:03.749+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:41:03.748+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:41:03.778+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:41:03.809+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:41:03.808+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:41:03.829+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:41:03.828+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:41:03.856+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.130 seconds
+[2025-03-10T15:41:34.218+0000] {processor.py:186} INFO - Started process (PID=3318) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:41:34.219+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:41:34.223+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:41:34.223+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:41:34.251+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:41:34.279+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:41:34.279+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:41:34.302+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:41:34.301+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:41:34.331+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.122 seconds
+[2025-03-10T15:42:05.024+0000] {processor.py:186} INFO - Started process (PID=3396) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:42:05.027+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:42:05.030+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:42:05.030+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:42:05.060+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:42:05.089+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:42:05.089+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:42:05.112+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:42:05.112+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:42:05.141+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.126 seconds
+[2025-03-10T15:42:35.343+0000] {processor.py:186} INFO - Started process (PID=3474) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:42:35.347+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:42:35.351+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:42:35.350+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:42:35.386+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:42:35.416+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:42:35.416+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:42:35.438+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:42:35.438+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:42:35.460+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.128 seconds
+[2025-03-10T15:43:05.675+0000] {processor.py:186} INFO - Started process (PID=3552) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:43:05.677+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:43:05.679+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:43:05.679+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:43:05.696+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:43:05.717+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:43:05.717+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:43:05.730+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:43:05.730+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:43:05.749+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.079 seconds
+[2025-03-10T15:43:36.316+0000] {processor.py:186} INFO - Started process (PID=3630) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:43:36.317+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:43:36.320+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:43:36.319+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:43:36.336+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:43:36.351+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:43:36.351+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:43:36.365+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:43:36.364+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:43:36.383+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.073 seconds
+[2025-03-10T15:44:06.679+0000] {processor.py:186} INFO - Started process (PID=3708) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:44:06.682+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:44:06.688+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:44:06.688+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:44:06.719+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:44:06.749+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:44:06.748+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:44:06.763+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:44:06.763+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:44:06.790+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.124 seconds
+[2025-03-10T15:44:37.685+0000] {processor.py:186} INFO - Started process (PID=3786) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:44:37.687+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:44:37.691+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:44:37.690+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:44:37.717+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:44:37.738+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:44:37.738+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:44:37.751+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:44:37.751+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:44:37.776+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.101 seconds
+[2025-03-10T15:45:07.999+0000] {processor.py:186} INFO - Started process (PID=3864) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:45:08.000+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:45:08.002+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:45:08.002+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:45:08.017+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:45:08.036+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:45:08.036+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:45:08.051+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:45:08.051+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:45:08.072+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.081 seconds
+[2025-03-10T15:45:39.064+0000] {processor.py:186} INFO - Started process (PID=3942) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:45:39.068+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:45:39.072+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:45:39.071+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:45:39.097+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:45:39.145+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:45:39.142+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:45:39.429+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:45:39.428+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:45:39.527+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.471 seconds
+[2025-03-10T15:46:09.670+0000] {processor.py:186} INFO - Started process (PID=4019) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:46:09.672+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:46:09.675+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:46:09.675+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:46:09.688+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:46:09.711+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:46:09.710+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:46:09.727+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:46:09.727+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:46:09.749+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.085 seconds
+[2025-03-10T15:46:39.920+0000] {processor.py:186} INFO - Started process (PID=4098) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:46:39.922+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:46:39.925+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:46:39.924+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:46:39.957+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:46:39.978+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:46:39.978+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:46:39.992+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:46:39.992+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:46:40.012+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.098 seconds
+[2025-03-10T15:47:10.141+0000] {processor.py:186} INFO - Started process (PID=4176) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:47:10.142+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:47:10.145+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:47:10.145+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:47:10.165+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:47:10.187+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:47:10.187+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:47:10.204+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:47:10.203+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:47:10.230+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.095 seconds
+[2025-03-10T15:47:40.442+0000] {processor.py:186} INFO - Started process (PID=4254) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:47:40.443+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:47:40.446+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:47:40.445+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:47:40.483+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:47:40.512+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:47:40.511+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:47:40.528+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:47:40.527+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:47:40.550+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.118 seconds
+[2025-03-10T15:48:11.055+0000] {processor.py:186} INFO - Started process (PID=4332) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:48:11.056+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:48:11.059+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:48:11.059+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:48:11.075+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:48:11.094+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:48:11.094+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:48:11.116+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:48:11.116+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:48:11.138+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.088 seconds
+[2025-03-10T15:48:41.270+0000] {processor.py:186} INFO - Started process (PID=4410) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:48:41.272+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:48:41.274+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:48:41.274+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:48:41.291+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:48:41.310+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:48:41.310+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:48:41.325+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:48:41.325+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:48:41.348+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.086 seconds
+[2025-03-10T15:49:11.536+0000] {processor.py:186} INFO - Started process (PID=4489) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:49:11.538+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:49:11.543+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:49:11.542+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:49:11.558+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:49:11.578+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:49:11.577+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:49:11.592+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:49:11.592+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:49:11.614+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.084 seconds
+[2025-03-10T15:49:41.752+0000] {processor.py:186} INFO - Started process (PID=4567) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:49:41.753+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:49:41.756+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:49:41.756+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:49:41.773+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:49:41.790+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:49:41.790+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:49:41.803+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:49:41.803+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:49:41.820+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.074 seconds
+[2025-03-10T15:50:12.091+0000] {processor.py:186} INFO - Started process (PID=4645) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:50:12.092+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:50:12.094+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:50:12.094+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:50:12.112+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:50:12.133+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:50:12.133+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:50:12.148+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:50:12.148+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:50:12.171+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.087 seconds
+[2025-03-10T15:50:42.288+0000] {processor.py:186} INFO - Started process (PID=4723) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:50:42.289+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:50:42.292+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:50:42.291+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:50:42.311+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:50:42.331+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:50:42.330+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:50:42.345+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:50:42.345+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:50:42.365+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.083 seconds
+[2025-03-10T15:51:13.149+0000] {processor.py:186} INFO - Started process (PID=4799) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:51:13.150+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:51:13.152+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:51:13.152+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:51:13.168+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:51:13.186+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:51:13.185+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:51:13.200+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:51:13.200+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:51:13.221+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.077 seconds
+[2025-03-10T15:51:43.484+0000] {processor.py:186} INFO - Started process (PID=4877) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:51:43.485+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:51:43.487+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:51:43.487+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:51:43.509+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:51:43.533+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:51:43.532+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:51:43.551+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:51:43.551+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:51:43.576+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.099 seconds
+[2025-03-10T15:52:13.808+0000] {processor.py:186} INFO - Started process (PID=4961) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:52:13.810+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:52:13.813+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:52:13.812+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:52:13.826+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:52:13.843+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:52:13.843+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:52:13.856+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:52:13.856+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:52:13.875+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.071 seconds
+[2025-03-10T15:52:44.508+0000] {processor.py:186} INFO - Started process (PID=5039) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:52:44.510+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:52:44.513+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:52:44.512+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:52:44.533+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:52:44.554+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:52:44.553+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:52:44.569+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:52:44.569+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:52:44.593+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.093 seconds
+[2025-03-10T15:53:14.780+0000] {processor.py:186} INFO - Started process (PID=5117) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:53:14.783+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:53:14.785+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:53:14.785+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:53:14.805+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:53:14.826+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:53:14.825+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:53:14.842+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:53:14.841+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:53:14.860+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.086 seconds
+[2025-03-10T15:53:45.030+0000] {processor.py:186} INFO - Started process (PID=5195) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:53:45.032+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:53:45.037+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:53:45.036+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:53:45.060+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:53:45.077+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:53:45.077+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:53:45.094+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:53:45.094+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:53:45.112+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.090 seconds
+[2025-03-10T15:54:15.891+0000] {processor.py:186} INFO - Started process (PID=5273) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:54:15.892+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:54:15.895+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:54:15.895+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:54:15.915+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:54:15.934+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:54:15.933+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:54:15.946+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:54:15.946+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:54:15.968+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.083 seconds
+[2025-03-10T15:54:46.949+0000] {processor.py:186} INFO - Started process (PID=5351) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:54:46.952+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:54:46.954+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:54:46.954+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:54:46.974+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:54:46.991+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:54:46.991+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:54:47.003+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:54:47.003+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:54:47.026+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.082 seconds
+[2025-03-10T15:55:17.767+0000] {processor.py:186} INFO - Started process (PID=5430) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:55:17.769+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:55:17.778+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:55:17.775+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:55:17.814+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:55:17.837+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:55:17.836+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:55:17.857+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:55:17.857+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:55:17.882+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.121 seconds
+[2025-03-10T15:55:48.406+0000] {processor.py:186} INFO - Started process (PID=5509) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:55:48.407+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:55:48.410+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:55:48.410+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:55:48.428+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:55:48.443+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:55:48.443+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:55:48.455+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:55:48.455+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:55:48.470+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.071 seconds
+[2025-03-10T15:56:18.547+0000] {processor.py:186} INFO - Started process (PID=5588) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:56:18.548+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:56:18.552+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:56:18.551+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:56:18.566+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:56:18.584+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:56:18.583+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:56:18.597+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:56:18.597+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:56:18.615+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.072 seconds
+[2025-03-10T15:56:49.718+0000] {processor.py:186} INFO - Started process (PID=5666) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:56:49.719+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:56:49.721+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:56:49.721+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:56:49.735+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:56:49.752+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:56:49.751+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:56:49.763+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:56:49.763+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:56:49.781+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.069 seconds
+[2025-03-10T15:57:19.849+0000] {processor.py:186} INFO - Started process (PID=5733) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:57:19.850+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:57:19.852+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:57:19.851+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:57:19.865+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:57:19.884+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:57:19.884+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:57:19.899+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:57:19.899+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:57:19.920+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.078 seconds
+[2025-03-10T15:57:50.575+0000] {processor.py:186} INFO - Started process (PID=5812) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:57:50.576+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:57:50.578+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:57:50.578+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:57:50.597+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:57:50.614+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:57:50.614+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:57:50.631+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:57:50.630+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:57:50.652+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.086 seconds
+[2025-03-10T15:58:20.909+0000] {processor.py:186} INFO - Started process (PID=5891) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:58:20.916+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:58:20.919+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:58:20.918+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:58:20.950+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:58:20.972+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:58:20.972+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:58:20.993+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:58:20.993+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:58:21.014+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.112 seconds
+[2025-03-10T15:58:51.325+0000] {processor.py:186} INFO - Started process (PID=5970) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:58:51.328+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:58:51.331+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:58:51.331+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:58:51.360+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:58:51.390+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:58:51.389+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:58:51.407+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:58:51.407+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:58:51.431+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.120 seconds
+[2025-03-10T15:59:21.769+0000] {processor.py:186} INFO - Started process (PID=6049) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:59:21.770+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:59:21.773+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:59:21.772+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:59:21.791+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:59:21.810+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:59:21.809+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:59:21.823+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:59:21.822+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:59:21.845+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.083 seconds
+[2025-03-10T15:59:52.140+0000] {processor.py:186} INFO - Started process (PID=6128) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:59:52.142+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T15:59:52.145+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:59:52.144+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:59:52.166+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T15:59:52.194+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:59:52.194+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T15:59:52.213+0000] {logging_mixin.py:190} INFO - [2025-03-10T15:59:52.213+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T15:59:52.237+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.105 seconds
+[2025-03-10T16:00:22.476+0000] {processor.py:186} INFO - Started process (PID=6207) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:00:22.477+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:00:22.480+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:00:22.480+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:00:22.496+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:00:22.516+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:00:22.516+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:00:22.529+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:00:22.528+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:00:22.549+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.079 seconds
+[2025-03-10T16:00:52.616+0000] {processor.py:186} INFO - Started process (PID=6288) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:00:52.617+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:00:52.619+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:00:52.619+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:00:52.637+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:00:52.657+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:00:52.657+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:00:52.673+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:00:52.673+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:00:52.697+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.086 seconds
+[2025-03-10T16:01:22.895+0000] {processor.py:186} INFO - Started process (PID=6367) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:01:22.897+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:01:22.899+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:01:22.899+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:01:22.923+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:01:22.950+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:01:22.949+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:01:22.972+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:01:22.971+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:01:22.993+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.110 seconds
+[2025-03-10T16:01:53.606+0000] {processor.py:186} INFO - Started process (PID=6445) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:01:53.608+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:01:53.610+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:01:53.610+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:01:53.629+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:01:53.649+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:01:53.649+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:01:53.661+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:01:53.661+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:01:53.686+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.085 seconds
+[2025-03-10T16:02:24.112+0000] {processor.py:186} INFO - Started process (PID=6525) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:02:24.113+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:02:24.116+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:02:24.116+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:02:24.141+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:02:24.163+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:02:24.163+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:02:24.177+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:02:24.177+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:02:24.204+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.097 seconds
+[2025-03-10T16:02:54.891+0000] {processor.py:186} INFO - Started process (PID=6604) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:02:54.894+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:02:54.899+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:02:54.898+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:02:54.942+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:02:54.972+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:02:54.971+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:02:54.993+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:02:54.993+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:02:55.024+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.138 seconds
+[2025-03-10T16:03:26.090+0000] {processor.py:186} INFO - Started process (PID=6683) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:03:26.091+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:03:26.095+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:03:26.094+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:03:26.117+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:03:26.137+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:03:26.137+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:03:26.150+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:03:26.150+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:03:26.169+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.091 seconds
+[2025-03-10T16:03:56.292+0000] {processor.py:186} INFO - Started process (PID=6763) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:03:56.293+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:03:56.296+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:03:56.296+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:03:56.317+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:03:56.349+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:03:56.348+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:03:56.384+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:03:56.383+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:03:56.773+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.487 seconds
+[2025-03-10T16:04:27.524+0000] {processor.py:186} INFO - Started process (PID=6842) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:04:27.526+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:04:27.529+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:04:27.529+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:04:27.551+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:04:27.568+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:04:27.568+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:04:27.579+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:04:27.579+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:04:27.609+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.090 seconds
+[2025-03-10T16:04:58.470+0000] {processor.py:186} INFO - Started process (PID=6921) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:04:58.471+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:04:58.474+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:04:58.473+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:04:58.492+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:04:58.515+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:04:58.515+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:04:58.530+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:04:58.529+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:04:58.548+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.084 seconds
+[2025-03-10T16:05:29.295+0000] {processor.py:186} INFO - Started process (PID=7000) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:05:29.296+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:05:29.299+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:05:29.299+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:05:29.316+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:05:29.333+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:05:29.333+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:05:29.346+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:05:29.346+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:05:29.367+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.079 seconds
+[2025-03-10T16:05:59.460+0000] {processor.py:186} INFO - Started process (PID=7079) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:05:59.461+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:05:59.463+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:05:59.463+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:05:59.481+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:05:59.498+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:05:59.498+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:05:59.515+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:05:59.514+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:05:59.539+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.085 seconds
+[2025-03-10T16:06:29.889+0000] {processor.py:186} INFO - Started process (PID=7158) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:06:29.890+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:06:29.892+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:06:29.892+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:06:29.917+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:06:29.939+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:06:29.939+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:06:29.953+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:06:29.952+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:06:29.972+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.089 seconds
+[2025-03-10T16:07:00.349+0000] {processor.py:186} INFO - Started process (PID=7237) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:07:00.352+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:07:00.356+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:07:00.355+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:07:00.373+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:07:00.397+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:07:00.396+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:07:00.418+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:07:00.417+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:07:00.438+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.095 seconds
+[2025-03-10T16:07:30.771+0000] {processor.py:186} INFO - Started process (PID=7316) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:07:30.773+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:07:30.777+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:07:30.776+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:07:30.801+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:07:30.824+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:07:30.823+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:07:30.837+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:07:30.837+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:07:30.861+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.099 seconds
+[2025-03-10T16:08:01.640+0000] {processor.py:186} INFO - Started process (PID=7395) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:08:01.641+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:08:01.644+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:08:01.643+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:08:01.666+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:08:01.688+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:08:01.688+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:08:01.700+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:08:01.700+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:08:01.719+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.085 seconds
+[2025-03-10T16:08:32.135+0000] {processor.py:186} INFO - Started process (PID=7474) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:08:32.144+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:08:32.147+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:08:32.147+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:08:32.160+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:08:32.178+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:08:32.178+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:08:32.193+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:08:32.193+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:08:32.220+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.095 seconds
+[2025-03-10T16:09:02.361+0000] {processor.py:186} INFO - Started process (PID=7553) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:09:02.363+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:09:02.368+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:09:02.368+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:09:02.390+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:09:02.420+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:09:02.420+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:09:02.444+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:09:02.444+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:09:02.468+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.118 seconds
+[2025-03-10T16:09:32.665+0000] {processor.py:186} INFO - Started process (PID=7632) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:09:32.667+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:09:32.669+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:09:32.668+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:09:32.682+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:09:32.698+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:09:32.698+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:09:32.711+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:09:32.711+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:09:32.735+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.074 seconds
+[2025-03-10T16:10:03.055+0000] {processor.py:186} INFO - Started process (PID=7711) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:10:03.056+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:10:03.060+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:10:03.059+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:10:03.082+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:10:03.106+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:10:03.106+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:10:03.124+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:10:03.124+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:10:03.151+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.104 seconds
+[2025-03-10T16:10:33.264+0000] {processor.py:186} INFO - Started process (PID=7790) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:10:33.265+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:10:33.268+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:10:33.267+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:10:33.284+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:10:33.303+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:10:33.303+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:10:33.316+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:10:33.316+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:10:33.335+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.076 seconds
+[2025-03-10T16:11:03.748+0000] {processor.py:186} INFO - Started process (PID=7867) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:11:03.749+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:11:03.751+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:11:03.751+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:11:03.765+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:11:03.781+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:11:03.781+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:11:03.794+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:11:03.794+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:11:03.811+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.068 seconds
+[2025-03-10T16:11:34.708+0000] {processor.py:186} INFO - Started process (PID=7946) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:11:34.710+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:11:34.714+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:11:34.713+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:11:34.732+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:11:34.750+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:11:34.750+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:11:34.763+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:11:34.763+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:11:34.784+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.083 seconds
+[2025-03-10T16:12:05.070+0000] {processor.py:186} INFO - Started process (PID=8025) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:12:05.072+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:12:05.076+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:12:05.075+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:12:05.099+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:12:05.124+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:12:05.123+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:12:05.142+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:12:05.142+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:12:05.172+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.116 seconds
+[2025-03-10T16:12:35.687+0000] {processor.py:186} INFO - Started process (PID=8103) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:12:35.689+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:12:35.693+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:12:35.693+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:12:35.715+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:12:35.737+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:12:35.737+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:12:35.752+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:12:35.752+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:12:35.778+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.099 seconds
+[2025-03-10T16:13:06.184+0000] {processor.py:186} INFO - Started process (PID=8182) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:13:06.186+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:13:06.189+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:13:06.188+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:13:06.226+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:13:06.250+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:13:06.250+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:13:06.276+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:13:06.275+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:13:06.308+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.136 seconds
+[2025-03-10T16:13:36.690+0000] {processor.py:186} INFO - Started process (PID=8261) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:13:36.697+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:13:36.701+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:13:36.700+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:13:36.725+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:13:36.756+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:13:36.755+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:13:36.773+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:13:36.773+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:13:36.665+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.112 seconds
+[2025-03-10T16:14:07.620+0000] {processor.py:186} INFO - Started process (PID=8340) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:14:07.621+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:14:07.624+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:14:07.623+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:14:07.640+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:14:07.659+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:14:07.659+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:14:07.674+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:14:07.674+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:14:07.698+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.086 seconds
+[2025-03-10T16:14:37.809+0000] {processor.py:186} INFO - Started process (PID=8419) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:14:37.810+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:14:37.813+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:14:37.813+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:14:37.833+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:14:37.850+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:14:37.850+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:14:37.862+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:14:37.862+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:14:37.883+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.078 seconds
+[2025-03-10T16:15:08.236+0000] {processor.py:186} INFO - Started process (PID=8498) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:15:08.237+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:15:08.240+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:15:08.240+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:15:08.259+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:15:08.282+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:15:08.282+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:15:08.300+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:15:08.300+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:15:08.329+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.098 seconds
+[2025-03-10T16:15:38.955+0000] {processor.py:186} INFO - Started process (PID=8577) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:15:38.967+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:15:38.994+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:15:38.991+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:15:39.076+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:15:39.186+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:15:39.186+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:15:39.225+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:15:39.225+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:15:39.239+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.349 seconds
+[2025-03-10T16:16:09.824+0000] {processor.py:186} INFO - Started process (PID=8656) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:16:09.825+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:16:09.827+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:16:09.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:16:09.843+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:16:09.860+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:16:09.859+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:16:09.878+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:16:09.877+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:16:09.899+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.080 seconds
+[2025-03-10T16:16:40.113+0000] {processor.py:186} INFO - Started process (PID=8735) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:16:40.114+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:16:40.117+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:16:40.116+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:16:40.136+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:16:40.159+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:16:40.159+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:16:40.178+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:16:40.178+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:16:40.205+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.101 seconds
+[2025-03-10T16:17:10.349+0000] {processor.py:186} INFO - Started process (PID=8815) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:17:10.351+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:17:10.353+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:17:10.353+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:17:10.388+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:17:10.449+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:17:10.448+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:17:10.499+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:17:10.498+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:17:10.527+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.186 seconds
+[2025-03-10T16:17:40.781+0000] {processor.py:186} INFO - Started process (PID=8900) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:17:40.782+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:17:40.785+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:17:40.785+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:17:40.803+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:17:40.822+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:17:40.821+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:17:40.835+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:17:40.835+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:17:40.855+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.081 seconds
+[2025-03-10T16:18:11.011+0000] {processor.py:186} INFO - Started process (PID=8979) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:18:11.013+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:18:11.016+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:18:11.016+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:18:11.034+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:18:11.051+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:18:11.051+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:18:11.063+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:18:11.063+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:18:11.080+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.074 seconds
+[2025-03-10T16:18:41.499+0000] {processor.py:186} INFO - Started process (PID=9058) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:18:41.500+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:18:41.502+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:18:41.502+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:18:41.519+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:18:41.537+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:18:41.537+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:18:41.550+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:18:41.549+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:18:41.571+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.077 seconds
+[2025-03-10T16:19:11.835+0000] {processor.py:186} INFO - Started process (PID=9136) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:19:11.837+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:19:11.840+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:19:11.840+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:19:11.859+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:19:11.881+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:19:11.880+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:19:11.896+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:19:11.895+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:19:11.918+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.088 seconds
+[2025-03-10T16:19:47.833+0000] {processor.py:186} INFO - Started process (PID=9207) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:19:47.835+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:19:47.839+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:19:47.838+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:19:47.871+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:19:49.490+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:19:49.489+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:19:49.511+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:19:49.511+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:19:49.537+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 1.712 seconds
+[2025-03-10T16:20:52.612+0000] {processor.py:186} INFO - Started process (PID=57) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:20:52.614+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:20:52.617+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:20:52.617+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:20:52.635+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:20:52.665+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:20:52.665+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:20:52.680+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:20:52.679+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:20:52.706+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.098 seconds
+[2025-03-10T16:21:23.450+0000] {processor.py:186} INFO - Started process (PID=136) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:21:23.451+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:21:23.454+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:21:23.454+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:21:23.472+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:21:23.493+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:21:23.493+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:21:23.507+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:21:23.507+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:21:23.528+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.084 seconds
+[2025-03-10T16:21:53.771+0000] {processor.py:186} INFO - Started process (PID=214) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:21:53.773+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:21:53.775+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:21:53.775+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:21:53.791+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:21:53.819+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:21:53.819+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:21:53.834+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:21:53.834+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:21:53.853+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.087 seconds
+[2025-03-10T16:22:24.173+0000] {processor.py:186} INFO - Started process (PID=299) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:22:24.175+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:22:24.177+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:22:24.177+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:22:24.193+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:22:24.212+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:22:24.212+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:22:24.226+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:22:24.225+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:22:24.246+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.079 seconds
+[2025-03-10T16:22:54.904+0000] {processor.py:186} INFO - Started process (PID=378) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:22:54.905+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:22:54.908+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:22:54.908+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:22:54.928+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:22:54.947+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:22:54.947+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:22:54.966+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:22:54.965+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:22:54.986+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.088 seconds
+[2025-03-10T16:23:25.563+0000] {processor.py:186} INFO - Started process (PID=457) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:23:25.564+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:23:25.567+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:23:25.567+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:23:25.590+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:23:25.618+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:23:25.618+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:23:25.638+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:23:25.637+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:23:25.661+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.104 seconds
+[2025-03-10T16:23:56.587+0000] {processor.py:186} INFO - Started process (PID=536) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:23:56.588+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:23:56.591+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:23:56.590+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:23:56.607+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:23:56.627+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:23:56.626+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:23:56.646+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:23:56.645+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:23:56.665+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.083 seconds
+[2025-03-10T16:24:27.039+0000] {processor.py:186} INFO - Started process (PID=615) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:24:27.040+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:24:27.043+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:24:27.042+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:24:27.058+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:24:27.078+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:24:27.077+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:24:27.094+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:24:27.093+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:24:27.114+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.081 seconds
+[2025-03-10T16:24:57.599+0000] {processor.py:186} INFO - Started process (PID=694) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:24:57.600+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:24:57.603+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:24:57.602+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:24:57.625+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:24:57.650+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:24:57.650+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:24:57.665+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:24:57.665+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:24:57.693+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.100 seconds
+[2025-03-10T16:25:28.311+0000] {processor.py:186} INFO - Started process (PID=773) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:25:28.312+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:25:28.315+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:25:28.315+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:25:28.336+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:25:28.359+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:25:28.359+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:25:28.374+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:25:28.373+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:25:28.395+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.090 seconds
+[2025-03-10T16:25:59.284+0000] {processor.py:186} INFO - Started process (PID=852) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:25:59.285+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:25:59.288+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:25:59.287+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:25:59.304+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:25:59.323+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:25:59.322+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:25:59.336+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:25:59.336+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:25:59.357+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.079 seconds
+[2025-03-10T16:26:29.917+0000] {processor.py:186} INFO - Started process (PID=931) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:26:29.919+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:26:29.922+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:26:29.922+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:26:29.941+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:26:29.965+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:26:29.965+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:26:29.982+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:26:29.981+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:26:30.004+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.092 seconds
+[2025-03-10T16:27:01.311+0000] {processor.py:186} INFO - Started process (PID=1010) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:27:01.313+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:27:01.318+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:27:01.317+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:27:01.349+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:27:01.377+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:27:01.377+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:27:01.392+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:27:01.392+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:27:01.416+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.116 seconds
+[2025-03-10T16:27:32.710+0000] {processor.py:186} INFO - Started process (PID=1089) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:27:32.712+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:27:32.714+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:27:32.714+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:27:32.728+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:27:32.745+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:27:32.744+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:27:32.756+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:27:32.756+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:27:32.773+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.070 seconds
+[2025-03-10T16:28:03.650+0000] {processor.py:186} INFO - Started process (PID=1168) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:28:03.652+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:28:03.656+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:28:03.656+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:28:03.676+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:28:03.698+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:28:03.698+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:28:03.712+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:28:03.712+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:28:03.734+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.091 seconds
+[2025-03-10T16:28:35.572+0000] {processor.py:186} INFO - Started process (PID=1247) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:28:35.573+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:28:35.576+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:28:35.575+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:28:35.596+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:28:35.617+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:28:35.617+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:28:35.632+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:28:35.632+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:28:35.655+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.090 seconds
+[2025-03-10T16:29:06.183+0000] {processor.py:186} INFO - Started process (PID=1326) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:29:06.184+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:29:06.187+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:29:06.186+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:29:06.205+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:29:06.223+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:29:06.223+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:29:06.236+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:29:06.235+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:29:06.254+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.076 seconds
+[2025-03-10T16:29:37.409+0000] {processor.py:186} INFO - Started process (PID=1406) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:29:37.411+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:29:37.417+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:29:37.415+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:29:37.446+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:29:37.473+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:29:37.473+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:29:37.490+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:29:37.489+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:29:37.511+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.110 seconds
+[2025-03-10T16:30:08.377+0000] {processor.py:186} INFO - Started process (PID=1485) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:30:08.379+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:30:08.383+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:30:08.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:30:08.432+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:30:08.476+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:30:08.475+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:30:08.495+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:30:08.494+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:30:08.519+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.149 seconds
+[2025-03-10T16:30:39.020+0000] {processor.py:186} INFO - Started process (PID=1564) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:30:39.022+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:30:39.026+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:30:39.025+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:30:39.048+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:30:39.071+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:30:39.071+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:30:39.087+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:30:39.087+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:30:39.111+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.097 seconds
+[2025-03-10T16:31:09.302+0000] {processor.py:186} INFO - Started process (PID=1643) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:31:09.303+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:31:09.305+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:31:09.305+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:31:09.323+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:31:09.339+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:31:09.339+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:31:09.353+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:31:09.352+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:31:09.373+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.079 seconds
+[2025-03-10T16:31:39.916+0000] {processor.py:186} INFO - Started process (PID=1722) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:31:39.919+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:31:39.922+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:31:39.921+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:31:39.942+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:31:39.970+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:31:39.969+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:31:39.991+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:31:39.991+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:31:40.014+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.113 seconds
+[2025-03-10T16:32:10.140+0000] {processor.py:186} INFO - Started process (PID=1799) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:32:10.142+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:32:10.144+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:32:10.143+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:32:10.162+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:32:10.200+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:32:10.199+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:32:10.223+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:32:10.222+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:32:10.252+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.119 seconds
+[2025-03-10T16:32:40.365+0000] {processor.py:186} INFO - Started process (PID=1868) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:32:40.367+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:32:40.369+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:32:40.368+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:32:40.386+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:32:40.404+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:32:40.404+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:32:40.417+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:32:40.417+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:32:40.439+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.079 seconds
+[2025-03-10T16:33:11.129+0000] {processor.py:186} INFO - Started process (PID=1937) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:33:11.131+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:33:11.132+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:33:11.132+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:33:11.152+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:33:11.175+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:33:11.175+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:33:11.192+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:33:11.191+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:33:11.215+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.092 seconds
+[2025-03-10T16:33:42.103+0000] {processor.py:186} INFO - Started process (PID=2004) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:33:42.105+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:33:42.107+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:33:42.106+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:33:42.131+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:33:42.164+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:33:42.164+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:33:42.183+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:33:42.182+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:33:42.208+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.113 seconds
+[2025-03-10T16:34:12.719+0000] {processor.py:186} INFO - Started process (PID=2080) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:34:12.720+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:34:12.721+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:34:12.721+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:34:12.736+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:34:12.753+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:34:12.753+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:34:12.773+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:34:12.773+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:34:12.796+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.082 seconds
+[2025-03-10T16:34:44.373+0000] {processor.py:186} INFO - Started process (PID=2156) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:34:44.380+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:34:44.383+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:34:44.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:34:44.418+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:34:44.450+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:34:44.449+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:34:44.468+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:34:44.468+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:34:44.492+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.150 seconds
+[2025-03-10T16:35:14.814+0000] {processor.py:186} INFO - Started process (PID=2229) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:35:14.815+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:35:14.817+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:35:14.817+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:35:14.831+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:35:14.848+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:35:14.848+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:35:14.864+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:35:14.864+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:35:14.882+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.073 seconds
+[2025-03-10T16:35:44.991+0000] {processor.py:186} INFO - Started process (PID=2302) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:35:44.992+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:35:44.994+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:35:44.993+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:35:45.022+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:35:45.048+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:35:45.048+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:35:45.063+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:35:45.063+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:35:45.080+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.099 seconds
+[2025-03-10T16:36:15.822+0000] {processor.py:186} INFO - Started process (PID=2379) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:36:15.824+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:36:15.825+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:36:15.825+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:36:15.841+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:36:15.862+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:36:15.862+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:36:15.876+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:36:15.875+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:36:15.895+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.080 seconds
+[2025-03-10T16:36:46.579+0000] {processor.py:186} INFO - Started process (PID=2457) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:36:46.581+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:36:46.582+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:36:46.581+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:36:46.600+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:36:46.622+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:36:46.621+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:36:46.640+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:36:46.640+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:36:46.659+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.087 seconds
+[2025-03-10T16:37:16.922+0000] {processor.py:186} INFO - Started process (PID=2535) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:37:16.923+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:37:16.924+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:37:16.924+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:37:16.941+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:37:16.957+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:37:16.957+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:37:16.972+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:37:16.972+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:37:16.994+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.076 seconds
+[2025-03-10T16:37:47.559+0000] {processor.py:186} INFO - Started process (PID=2613) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:37:47.562+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:37:47.564+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:37:47.564+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:37:47.590+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:37:47.609+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:37:47.608+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:37:47.623+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:37:47.623+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:37:47.642+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.094 seconds
+[2025-03-10T16:38:17.899+0000] {processor.py:186} INFO - Started process (PID=2691) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:38:17.900+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:38:17.902+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:38:17.902+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:38:17.924+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:38:17.943+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:38:17.943+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:38:17.958+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:38:17.958+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:38:17.977+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.087 seconds
+[2025-03-10T16:38:48.513+0000] {processor.py:186} INFO - Started process (PID=2769) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:38:48.515+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:38:48.516+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:38:48.516+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:38:48.531+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:38:48.551+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:38:48.551+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:38:48.575+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:38:48.575+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:38:48.596+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.089 seconds
+[2025-03-10T16:39:19.105+0000] {processor.py:186} INFO - Started process (PID=2847) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:39:19.109+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:39:19.114+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:39:19.113+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:39:19.152+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:39:19.226+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:39:19.225+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:39:19.279+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:39:19.278+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:39:19.324+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.235 seconds
+[2025-03-10T16:39:49.666+0000] {processor.py:186} INFO - Started process (PID=2925) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:39:49.668+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:39:49.671+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:39:49.670+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:39:49.706+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:39:49.741+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:39:49.741+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:39:49.773+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:39:49.772+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:39:50.203+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.551 seconds
+[2025-03-10T16:40:20.923+0000] {processor.py:186} INFO - Started process (PID=3004) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:40:20.925+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:40:20.929+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:40:20.928+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:40:20.971+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:40:21.018+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:40:21.017+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:40:21.057+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:40:21.056+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:40:21.101+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.191 seconds
+[2025-03-10T16:40:51.778+0000] {processor.py:186} INFO - Started process (PID=3082) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:40:51.780+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:40:51.784+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:40:51.783+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:40:51.810+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:40:51.865+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:40:51.865+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:40:51.894+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:40:51.893+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:40:51.929+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.161 seconds
+[2025-03-10T16:41:24.616+0000] {processor.py:186} INFO - Started process (PID=3166) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:41:24.619+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:41:24.623+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:41:24.622+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:41:24.663+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:41:24.707+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:41:24.706+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:41:24.764+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:41:24.763+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:41:24.824+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.221 seconds
+[2025-03-10T16:41:55.702+0000] {processor.py:186} INFO - Started process (PID=3243) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:41:55.728+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:41:55.759+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:41:55.759+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:41:55.801+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:41:55.852+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:41:55.851+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:41:55.888+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:41:55.887+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:41:56.009+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.320 seconds
+[2025-03-10T16:42:26.542+0000] {processor.py:186} INFO - Started process (PID=3321) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:42:26.544+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:42:26.546+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:42:26.546+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:42:26.576+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:42:26.625+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:42:26.624+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:42:26.660+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:42:26.659+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:42:26.721+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.193 seconds
+[2025-03-10T16:42:57.666+0000] {processor.py:186} INFO - Started process (PID=3399) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:42:57.668+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:42:57.673+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:42:57.672+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:42:57.712+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:42:57.753+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:42:57.752+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:42:57.792+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:42:57.792+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:42:57.834+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.188 seconds
+[2025-03-10T16:43:28.126+0000] {processor.py:186} INFO - Started process (PID=3471) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:43:28.128+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:43:28.131+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:43:28.130+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:43:28.179+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:43:28.218+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:43:28.217+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:43:28.245+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:43:28.245+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:43:28.282+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.165 seconds
+[2025-03-10T16:43:59.088+0000] {processor.py:186} INFO - Started process (PID=3549) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:43:59.091+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:43:59.094+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:43:59.094+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:43:59.175+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:43:59.231+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:43:59.231+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:43:59.260+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:43:59.259+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:43:59.295+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.224 seconds
+[2025-03-10T16:44:29.483+0000] {processor.py:186} INFO - Started process (PID=3627) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:44:29.485+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:44:29.489+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:44:29.488+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:44:29.516+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:44:29.551+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:44:29.550+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:44:29.583+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:44:29.582+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:44:29.634+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.166 seconds
+[2025-03-10T16:44:59.755+0000] {processor.py:186} INFO - Started process (PID=3703) to work on /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:44:59.757+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vaccinationsfm.py for tasks to queue
+[2025-03-10T16:44:59.761+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:44:59.760+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:44:59.790+0000] {processor.py:925} INFO - DAG(s) 'vaccination_data_transform_dag' retrieved from /opt/airflow/dags/vaccinationsfm.py
+[2025-03-10T16:44:59.844+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:44:59.843+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-03-10T16:44:59.878+0000] {logging_mixin.py:190} INFO - [2025-03-10T16:44:59.878+0000] {dag.py:4180} INFO - Setting next_dagrun for vaccination_data_transform_dag to None, run_after=None
+[2025-03-10T16:44:59.945+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vaccinationsfm.py took 0.203 seconds

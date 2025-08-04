@@ -1,0 +1,98 @@
+[2025-04-26T05:49:16.375+0000] {processor.py:186} INFO - Started process (PID=106) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:49:16.377+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:49:16.383+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:16.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:49:16.433+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:49:16.674+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:16.673+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:49:16.722+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:16.721+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:49:16.773+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.411 seconds
+[2025-04-26T05:49:47.228+0000] {processor.py:186} INFO - Started process (PID=176) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:49:47.232+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:49:47.236+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:47.236+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:49:47.272+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:49:47.322+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:47.322+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:49:47.405+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:47.404+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:49:47.479+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.264 seconds
+[2025-04-26T05:50:20.367+0000] {processor.py:186} INFO - Started process (PID=247) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:50:20.369+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:50:20.376+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:20.375+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:50:20.438+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:50:20.513+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:20.513+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:50:20.575+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:20.574+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:50:20.632+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.279 seconds
+[2025-04-26T05:50:51.498+0000] {processor.py:186} INFO - Started process (PID=319) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:50:51.500+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:50:51.505+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:51.504+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:50:51.545+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:50:51.599+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:51.598+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:50:51.653+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:51.653+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:50:51.695+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.205 seconds
+[2025-04-26T05:51:22.050+0000] {processor.py:186} INFO - Started process (PID=389) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:51:22.052+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:51:22.057+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:22.056+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:51:22.091+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:51:22.148+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:22.148+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:51:22.197+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:22.196+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:51:22.236+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.198 seconds
+[2025-04-26T05:51:54.296+0000] {processor.py:186} INFO - Started process (PID=461) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:51:54.298+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:51:54.304+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:54.303+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:51:54.356+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:51:54.430+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:54.430+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:51:54.483+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:54.483+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:51:54.519+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.238 seconds
+[2025-04-26T05:52:25.886+0000] {processor.py:186} INFO - Started process (PID=532) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:52:25.888+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:52:25.895+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:25.894+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:52:25.934+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:52:26.014+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:26.013+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:52:26.095+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:26.094+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:52:26.146+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.273 seconds
+[2025-04-26T05:52:56.993+0000] {processor.py:186} INFO - Started process (PID=603) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:52:56.995+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:52:56.999+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:56.998+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:52:57.030+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:52:57.106+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:57.105+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:52:57.166+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:57.165+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:52:57.224+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.241 seconds
+[2025-04-26T05:53:29.878+0000] {processor.py:186} INFO - Started process (PID=674) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:53:29.879+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:53:29.884+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:29.883+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:53:29.923+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:53:29.971+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:29.970+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:53:30.019+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:30.019+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:53:30.057+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.187 seconds
+[2025-04-26T05:54:04.735+0000] {processor.py:186} INFO - Started process (PID=745) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:54:04.737+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:54:04.749+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:04.746+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:54:04.788+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:54:04.849+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:04.849+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:54:04.900+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:04.899+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:54:04.938+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.220 seconds
+[2025-04-26T05:54:39.922+0000] {processor.py:186} INFO - Started process (PID=817) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:54:39.925+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:54:39.931+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:39.930+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:54:39.968+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:54:40.091+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:40.089+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:54:40.174+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:40.174+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:54:40.218+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.309 seconds
+[2025-04-26T05:55:11.760+0000] {processor.py:186} INFO - Started process (PID=888) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:55:11.763+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:55:11.769+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:11.768+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:55:11.803+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:55:11.849+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:11.848+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:55:11.923+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:11.923+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:55:11.972+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.225 seconds
+[2025-04-26T05:55:43.047+0000] {processor.py:186} INFO - Started process (PID=959) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:55:43.050+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:55:43.056+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:43.056+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:55:43.093+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:55:43.136+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:43.136+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:55:43.176+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:43.176+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:55:43.206+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.170 seconds
+[2025-04-26T05:56:13.394+0000] {processor.py:186} INFO - Started process (PID=1029) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:56:13.396+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2025-04-26T05:56:13.402+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:13.401+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:56:13.476+0000] {processor.py:925} INFO - DAG(s) 'example_branch_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py
+[2025-04-26T05:56:13.666+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:13.651+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:56:13.923+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:13.922+0000] {dag.py:4180} INFO - Setting next_dagrun for example_branch_operator to 2025-04-25 00:00:00+00:00, run_after=2025-04-26 00:00:00+00:00
+[2025-04-26T05:56:14.122+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator.py took 0.741 seconds

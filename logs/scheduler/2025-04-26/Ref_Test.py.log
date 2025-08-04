@@ -1,0 +1,98 @@
+[2025-04-26T05:49:09.288+0000] {processor.py:186} INFO - Started process (PID=76) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:49:09.290+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:49:09.295+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:09.294+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:49:09.320+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:49:09.364+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:09.363+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:49:09.516+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:09.516+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:49:09.593+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.313 seconds
+[2025-04-26T05:49:40.205+0000] {processor.py:186} INFO - Started process (PID=147) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:49:40.207+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:49:40.212+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:40.211+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:49:40.244+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:49:40.282+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:40.281+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:49:40.308+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:49:40.308+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:49:40.362+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.169 seconds
+[2025-04-26T05:50:10.634+0000] {processor.py:186} INFO - Started process (PID=218) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:50:10.636+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:50:10.640+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:10.639+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:50:10.666+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:50:10.705+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:10.705+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:50:10.732+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:10.731+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:50:10.766+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.144 seconds
+[2025-04-26T05:50:42.164+0000] {processor.py:186} INFO - Started process (PID=290) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:50:42.166+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:50:42.172+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:42.171+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:50:42.197+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:50:42.237+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:42.236+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:50:42.272+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:50:42.272+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:50:42.323+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.170 seconds
+[2025-04-26T05:51:14.883+0000] {processor.py:186} INFO - Started process (PID=361) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:51:14.885+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:51:14.890+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:14.890+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:51:14.923+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:51:14.957+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:14.956+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:51:14.990+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:14.990+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:51:15.100+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.229 seconds
+[2025-04-26T05:51:49.267+0000] {processor.py:186} INFO - Started process (PID=433) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:51:49.269+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:51:49.273+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:49.272+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:51:49.309+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:51:49.360+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:49.359+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:51:49.394+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:51:49.394+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:51:49.436+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.181 seconds
+[2025-04-26T05:52:19.681+0000] {processor.py:186} INFO - Started process (PID=504) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:52:19.683+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:52:19.690+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:19.689+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:52:19.725+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:52:19.774+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:19.773+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:52:19.808+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:19.808+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:52:19.866+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.199 seconds
+[2025-04-26T05:52:52.957+0000] {processor.py:186} INFO - Started process (PID=575) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:52:52.960+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:52:52.970+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:52.968+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:52:53.011+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:52:53.045+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:53.044+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:52:53.075+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:52:53.074+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:52:53.113+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.178 seconds
+[2025-04-26T05:53:25.067+0000] {processor.py:186} INFO - Started process (PID=646) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:53:25.070+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:53:25.075+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:25.074+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:53:25.104+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:53:25.139+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:25.138+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:53:25.165+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:25.164+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:53:25.212+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.158 seconds
+[2025-04-26T05:53:58.925+0000] {processor.py:186} INFO - Started process (PID=717) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:53:58.928+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:53:58.934+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:58.933+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:53:58.985+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:53:59.027+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:59.026+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:53:59.059+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:53:59.058+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:53:59.098+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.192 seconds
+[2025-04-26T05:54:29.351+0000] {processor.py:186} INFO - Started process (PID=788) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:54:29.355+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:54:29.362+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:29.360+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:54:29.411+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:54:29.455+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:29.454+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:54:29.481+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:54:29.481+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:54:29.529+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.193 seconds
+[2025-04-26T05:55:00.064+0000] {processor.py:186} INFO - Started process (PID=859) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:55:00.066+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:55:00.070+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:00.069+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:55:00.090+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:55:00.123+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:00.122+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:55:00.148+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:00.148+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:55:00.182+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.128 seconds
+[2025-04-26T05:55:31.453+0000] {processor.py:186} INFO - Started process (PID=930) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:55:31.468+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:55:31.479+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:31.478+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:55:32.148+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:55:32.223+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:32.223+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:55:32.265+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:55:32.265+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:55:34.610+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.407 seconds
+[2025-04-26T05:56:07.775+0000] {processor.py:186} INFO - Started process (PID=1001) to work on /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:56:07.778+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Ref_Test.py for tasks to queue
+[2025-04-26T05:56:07.788+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:07.786+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:56:07.835+0000] {processor.py:925} INFO - DAG(s) 'reference_test_dag' retrieved from /opt/airflow/dags/Ref_Test.py
+[2025-04-26T05:56:07.894+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:07.893+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-26T05:56:07.921+0000] {logging_mixin.py:190} INFO - [2025-04-26T05:56:07.921+0000] {dag.py:4180} INFO - Setting next_dagrun for reference_test_dag to None, run_after=None
+[2025-04-26T05:56:07.983+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Ref_Test.py took 0.228 seconds

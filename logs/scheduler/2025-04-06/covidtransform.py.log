@@ -1,0 +1,252 @@
+[2025-04-06T06:29:18.045+0000] {processor.py:186} INFO - Started process (PID=76) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:29:18.046+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:29:18.051+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:29:18.050+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:29:18.075+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:29:18.107+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:29:18.106+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:29:18.122+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:29:18.121+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:29:18.146+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.110 seconds
+[2025-04-06T06:29:48.358+0000] {processor.py:186} INFO - Started process (PID=147) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:29:48.359+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:29:48.361+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:29:48.361+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:29:48.378+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:29:48.399+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:29:48.398+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:29:48.412+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:29:48.411+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:29:48.431+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.078 seconds
+[2025-04-06T06:30:18.990+0000] {processor.py:186} INFO - Started process (PID=218) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:30:18.991+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:30:18.993+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:30:18.993+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:30:19.012+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:30:19.033+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:30:19.032+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:30:19.046+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:30:19.045+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:30:19.064+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.079 seconds
+[2025-04-06T06:30:49.867+0000] {processor.py:186} INFO - Started process (PID=289) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:30:49.869+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:30:49.872+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:30:49.871+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:30:49.902+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:30:49.935+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:30:49.935+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:30:49.953+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:30:49.953+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:30:49.975+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.117 seconds
+[2025-04-06T06:31:20.882+0000] {processor.py:186} INFO - Started process (PID=361) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:31:20.884+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:31:20.886+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:31:20.886+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:31:20.907+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:31:20.928+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:31:20.928+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:31:20.945+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:31:20.945+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:31:20.978+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.102 seconds
+[2025-04-06T06:31:51.497+0000] {processor.py:186} INFO - Started process (PID=432) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:31:51.498+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:31:51.500+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:31:51.500+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:31:51.519+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:31:51.539+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:31:51.539+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:31:51.552+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:31:51.552+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:31:51.574+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.082 seconds
+[2025-04-06T06:32:21.959+0000] {processor.py:186} INFO - Started process (PID=503) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:32:21.960+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:32:21.962+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:32:21.962+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:32:21.983+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:32:22.002+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:32:22.001+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:32:22.013+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:32:22.013+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:32:22.032+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.078 seconds
+[2025-04-06T06:32:52.248+0000] {processor.py:186} INFO - Started process (PID=574) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:32:52.249+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:32:52.251+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:32:52.251+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:32:52.263+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:32:52.280+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:32:52.279+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:32:52.291+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:32:52.290+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:32:52.305+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.065 seconds
+[2025-04-06T06:33:22.604+0000] {processor.py:186} INFO - Started process (PID=645) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:33:22.606+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:33:22.609+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:33:22.608+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:33:22.625+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:33:22.643+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:33:22.643+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:33:22.655+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:33:22.655+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:33:22.674+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.076 seconds
+[2025-04-06T06:33:53.278+0000] {processor.py:186} INFO - Started process (PID=716) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:33:53.280+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:33:53.282+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:33:53.282+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:33:53.299+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:33:53.316+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:33:53.316+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:33:53.329+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:33:53.328+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:33:53.346+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.072 seconds
+[2025-04-06T06:34:23.973+0000] {processor.py:186} INFO - Started process (PID=787) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:34:23.974+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:34:23.977+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:34:23.976+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:34:23.999+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:34:24.026+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:34:24.026+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:34:24.045+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:34:24.044+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:34:24.063+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.096 seconds
+[2025-04-06T06:34:54.627+0000] {processor.py:186} INFO - Started process (PID=858) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:34:54.628+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:34:54.631+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:34:54.630+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:34:54.648+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:34:54.665+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:34:54.665+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:34:54.677+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:34:54.677+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:34:54.692+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.070 seconds
+[2025-04-06T06:35:25.652+0000] {processor.py:186} INFO - Started process (PID=929) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:35:25.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:35:25.655+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:35:25.655+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:35:25.670+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:35:25.687+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:35:25.687+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:35:25.698+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:35:25.697+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:35:25.714+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.066 seconds
+[2025-04-06T06:35:56.540+0000] {processor.py:186} INFO - Started process (PID=999) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:35:56.542+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:35:56.545+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:35:56.544+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:35:56.571+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:35:56.596+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:35:56.595+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:35:56.614+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:35:56.614+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:35:56.638+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.105 seconds
+[2025-04-06T06:36:27.050+0000] {processor.py:186} INFO - Started process (PID=1070) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:36:27.050+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:36:27.052+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:36:27.052+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:36:27.066+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:36:27.080+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:36:27.080+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:36:27.097+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:36:27.097+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:36:27.113+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.067 seconds
+[2025-04-06T06:37:06.576+0000] {processor.py:186} INFO - Started process (PID=1141) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:37:06.577+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:37:06.580+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:37:06.579+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:37:06.605+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:37:06.621+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:37:06.620+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:37:06.633+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:37:06.633+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:37:06.650+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.079 seconds
+[2025-04-06T06:37:37.498+0000] {processor.py:186} INFO - Started process (PID=1212) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:37:37.499+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:37:37.501+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:37:37.500+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:37:37.514+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:37:37.531+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:37:37.530+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:37:37.541+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:37:37.541+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:37:37.556+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.062 seconds
+[2025-04-06T06:38:08.494+0000] {processor.py:186} INFO - Started process (PID=1283) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:38:08.495+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:38:08.498+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:38:08.498+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:38:08.520+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:38:08.540+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:38:08.540+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:38:08.557+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:38:08.557+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:38:08.572+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.084 seconds
+[2025-04-06T06:38:38.961+0000] {processor.py:186} INFO - Started process (PID=1354) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:38:38.963+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:38:38.965+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:38:38.964+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:38:38.979+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:38:38.994+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:38:38.994+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:38:39.005+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:38:39.004+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:38:39.023+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.066 seconds
+[2025-04-06T06:39:09.662+0000] {processor.py:186} INFO - Started process (PID=1426) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:39:09.663+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:39:09.667+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:39:09.666+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:39:09.687+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:39:09.712+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:39:09.712+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:39:09.726+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:39:09.725+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:39:09.751+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.096 seconds
+[2025-04-06T06:39:40.405+0000] {processor.py:186} INFO - Started process (PID=1497) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:39:40.406+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:39:40.409+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:39:40.408+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:39:40.437+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:39:40.468+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:39:40.468+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:39:40.484+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:39:40.484+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:39:40.506+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.108 seconds
+[2025-04-06T06:40:11.058+0000] {processor.py:186} INFO - Started process (PID=1568) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:40:11.059+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:40:11.061+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:40:11.061+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:40:11.082+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:40:11.097+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:40:11.097+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:40:11.108+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:40:11.108+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:40:11.126+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.072 seconds
+[2025-04-06T06:40:41.315+0000] {processor.py:186} INFO - Started process (PID=1633) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:40:41.316+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:40:41.318+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:40:41.318+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:40:41.332+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:40:41.349+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:40:41.349+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:40:41.362+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:40:41.362+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:40:41.379+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.068 seconds
+[2025-04-06T06:41:12.117+0000] {processor.py:186} INFO - Started process (PID=1704) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:41:12.118+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:41:12.120+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:41:12.119+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:41:12.135+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:41:12.150+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:41:12.150+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:41:12.162+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:41:12.162+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:41:12.178+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.065 seconds
+[2025-04-06T06:41:42.291+0000] {processor.py:186} INFO - Started process (PID=1775) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:41:42.292+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:41:42.294+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:41:42.294+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:41:42.308+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:41:42.323+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:41:42.323+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:41:42.333+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:41:42.333+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:41:42.348+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.060 seconds
+[2025-04-06T06:42:14.954+0000] {processor.py:186} INFO - Started process (PID=1846) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:42:14.957+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:42:14.963+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:42:14.963+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:42:14.992+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:42:15.030+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:42:15.029+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:42:15.054+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:42:15.053+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:42:15.087+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.147 seconds
+[2025-04-06T06:42:48.015+0000] {processor.py:186} INFO - Started process (PID=1917) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:42:48.017+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:42:48.021+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:42:48.020+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:42:48.049+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:42:48.086+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:42:48.086+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:42:48.109+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:42:48.109+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:42:48.148+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.142 seconds
+[2025-04-06T06:43:21.462+0000] {processor.py:186} INFO - Started process (PID=1988) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:43:21.464+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:43:21.468+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:43:21.468+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:43:21.503+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:43:21.568+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:43:21.567+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:43:21.617+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:43:21.617+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:43:21.674+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.223 seconds
+[2025-04-06T06:43:53.513+0000] {processor.py:186} INFO - Started process (PID=2059) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:43:53.515+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:43:53.519+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:43:53.519+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:43:53.546+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:43:53.577+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:43:53.576+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:43:53.599+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:43:53.599+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:43:53.628+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.127 seconds
+[2025-04-06T06:44:26.200+0000] {processor.py:186} INFO - Started process (PID=2130) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:44:26.203+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:44:26.213+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:44:26.212+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:44:26.261+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:44:26.313+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:44:26.312+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:44:26.352+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:44:26.352+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:44:26.405+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.225 seconds
+[2025-04-06T06:44:59.028+0000] {processor.py:186} INFO - Started process (PID=2201) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:44:59.030+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:44:59.034+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:44:59.033+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:44:59.085+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:44:59.144+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:44:59.144+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:44:59.176+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:44:59.175+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:44:59.216+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.199 seconds
+[2025-04-06T06:45:31.490+0000] {processor.py:186} INFO - Started process (PID=2272) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:45:31.492+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:45:31.499+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:45:31.498+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:45:31.539+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:45:31.603+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:45:31.602+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:45:31.646+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:45:31.645+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:45:31.694+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.221 seconds
+[2025-04-06T06:46:04.724+0000] {processor.py:186} INFO - Started process (PID=2343) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:46:04.726+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:46:04.731+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:46:04.730+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:46:04.776+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:46:04.821+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:46:04.820+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:46:04.848+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:46:04.848+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:46:04.885+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.173 seconds
+[2025-04-06T06:46:37.385+0000] {processor.py:186} INFO - Started process (PID=2414) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:46:37.390+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:46:37.396+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:46:37.395+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:46:37.445+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:46:37.489+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:46:37.488+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:46:37.518+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:46:37.518+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:46:37.552+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.180 seconds
+[2025-04-06T06:47:10.528+0000] {processor.py:186} INFO - Started process (PID=2485) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:47:10.532+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:47:10.540+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:47:10.539+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:47:10.617+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:47:10.662+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:47:10.661+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:47:10.696+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:47:10.696+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:47:10.729+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.223 seconds
+[2025-04-06T06:47:42.856+0000] {processor.py:186} INFO - Started process (PID=2556) to work on /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:47:42.860+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/covidtransform.py for tasks to queue
+[2025-04-06T06:47:42.870+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:47:42.869+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:47:42.937+0000] {processor.py:925} INFO - DAG(s) 'covid_effects_transform_dag' retrieved from /opt/airflow/dags/covidtransform.py
+[2025-04-06T06:47:42.996+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:47:42.995+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-04-06T06:47:43.031+0000] {logging_mixin.py:190} INFO - [2025-04-06T06:47:43.031+0000] {dag.py:4180} INFO - Setting next_dagrun for covid_effects_transform_dag to None, run_after=None
+[2025-04-06T06:47:43.096+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/covidtransform.py took 0.262 seconds

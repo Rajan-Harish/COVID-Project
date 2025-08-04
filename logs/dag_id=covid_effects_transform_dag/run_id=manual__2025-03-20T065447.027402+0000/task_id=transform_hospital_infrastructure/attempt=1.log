@@ -1,0 +1,103 @@
+[2025-03-20T07:02:26.196+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-20T07:02:26.256+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: covid_effects_transform_dag.transform_hospital_infrastructure manual__2025-03-20T06:54:47.027402+00:00 [queued]>
+[2025-03-20T07:02:26.273+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: covid_effects_transform_dag.transform_hospital_infrastructure manual__2025-03-20T06:54:47.027402+00:00 [queued]>
+[2025-03-20T07:02:26.275+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2025-03-20T07:02:26.293+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): transform_hospital_infrastructure> on 2025-03-20 06:54:47.027402+00:00
+[2025-03-20T07:02:26.325+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=553) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-03-20T07:02:26.351+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'covid_effects_transform_dag', 'transform_hospital_infrastructure', 'manual__2025-03-20T06:54:47.027402+00:00', '--job-id', '218', '--raw', '--subdir', 'DAGS_FOLDER/covidtransform.py', '--cfg-path', '/tmp/tmpn5tivd7k']
+[2025-03-20T07:02:26.356+0000] {standard_task_runner.py:105} INFO - Job 218: Subtask transform_hospital_infrastructure
+[2025-03-20T07:02:26.356+0000] {standard_task_runner.py:72} INFO - Started process 555 to run task
+[2025-03-20T07:02:26.479+0000] {task_command.py:467} INFO - Running <TaskInstance: covid_effects_transform_dag.transform_hospital_infrastructure manual__2025-03-20T06:54:47.027402+00:00 [running]> on host 551645a7b72e
+[2025-03-20T07:02:26.626+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='covid_effects_transform_dag' AIRFLOW_CTX_TASK_ID='transform_hospital_infrastructure' AIRFLOW_CTX_EXECUTION_DATE='2025-03-20T06:54:47.027402+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-03-20T06:54:47.027402+00:00'
+[2025-03-20T07:02:26.635+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-03-20T07:02:26.636+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-03-20T07:02:26.637+0000] {logging_mixin.py:190} INFO - Current task name:transform_hospital_infrastructure state:running start_date:2025-03-20 07:02:26.257838+00:00
+[2025-03-20T07:02:26.638+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_transform_dag and current dag run status:running
+[2025-03-20T07:02:26.639+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-20T07:02:26.666+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-03-20T07:02:26.724+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/providers/common/sql/hooks/sql.py:287: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return psql.read_sql(sql, con=conn, params=parameters, **kwargs)
+
+[2025-03-20T07:02:28.011+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:28.375+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:28.568+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:28.726+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:28.920+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:29.128+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:29.468+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:29.825+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:30.184+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:30.310+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:30.530+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:30.667+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:30.841+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:31.121+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:31.469+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:31.813+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:32.094+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:32.357+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:32.636+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:32.887+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:33.179+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:33.474+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:33.755+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:34.032+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:34.297+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:34.623+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:34.884+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:35.143+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:35.406+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:35.665+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:35.928+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:36.131+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:36.272+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:36.452+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:36.697+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:36.962+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:37.202+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:37.450+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:37.703+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:38.007+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:38.289+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:38.533+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:38.702+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:38.896+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:39.263+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:39.551+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:39.757+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:40.785+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:40.996+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:41.186+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:41.397+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:41.606+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:41.880+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:42.091+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:42.298+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:42.448+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:42.595+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:42.906+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:43.255+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:43.509+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:43.818+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:44.107+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:44.341+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:44.680+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:45.063+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:45.336+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:45.488+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:45.601+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:45.735+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:45.880+0000] {sql.py:639} INFO - Loaded 1000 rows into hospital_infrastructure_sfm so far
+[2025-03-20T07:02:45.882+0000] {sql.py:652} INFO - Done loading. Loaded a total of 70000 rows into hospital_infrastructure_sfm
+[2025-03-20T07:02:45.953+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-03-20T07:02:45.976+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-20T07:02:45.977+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=covid_effects_transform_dag, task_id=transform_hospital_infrastructure, run_id=manual__2025-03-20T06:54:47.027402+00:00, execution_date=20250320T065447, start_date=20250320T070226, end_date=20250320T070245
+[2025-03-20T07:02:46.013+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-03-20T07:02:46.014+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-03-20T07:02:46.015+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_transform_dag queued_at:2025-03-20 06:54:47.156213+00:00
+[2025-03-20T07:02:46.016+0000] {logging_mixin.py:190} INFO - Task hostname:551645a7b72e operator:PythonOperator
+[2025-03-20T07:02:46.053+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-20T07:02:46.111+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-03-20T07:02:46.116+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

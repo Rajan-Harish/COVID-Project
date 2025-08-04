@@ -1,0 +1,38 @@
+[2025-03-11T08:10:58.692+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-11T08:10:58.746+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: covid_effects_extract_dag.extract_vaccination_data manual__2025-03-11T08:01:20.952005+00:00 [queued]>
+[2025-03-11T08:10:58.768+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: covid_effects_extract_dag.extract_vaccination_data manual__2025-03-11T08:01:20.952005+00:00 [queued]>
+[2025-03-11T08:10:58.769+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-03-11T08:10:58.797+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): extract_vaccination_data> on 2025-03-11 08:01:20.952005+00:00
+[2025-03-11T08:10:58.822+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=1325) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-03-11T08:10:58.825+0000] {standard_task_runner.py:72} INFO - Started process 1327 to run task
+[2025-03-11T08:10:58.824+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'covid_effects_extract_dag', 'extract_vaccination_data', 'manual__2025-03-11T08:01:20.952005+00:00', '--job-id', '115', '--raw', '--subdir', 'DAGS_FOLDER/covidextract.py', '--cfg-path', '/tmp/tmp8_f67rjr']
+[2025-03-11T08:10:58.827+0000] {standard_task_runner.py:105} INFO - Job 115: Subtask extract_vaccination_data
+[2025-03-11T08:10:58.921+0000] {task_command.py:467} INFO - Running <TaskInstance: covid_effects_extract_dag.extract_vaccination_data manual__2025-03-11T08:01:20.952005+00:00 [running]> on host 551645a7b72e
+[2025-03-11T08:10:59.105+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='covid_effects_extract_dag' AIRFLOW_CTX_TASK_ID='extract_vaccination_data' AIRFLOW_CTX_EXECUTION_DATE='2025-03-11T08:01:20.952005+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-03-11T08:01:20.952005+00:00'
+[2025-03-11T08:10:59.108+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-03-11T08:10:59.110+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-03-11T08:10:59.111+0000] {logging_mixin.py:190} INFO - Current task name:extract_vaccination_data state:running start_date:2025-03-11 08:10:58.748072+00:00
+[2025-03-11T08:10:59.111+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_extract_dag and current dag run status:running
+[2025-03-11T08:10:59.112+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-11T08:10:59.653+0000] {covidextract.py:25} INFO - Reading Excel file: /opt/***/data/COVID19_India_Large_Dataset_Uncleaned.xlsx (Sheet: Vaccination Data)...
+[2025-03-11T08:18:54.910+0000] {covidextract.py:44} INFO - Required columns: ['patient_id', 'age', 'gender', 'state', 'date_of_vaccination', 'vaccine_type', 'dose_number', 'reported_side_effects', 'doses_distributed', 'doses_used', 'etl_loaded_date', 'file_name']
+[2025-03-11T08:18:55.054+0000] {covidextract.py:45} INFO - First 5 extracted rows for Vaccination Data: [('USR_P000001_END', 68.1, 'Female*', 'Chennai', '2020-03-07', 'Sputnik V', '1', nan, 4007, 1960, '2025-03-11 08:16:12', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('USR_P000002', 73.6, 'F@emale', 'Hyderabad', '2020-10-18', '#Covaxin', '0', 'Severe Fever', 3756, 1384, '2025-03-11 08:16:12', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('P000003', 79.5, '#Female', 'Ahmedabad', '03-01-2023 00:00:00', 'S@putnik V', '2B', 'Nausea', 4552, 905, '2025-03-11 08:16:12', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('PAT_P000004', 89.0, 'Male', 'Hyderabad', '27-11-2023 00:00:00', 'Sputnik V', '2', 'Headache', 4863, 115, '2025-03-11 08:16:12', 'COVID19_India_Large_Dataset_Uncleaned.xlsx'), ('PAT_P000005', 7.4, 'Female', 'Bangalore', '29-11-2021 00:00:00', 'Sputnik V', '1', 'Headache', 2647, 1175, '2025-03-11 08:16:12', 'COVID19_India_Large_Dataset_Uncleaned.xlsx')]
+[2025-03-11T08:18:55.063+0000] {covidextract.py:52} INFO - Generated Query for vaccination_data_EXT: 
+            INSERT INTO vaccination_data_EXT (patient_id, age, gender, state, date_of_vaccination, vaccine_type, dose_number, reported_side_effects, doses_distributed, doses_used, etl_loaded_date, file_name)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+        
+[2025-03-11T08:18:55.068+0000] {covidextract.py:54} INFO - Connecting to PostgreSQL for table: vaccination_data_EXT...
+[2025-03-11T08:18:55.643+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-03-11T08:27:48.308+0000] {covidextract.py:62} INFO - Successfully inserted 1000050 rows into vaccination_data_EXT.
+[2025-03-11T08:28:07.681+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-03-11T08:28:08.536+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-11T08:28:08.651+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=covid_effects_extract_dag, task_id=extract_vaccination_data, run_id=manual__2025-03-11T08:01:20.952005+00:00, execution_date=20250311T080120, start_date=20250311T081058, end_date=20250311T082808
+[2025-03-11T08:28:09.225+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-03-11T08:28:09.237+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-03-11T08:28:09.272+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_extract_dag queued_at:2025-03-11 08:01:21.064581+00:00
+[2025-03-11T08:28:09.290+0000] {logging_mixin.py:190} INFO - Task hostname:551645a7b72e operator:PythonOperator
+[2025-03-11T08:28:10.082+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-11T08:28:11.266+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-03-11T08:28:11.287+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

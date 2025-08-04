@@ -1,0 +1,234 @@
+[2025-03-12T04:55:50.311+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-12T04:55:50.345+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: covid_effects_transform_dag.transform_post_vaccine_data manual__2025-03-12T04:52:39.728060+00:00 [queued]>
+[2025-03-12T04:55:50.360+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: covid_effects_transform_dag.transform_post_vaccine_data manual__2025-03-12T04:52:39.728060+00:00 [queued]>
+[2025-03-12T04:55:50.361+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2025-03-12T04:55:50.392+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): transform_post_vaccine_data> on 2025-03-12 04:52:39.728060+00:00
+[2025-03-12T04:55:50.410+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=282) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-03-12T04:55:50.413+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'covid_effects_transform_dag', 'transform_post_vaccine_data', 'manual__2025-03-12T04:52:39.728060+00:00', '--job-id', '151', '--raw', '--subdir', 'DAGS_FOLDER/covidtransform.py', '--cfg-path', '/tmp/tmpjw6lq5sv']
+[2025-03-12T04:55:50.414+0000] {standard_task_runner.py:72} INFO - Started process 284 to run task
+[2025-03-12T04:55:50.414+0000] {standard_task_runner.py:105} INFO - Job 151: Subtask transform_post_vaccine_data
+[2025-03-12T04:55:50.481+0000] {task_command.py:467} INFO - Running <TaskInstance: covid_effects_transform_dag.transform_post_vaccine_data manual__2025-03-12T04:52:39.728060+00:00 [running]> on host 551645a7b72e
+[2025-03-12T04:55:50.585+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='covid_effects_transform_dag' AIRFLOW_CTX_TASK_ID='transform_post_vaccine_data' AIRFLOW_CTX_EXECUTION_DATE='2025-03-12T04:52:39.728060+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-03-12T04:52:39.728060+00:00'
+[2025-03-12T04:55:50.586+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-03-12T04:55:50.587+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-03-12T04:55:50.588+0000] {logging_mixin.py:190} INFO - Current task name:transform_post_vaccine_data state:running start_date:2025-03-12 04:55:50.346025+00:00
+[2025-03-12T04:55:50.588+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_transform_dag and current dag run status:running
+[2025-03-12T04:55:50.589+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-12T04:55:50.600+0000] {base.py:84} INFO - Retrieving connection 'Postgresql'
+[2025-03-12T04:55:50.618+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/providers/common/sql/hooks/sql.py:287: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return psql.read_sql(sql, con=conn, params=parameters, **kwargs)
+
+[2025-03-12T04:55:53.071+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:53.168+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:53.348+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:53.549+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:53.693+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:53.816+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:53.907+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:54.003+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:54.089+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:54.241+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:54.347+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:54.477+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:54.641+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:54.738+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:54.824+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:54.915+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:55.013+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:55.114+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:55.206+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:55.407+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:55.504+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:55.628+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:55.741+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:55.848+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:55.945+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:56.050+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:56.225+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:56.370+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:56.522+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:56.651+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:56.769+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:56.931+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:57.220+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:57.466+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:57.758+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:58.038+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:58.311+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:58.432+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:58.925+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:59.065+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:59.246+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:59.436+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:59.630+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:55:59.866+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:00.087+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:00.261+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:00.377+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:00.496+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:00.625+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:00.759+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:00.890+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:01.007+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:01.147+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:01.292+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:01.392+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:01.512+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:01.624+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:01.752+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:01.870+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:01.963+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:02.062+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:02.213+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:02.440+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:02.544+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:02.641+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:02.735+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:02.833+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:02.924+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:03.013+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:03.102+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:03.200+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:03.393+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:03.580+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:03.745+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:03.915+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.098+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.249+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.337+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.437+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.524+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.615+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.705+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.805+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.893+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:04.982+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:05.067+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:05.161+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:05.287+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:05.490+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:05.651+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:05.750+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:05.852+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:05.938+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:06.022+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:06.109+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:06.202+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:06.290+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:06.388+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:06.512+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:06.645+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:06.826+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:06.940+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:07.032+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:07.130+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:07.265+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:07.355+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:07.449+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:07.544+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:07.757+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:07.957+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:08.140+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:08.232+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:08.746+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:08.853+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:08.951+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.047+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.157+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.268+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.363+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.451+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.541+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.628+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.760+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.873+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:09.965+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:10.054+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:10.144+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:10.234+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:10.372+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:10.592+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:10.696+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:10.821+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:10.906+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:10.991+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:11.079+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:11.173+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:11.261+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:11.346+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:11.435+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:11.540+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:11.744+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:11.895+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:12.040+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:12.209+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:12.426+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:12.679+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:13.014+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:13.258+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:13.387+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:13.562+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:13.665+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:13.768+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:13.880+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:13.974+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:14.068+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:14.260+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:14.467+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:14.662+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:14.887+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:15.101+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:15.340+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:15.496+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:15.591+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:15.680+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:15.779+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:15.879+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:15.964+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.062+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.209+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.306+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.391+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.485+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.585+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.675+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.762+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.854+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:16.953+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:17.041+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:17.166+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:17.253+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:17.340+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:17.430+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:17.520+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:17.722+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:17.859+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:17.953+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:18.041+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:18.226+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:18.371+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:18.539+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:18.778+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:19.009+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:19.249+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:19.469+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:19.655+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:19.867+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:20.031+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:20.254+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:20.461+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:20.704+0000] {sql.py:639} INFO - Loaded 1000 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:20.718+0000] {sql.py:639} INFO - Loaded 50 rows into post_vaccination_data_sfm so far
+[2025-03-12T04:56:20.719+0000] {sql.py:652} INFO - Done loading. Loaded a total of 200050 rows into post_vaccination_data_sfm
+[2025-03-12T04:56:20.831+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-03-12T04:56:20.846+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-12T04:56:20.847+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=covid_effects_transform_dag, task_id=transform_post_vaccine_data, run_id=manual__2025-03-12T04:52:39.728060+00:00, execution_date=20250312T045239, start_date=20250312T045550, end_date=20250312T045620
+[2025-03-12T04:56:20.880+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-03-12T04:56:20.880+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-03-12T04:56:20.881+0000] {logging_mixin.py:190} INFO - Dag name:covid_effects_transform_dag queued_at:2025-03-12 04:52:39.922563+00:00
+[2025-03-12T04:56:20.881+0000] {logging_mixin.py:190} INFO - Task hostname:551645a7b72e operator:PythonOperator
+[2025-03-12T04:56:20.925+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-12T04:56:20.943+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-03-12T04:56:20.945+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
